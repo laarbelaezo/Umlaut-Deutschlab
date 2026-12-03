@@ -1,1 +1,297 @@
-hello world!
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="assets/img/umlaut-icon.png">
+  <title>Umlaut · Deutschlab (A1–C2)</title>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="index.html" class="brand"><img src="assets/img/umlaut-icon.png" alt="Umlaut" class="brand-icon"><span>Umlaut</span><span class="brand-sub">Deutschlab</span></a>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button">Modo claro</button>
+        <button id="nav-menu-toggle" class="hamburger-btn" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Abrir menú de categorías y navegación">
+          <span class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>Menú</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="nav-backdrop" class="nav-backdrop"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-label="Categorías y niveles">
+    <div class="drawer-header">
+      <span class="drawer-title">Categorías y Navegación</span>
+      <button id="nav-drawer-close" class="drawer-close" type="button" aria-label="Cerrar menú">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-category">
+        <div class="drawer-cat-title">Herramientas de estudio y léxico</div>
+        <ul class="drawer-links">
+          <li><a href="index.html" class="active"><span>Inicio y buscador unificado</span><span>→</span></a></li>
+          <li><a href="index.html#tablas-flexion"><span>Tablas de flexión completa</span><span>→</span></a></li>
+          <li><a href="index.html#explorador-wortfeld"><span>Wortfeld y Wortfamilie</span><span>→</span></a></li>
+          <li><a href="index.html#entrenador-genero"><span>Entrenador der / die / das</span><span>→</span></a></li>
+          <li><a href="index.html#curriculo-gramatical"><span>Currículo gramatical (92 temas)</span><span>→</span></a></li>
+        </ul>
+      </div>
+
+      <div class="drawer-category">
+        <div class="drawer-cat-title">Niveles del MCER (A1–C2)</div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">A1 · Acceso</div>
+            <div class="drawer-sublevel-row"><a href="niveles/a1-1.html" class="">A1.1</a><a href="niveles/a1-2.html" class="">A1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">A2 · Plataforma</div>
+            <div class="drawer-sublevel-row"><a href="niveles/a2-1.html" class="">A2.1</a><a href="niveles/a2-2.html" class="">A2.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">B1 · Umbral</div>
+            <div class="drawer-sublevel-row"><a href="niveles/b1-1.html" class="">B1.1</a><a href="niveles/b1-2.html" class="">B1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">B2 · Avanzado</div>
+            <div class="drawer-sublevel-row"><a href="niveles/b2-1.html" class="">B2.1</a><a href="niveles/b2-2.html" class="">B2.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">C1 · Dominio Operativo</div>
+            <div class="drawer-sublevel-row"><a href="niveles/c1-1.html" class="">C1.1</a><a href="niveles/c1-2.html" class="">C1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">C2 · Dominio Avanzado</div>
+            <div class="drawer-sublevel-row"><a href="niveles/c2-1.html" class="">C2.1</a><a href="niveles/c2-2.html" class="">C2.2</a></div>
+          </div>
+        
+      </div>
+    </div>
+  </aside>
+
+  <div class="page-shell single-col">
+    <main>
+      <!-- Hero & Buscador Unificado -->
+      <section class="hero-card umlaut-hero-card" id="herramientas-lexicas">
+        <div class="umlaut-hero-grid">
+          <div class="umlaut-hero-logo-box">
+            <img src="assets/img/umlaut-logo.png" alt="Umlaut · Deutschlab" class="umlaut-hero-logo">
+          </div>
+          <div class="umlaut-hero-copy">
+            <div class="umlaut-eyebrow">
+              <span class="umlaut-dot-red"></span>
+              <span class="umlaut-dot-gold"></span>
+              <span>DEUTSCHLAB · MCER A1–C2</span>
+            </div>
+            <h1>La anatomía del alemán, al descubierto.</h1>
+            <p class="umlaut-lead">Disecciona cada palabra al instante: tablas de flexión completa, género gramatical (<strong>der, die, das</strong>), redes de <em>Wortfeld</em> y <em>Wortfamilie</em>, y 92 módulos interactivos del estándar <em>Hochdeutsch</em>.</p>
+            <div class="umlaut-metrics">
+              <div class="umlaut-metric"><strong id="hero-lexicon-count">17.800+</strong><span>lemas indexados</span></div>
+              <div class="umlaut-metric"><strong>92</strong><span>temas A1–C2</span></div>
+              <div class="umlaut-metric"><strong>920</strong><span>ejercicios interactivos</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="unified-search-panel">
+          <label for="unified-word-input" style="font-weight:700;font-size:0.95rem;display:block;margin-bottom:0.45rem;">Buscador léxico unificado (Sustantivos, Verbos y Adjetivos):</label>
+          <div class="unified-input-row">
+            <div class="unified-input-wrap">
+              <input type="search" id="unified-word-input" class="unified-search-input" autocomplete="off" placeholder="Escribe una palabra en alemán o español (ej. sehen, verhandeln, gehen, Kunde, Freiheit, erfolgreich...)">
+              <div id="unified-autocomplete" class="autocomplete-list"></div>
+            </div>
+            <button type="button" id="unified-word-btn" class="btn-primary">Analizar palabra</button>
+          </div>
+          <div class="quick-chips">
+            <span style="color:var(--text-muted);font-weight:600;">Explorar:</span>
+            <button type="button" class="chip-btn" data-quick-word="sehen">sehen (Verb)</button>
+            <button type="button" class="chip-btn" data-quick-word="verhandeln">verhandeln (Verb)</button>
+            <button type="button" class="chip-btn" data-quick-word="gehen">gehen (Verb)</button>
+            <button type="button" class="chip-btn" data-quick-word="Kunde">der Kunde (n-Dekl.)</button>
+            <button type="button" class="chip-btn" data-quick-word="Montag">der Montag (Wochentage)</button>
+            <button type="button" class="chip-btn" data-quick-word="Freiheit">die Freiheit</button>
+            <button type="button" class="chip-btn" data-quick-word="Mädchen">das Mädchen</button>
+            <button type="button" class="chip-btn" data-quick-word="erfolgreich">erfolgreich (Adj.)</button>
+            <button type="button" class="chip-btn" id="random-lexicon-btn" style="border-color:var(--accent);color:var(--accent);font-weight:700;">Palabra aleatoria</button>
+          </div>
+          <div id="unified-word-summary"></div>
+        </div>
+      </section>
+
+      <!-- Módulo 3: Tablas de Flexión Completa -->
+      <section class="topic-card" id="tablas-flexion">
+        <div class="topic-header">
+          <h2>Analizador y Tablas de Flexión Completa (Flexion)</h2>
+          <span class="topic-tag">Sustantivos · Verbos · Adjetivos</span>
+        </div>
+        <div id="flexion-module-body"></div>
+      </section>
+
+      <!-- Módulo 2: Explorador de Wortfeld y Wortfamilie -->
+      <section class="topic-card" id="explorador-wortfeld">
+        <div class="topic-header">
+          <h2>Explorador de Wortfeld (Campo semántico) y Wortfamilie (Familia léxica)</h2>
+          <span class="topic-tag">Léxico · Matices · Derivación</span>
+        </div>
+        <div id="wortfeld-module-body"></div>
+      </section>
+
+      <!-- Módulo 1: Entrenador de Género Gramatical (der, die, das) -->
+      <section class="topic-card" id="entrenador-genero">
+        <div class="topic-header">
+          <h2>Entrenador de Género Gramatical (der, die, das)</h2>
+          <span class="topic-tag">Consulta + Quiz interactivo</span>
+        </div>
+        <div id="gender-trainer-body"></div>
+      </section>
+
+      <!-- Módulo 4: Currículo Gramatical A1-C2 (92 temas) -->
+      <section class="hero-card" id="curriculo-gramatical">
+        <h2 style="font-size:1.55rem;margin-bottom:0.5rem;">Módulos de Gramática y Ejercicios de Repaso (A1–C2)</h2>
+        <p style="color:var(--text-secondary);">Navega por los subniveles del MCER o filtra entre los <strong>92 temas gramaticales</strong> con explicaciones claras en español, tablas codificadas por caso y <strong>10 ejercicios</strong> interactivos por tema.</p>
+        <div class="legend-bar">
+          <span><strong>Sistema cromático de casos:</strong></span>
+          <span class="badge-nom">Nominativ</span>
+          <span class="badge-akk">Akkusativ</span>
+          <span class="badge-dat">Dativ</span>
+          <span class="badge-gen">Genitiv</span>
+        </div>
+        <div style="margin-top:1rem;">
+          <div style="display:flex;justify-content:space-between;font-size:0.9rem;font-weight:600;margin-bottom:0.35rem;">
+            <span>Progreso global del currículo</span>
+            <span id="global-progress-label">0 de 92 temas dominados (0%)</span>
+          </div>
+          <div class="progress-bar-track"><div class="progress-bar-fill" id="global-progress-fill"></div></div>
+        </div>
+        <div style="margin-top:1.1rem;">
+          <label for="curriculum-search" style="font-weight:600;font-size:0.92rem;">Buscador rápido de temas gramaticales (92 temas):</label>
+          <input type="search" id="curriculum-search" class="search-box" placeholder="Buscar por tema, fenómeno o nivel (ej. Konjunktiv, Passiv, Wechselpräpositionen, Relativsätze, Dativ...)">
+          <div id="search-results"></div>
+        </div>
+
+        <div class="level-grid" style="margin-top:1.5rem;" aria-label="Niveles del Marco Común Europeo">
+          <article class="level-card" data-level-topics="a1-1-t1,a1-1-t2,a1-1-t3,a1-1-t4,a1-1-t5,a1-1-t6,a1-1-t7,a1-1-t8,a1-1-t9,a1-2-t1,a1-2-t2,a1-2-t3,a1-2-t4,a1-2-t5,a1-2-t6,a1-2-t7,a1-2-t8,a1-2-t9,a1-2-t10,a1-2-t11,a1-2-t12,a1-2-t13">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.25rem;margin:0;">Nivel A1 · Acceso</h3>
+                <span class="topic-tag">22 temas · 220 ej.</span>
+              </div>
+              <p style="font-size:0.92rem;color:var(--text-secondary);">Pronombres, presente, verbos auxiliares y modales, sintaxis V2, nominativo, acusativo, dativo, preposiciones, imperativo, Perfekt, Präteritum básico y gradación.</p>
+            </div>
+            <div>
+              <div class="progress-label" style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.35rem;">0/22 temas dominados (0%)</div>
+              <div class="progress-bar-track" style="margin-bottom:1rem;"><div class="progress-bar-fill"></div></div>
+              <div class="sublevel-links"><a href="niveles/a1-1.html" class="btn-link">A1.1 (9 temas) →</a><a href="niveles/a1-2.html" class="btn-link">A1.2 (13 temas) →</a></div>
+            </div>
+          </article>
+
+          <article class="level-card" data-level-topics="a2-1-t1,a2-1-t2,a2-1-t3,a2-1-t4,a2-1-t5,a2-1-t6,a2-1-t7,a2-1-t8,a2-2-t1,a2-2-t2,a2-2-t3,a2-2-t4,a2-2-t5,a2-2-t6,a2-2-t7,a2-2-t8,a2-2-t9,a2-2-t10">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.25rem;margin:0;">Nivel A2 · Plataforma</h3>
+                <span class="topic-tag">18 temas · 180 ej.</span>
+              </div>
+              <p style="font-size:0.92rem;color:var(--text-secondary);">Subordinadas (weil, dass, wenn, als, nachdem), verbos reflexivos, Wechselpräpositionen, genitivo, adverbios pronominales, declinación adjetival, Konjunktiv II y n-Deklination.</p>
+            </div>
+            <div>
+              <div class="progress-label" style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.35rem;">0/18 temas dominados (0%)</div>
+              <div class="progress-bar-track" style="margin-bottom:1rem;"><div class="progress-bar-fill"></div></div>
+              <div class="sublevel-links"><a href="niveles/a2-1.html" class="btn-link">A2.1 (8 temas) →</a><a href="niveles/a2-2.html" class="btn-link">A2.2 (10 temas) →</a></div>
+            </div>
+          </article>
+
+          <article class="level-card" data-level-topics="b1-1-t1,b1-1-t2,b1-1-t3,b1-1-t4,b1-1-t5,b1-1-t6,b1-1-t7,b1-1-t8,b1-2-t1,b1-2-t2,b1-2-t3,b1-2-t4,b1-2-t5,b1-2-t6,b1-2-t7,b1-2-t8">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.25rem;margin:0;">Nivel B1 · Umbral</h3>
+                <span class="topic-tag">16 temas · 160 ej.</span>
+              </div>
+              <p style="font-size:0.92rem;color:var(--text-secondary);">Oraciones de relativo en los cuatro casos, Plusquamperfekt, Futur I, voz pasiva, conectores dobles, sustantivación, Konjunktiv II pasado, preposiciones de genitivo, lassen y TeKaMoLo.</p>
+            </div>
+            <div>
+              <div class="progress-label" style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.35rem;">0/16 temas dominados (0%)</div>
+              <div class="progress-bar-track" style="margin-bottom:1rem;"><div class="progress-bar-fill"></div></div>
+              <div class="sublevel-links"><a href="niveles/b1-1.html" class="btn-link">B1.1 (8 temas) →</a><a href="niveles/b1-2.html" class="btn-link">B1.2 (8 temas) →</a></div>
+            </div>
+          </article>
+
+          <article class="level-card" data-level-topics="b2-1-t1,b2-1-t2,b2-1-t3,b2-1-t4,b2-1-t5,b2-1-t6,b2-1-t7,b2-2-t1,b2-2-t2,b2-2-t3,b2-2-t4,b2-2-t5,b2-2-t6,b2-2-t7">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.25rem;margin:0;">Nivel B2 · Avanzado</h3>
+                <span class="topic-tag">14 temas · 140 ej.</span>
+              </div>
+              <p style="font-size:0.92rem;color:var(--text-secondary);">Pasiva compleja y Zustandspassiv, Passiversatzformen, Konjunktiv I, modales epistémicos, atributos participiales extendidos, Funktionsverbgefüge, partículas modales y Wortbildung.</p>
+            </div>
+            <div>
+              <div class="progress-label" style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.35rem;">0/14 temas dominados (0%)</div>
+              <div class="progress-bar-track" style="margin-bottom:1rem;"><div class="progress-bar-fill"></div></div>
+              <div class="sublevel-links"><a href="niveles/b2-1.html" class="btn-link">B2.1 (7 temas) →</a><a href="niveles/b2-2.html" class="btn-link">B2.2 (7 temas) →</a></div>
+            </div>
+          </article>
+
+          <article class="level-card" data-level-topics="c1-1-t1,c1-1-t2,c1-1-t3,c1-1-t4,c1-1-t5,c1-1-t6,c1-2-t1,c1-2-t2,c1-2-t3,c1-2-t4,c1-2-t5,c1-2-t6">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.25rem;margin:0;">Nivel C1 · Dominio Operativo Eficaz</h3>
+                <span class="topic-tag">12 temas · 120 ej.</span>
+              </div>
+              <p style="font-size:0.92rem;color:var(--text-secondary);">Transformación Nominalstil vs. Verbalstil, discurso indirecto complejo, prefijos duales, cláusulas participiales, comparaciones irreales, Futur II, Ersatzinfinitiv y Nachfeld.</p>
+            </div>
+            <div>
+              <div class="progress-label" style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.35rem;">0/12 temas dominados (0%)</div>
+              <div class="progress-bar-track" style="margin-bottom:1rem;"><div class="progress-bar-fill"></div></div>
+              <div class="sublevel-links"><a href="niveles/c1-1.html" class="btn-link">C1.1 (6 temas) →</a><a href="niveles/c1-2.html" class="btn-link">C1.2 (6 temas) →</a></div>
+            </div>
+          </article>
+
+          <article class="level-card" data-level-topics="c2-1-t1,c2-1-t2,c2-1-t3,c2-1-t4,c2-1-t5,c2-2-t1,c2-2-t2,c2-2-t3,c2-2-t4,c2-2-t5">
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.25rem;margin:0;">Nivel C2 · Dominio Avanzado</h3>
+                <span class="topic-tag">10 temas · 100 ej.</span>
+              </div>
+              <p style="font-size:0.92rem;color:var(--text-secondary);">Fraseología y binomiales, pluricentrismo D-A-CH (Alemania, Austria, Suiza), registros formales y jurídicos, Schachtelsätze, litotes, colocaciones fijas y cohesión argumentativa.</p>
+            </div>
+            <div>
+              <div class="progress-label" style="font-size:0.82rem;color:var(--text-muted);margin-bottom:0.35rem;">0/10 temas dominados (0%)</div>
+              <div class="progress-bar-track" style="margin-bottom:1rem;"><div class="progress-bar-fill"></div></div>
+              <div class="sublevel-links"><a href="niveles/c2-1.html" class="btn-link">C2.1 (5 temas) →</a><a href="niveles/c2-2.html" class="btn-link">C2.2 (5 temas) →</a></div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="cc-footer-wrap">
+      <p class="cc-attribution-line">
+        <a href="https://laarbelaezo.github.io/Umlaut-Deutschlab/" target="_blank" rel="noopener noreferrer">Umlaut · Deutschlab</a> © 2026 por <a href="https://github.com/laarbelaezo" target="_blank" rel="noopener noreferrer">Leonardo Alfonso Arbeláez Olarte</a> está bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener noreferrer">Creative Commons Atribución-CompartirIgual 4.0 Internacional</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" class="cc-icon-img"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" class="cc-icon-img"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA" class="cc-icon-img">
+      </p>
+      <p class="cc-data-note">Base léxica derivada de <a href="https://kaikki.org/" target="_blank" rel="noopener noreferrer">Kaikki.org</a> / <a href="https://www.wiktionary.org/" target="_blank" rel="noopener noreferrer">Wiktionary</a> bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA</a>.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/progress.js"></script>
+  <script src="assets/js/search-data.js"></script>
+  <script src="assets/js/search.js"></script>
+  <script src="assets/js/kaikki_bundle.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/flexion.js"></script>
+  <script src="assets/js/wortfeld.js"></script>
+  <script src="assets/js/trainer.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
