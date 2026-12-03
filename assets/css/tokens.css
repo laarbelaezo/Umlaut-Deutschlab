@@ -1,0 +1,78 @@
+/* tokens.css - Sistema de diseño y codificación cromática gramatical */
+:root {
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-subtle: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-light: #eff6ff;
+  --border: #e2e8f0;
+  --code-bg: #f1f5f9;
+  --success: #15803d;
+  --success-bg: #f0fdf4;
+  --error: #b91c1c;
+  --error-bg: #fef2f2;
+  --warning: #b45309;
+  --warning-bg: #fffbeb;
+
+  /* Codificación cromática de casos gramaticales (Didáctica DaF) */
+  --case-nom: #2563eb;
+  --case-nom-bg: #dbeafe;
+  --case-akk: #059669;
+  --case-akk-bg: #d1fae5;
+  --case-dat: #d97706;
+  --case-dat-bg: #fef3c7;
+  --case-gen: #7c3aed;
+  --case-gen-bg: #ede9fe;
+
+  /* Campos topológicos (Satzfeldermodell) */
+  --field-vf: #0284c7;
+  --field-lsk: #dc2626;
+  --field-mf: #4f46e5;
+  --field-rsk: #dc2626;
+  --field-nf: #0d9488;
+
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --transition: 0.2s ease;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #0b1120;
+  --bg-secondary: #111827;
+  --bg-card: #1e293b;
+  --bg-subtle: #0f172a;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --accent-light: rgba(59, 130, 246, 0.15);
+  --border: #334155;
+  --code-bg: #0f172a;
+  --success: #4ade80;
+  --success-bg: rgba(22, 163, 74, 0.16);
+  --error: #f87171;
+  --error-bg: rgba(220, 38, 38, 0.16);
+  --warning: #fbbf24;
+  --warning-bg: rgba(217, 119, 6, 0.16);
+
+  --case-nom: #60a5fa;
+  --case-nom-bg: rgba(37, 99, 235, 0.22);
+  --case-akk: #34d399;
+  --case-akk-bg: rgba(5, 150, 105, 0.22);
+  --case-dat: #fbbf24;
+  --case-dat-bg: rgba(217, 119, 6, 0.22);
+  --case-gen: #a78bfa;
+  --case-gen-bg: rgba(124, 58, 237, 0.22);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.45);
+}

@@ -1,0 +1,29 @@
+{
+  "version": "5.0",
+  "description": "Bancos léxicos modulares en JSON para el Portal de Alemán (A1-C2).",
+  "banks": {
+    "verbs": [
+      "data/verbs.json",
+      "data/verbs_kaikki.json"
+    ],
+    "nouns": [
+      "data/nouns.json",
+      "data/nouns_kaikki.json"
+    ],
+    "adjectives": [
+      "data/adjectives.json",
+      "data/adjectives_kaikki.json"
+    ],
+    "wortfelder": [
+      "data/wortfelder.json",
+      "data/wortfelder_kaikki.json"
+    ],
+    "wortfamilien": [
+      "data/wortfamilien.json",
+      "data/wortfamilien_kaikki.json"
+    ],
+    "gender_rules": [
+      "data/gender_rules.json"
+    ]
+  }
+}

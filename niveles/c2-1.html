@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/img/umlaut-icon.png">
+  <title>C2.1 | Umlaut · Deutschlab</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/exercises.css">
+</head>
+<body>
+  
+      <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="../index.html" class="brand"><img src="../assets/img/umlaut-icon.png" alt="Umlaut" class="brand-icon"><span>Umlaut</span><span class="brand-sub">Deutschlab</span></a>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button">Modo claro</button>
+        <button id="nav-menu-toggle" class="hamburger-btn" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Abrir menú de categorías y navegación">
+          <span class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>Menú</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="nav-backdrop" class="nav-backdrop"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-label="Categorías y niveles">
+    <div class="drawer-header">
+      <span class="drawer-title">Categorías y Navegación</span>
+      <button id="nav-drawer-close" class="drawer-close" type="button" aria-label="Cerrar menú">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-category">
+        <div class="drawer-cat-title">Herramientas de estudio y léxico</div>
+        <ul class="drawer-links">
+          <li><a href="../index.html" class=""><span>Inicio y buscador unificado</span><span>→</span></a></li>
+          <li><a href="../index.html#tablas-flexion"><span>Tablas de flexión completa</span><span>→</span></a></li>
+          <li><a href="../index.html#explorador-wortfeld"><span>Wortfeld y Wortfamilie</span><span>→</span></a></li>
+          <li><a href="../index.html#entrenador-genero"><span>Entrenador der / die / das</span><span>→</span></a></li>
+          <li><a href="../index.html#curriculo-gramatical"><span>Currículo gramatical (92 temas)</span><span>→</span></a></li>
+        </ul>
+      </div>
+
+      <div class="drawer-category">
+        <div class="drawer-cat-title">Niveles del MCER (A1–C2)</div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">A1 · Acceso</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/a1-1.html" class="">A1.1</a><a href="../niveles/a1-2.html" class="">A1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">A2 · Plataforma</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/a2-1.html" class="">A2.1</a><a href="../niveles/a2-2.html" class="">A2.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">B1 · Umbral</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/b1-1.html" class="">B1.1</a><a href="../niveles/b1-2.html" class="">B1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">B2 · Avanzado</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/b2-1.html" class="">B2.1</a><a href="../niveles/b2-2.html" class="">B2.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">C1 · Dominio Operativo</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/c1-1.html" class="">C1.1</a><a href="../niveles/c1-2.html" class="">C1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">C2 · Dominio Avanzado</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/c2-1.html" class="active">C2.1</a><a href="../niveles/c2-2.html" class="">C2.2</a></div>
+          </div>
+        
+      </div>
+    </div>
+  </aside>
+    
+  <div class="page-shell">
+    <aside class="toc-sidebar" aria-label="Índice del subnivel">
+      <div class="toc-title">Temario C2.1 (5 temas)</div>
+      <ul class="toc-list">
+        <li><a href="#c2-1-t1"><span>1. Fraseología, modismos y construcciones idiomatizadas</span><span class="toc-badge" data-toc-topic="c2-1-t1">0/10</span></a></li><li><a href="#c2-1-t2"><span>2. Variación diatópica estándar: alemán de Alemania, Austria y Suiza</span><span class="toc-badge" data-toc-topic="c2-1-t2">0/10</span></a></li><li><a href="#c2-1-t3"><span>3. Registros lingüísticos y adecuación pragmática</span><span class="toc-badge" data-toc-topic="c2-1-t3">0/10</span></a></li><li><a href="#c2-1-t4"><span>4. Construcciones sintácticas complejas y estructuras incrustadas</span><span class="toc-badge" data-toc-topic="c2-1-t4">0/10</span></a></li><li><a href="#c2-1-t5"><span>5. Matices pragmáticos y retóricos</span><span class="toc-badge" data-toc-topic="c2-1-t5">0/10</span></a></li>
+      </ul>
+    </aside>
+    <main>
+      <section class="hero-card">
+        <h1>Nivel C2.1: Fraseología, Pluricentrismo D-A-CH y Retórica Pragmática</h1>
+        <p>Fraseología y Zwillingsformeln, variación estándar en Alemania, Austria y Suiza, adecuación de registros, Schachtelsätze y figuras retóricas.</p>
+        <div class="legend-bar">
+          <span><strong>Código cromático de casos:</strong></span>
+          <span class="badge-nom">Nominativ (Sujeto)</span>
+          <span class="badge-akk">Akkusativ (Obj. Directo)</span>
+          <span class="badge-dat">Dativ (Obj. Indirecto)</span>
+          <span class="badge-gen">Genitiv (Posesión / Régimen)</span>
+        </div>
+      </section>
+      
+        <article class="topic-card" id="c2-1-t1">
+          <div class="topic-header">
+            <h2>C2.1.1 · Fraseología, modismos y construcciones idiomatizadas (Phraseologie und Zwillingsformeln)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> La fraseología alemana abarca unidades poliléxicas con distintos grados de fijación morfosintáctica e idiomaticidad semántica: desde las <strong>fórmulas binomiales coordinadas (<em>Zwillingsformeln</em>)</strong>, a menudo unidas por aliteración o rima interna y con orden irreversible (<em>klipp und klar, fix und fertig, gang und gäbe</em>), hasta los <strong>modismos verbales (<em>Phraseolexeme</em>)</strong> cuyo significado global no es deducible composicionalmente de sus partes.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Fórmulas binomiales (<em>Zwillingsformeln</em>) esenciales:</strong>
+            <ul>
+              <li><em>klipp und klar:</em> alto y claro, sin rodeos.</li>
+              <li><em>gang und gäbe:</em> moneda corriente, habitual, de uso común.</li>
+              <li><em>fix und fertig:</em> completamente listo / totalmente agotado.</li>
+              <li><em>mit Ach und Krach:</em> a duras penas, por los pelos.</li>
+              <li><em>auf Biegen und Brechen:</em> a toda costa, caiga quien caiga.</li>
+              <li><em>null und nichtig:</em> nulo y sin valor (registro jurídico).</li>
+            </ul>
+          </li>
+          <li><strong>Modismos verbales cultos y coloquiales:</strong> <em>ins Schwarze treffen</em> (dar en el clavo), <em>Öl ins Feuer gießen</em> (echar leña al fuego), <em>jemandem einen Bären aufbinden</em> (tomarle el pelo / contar una trola a alguien), <em>den Nagel auf den Kopf treffen</em> (dar exactamente en el blanco), <em>etwas auf die lange Bank schieben</em> (dar largas a un asunto / posponer indefinidamente).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Expresión idiomática</th><th>Significado real</th><th>Registro / Rasgo</th></tr></thead>
+          <tbody>
+            <tr><td><strong>gang und gäbe sein</strong></td><td>ser habitual / práctica común</td><td>Estándar culto (aliteración <em>g-/g-</em>)</td></tr>
+            <tr><td><strong>null und nichtig</strong></td><td>nulo y sin efecto legal</td><td>Jurídico / administrativo</td></tr>
+            <tr><td><strong>etwas auf die lange Bank schieben</strong></td><td>postergar indefinidamente un asunto</td><td>Idiomático figurado</td></tr>
+            <tr><td><strong>mit Ach und Krach</strong></td><td>por los pelos / con gran dificultad</td><td>Coloquial expresivo (rima interna)</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Er hat die Prüfung zwar mit Ach und Krach bestanden, aber bestanden ist bestanden.</div>
+              <div class="es-translation">Aprobó el examen por los pelos, pero aprobado está.</div>
+              <div class="gloss-note">Binomial rimada con orden fijo e invariable.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Dieses Problem dürfen wir nicht länger auf die lange Bank schieben.</div>
+              <div class="es-translation">No debemos seguir dando largas a este problema.</div>
+              <div class="gloss-note">Modismo verbal con acusativo fijo.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-c2-1-t1" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="Habitual / moneda corriente">
+          <div class="q-prompt">1. ¿Qué significa la fórmula binomial <em>«gang und gäbe»</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t1-q1" value="Prohibido por ley"> <span>Prohibido por ley</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q1" value="Habitual / moneda corriente"> <span>Habitual / moneda corriente</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q1" value="Completamente destruido"> <span>Completamente destruido</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q1" value="Extremadamente raro"> <span>Extremadamente raro</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Habitual / moneda corriente — <em>In dieser Branche sind Überstunden gang und gäbe</em> = son lo habitual.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Posponer o dar largas a un asunto">
+          <div class="q-prompt">2. ¿Qué significa <em>«etwas auf die lange Bank schieben»</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t1-q2" value="Ahorrar dinero en el banco"> <span>Ahorrar dinero en el banco</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q2" value="Posponer o dar largas a un asunto"> <span>Posponer o dar largas a un asunto</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q2" value="Resolver un problema de inmediato"> <span>Resolver un problema de inmediato</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q2" value="Sentarse a descansar"> <span>Sentarse a descansar</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Posponer o dar largas a un asunto — Metáfora histórica procedente de los arcones/bancos donde se archivaban expedientes sin resolver.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="nichtig">
+          <div class="q-prompt">3. Completa la binomial: <em>Der Vertrag wurde für null und ___ (sin valor) erklärt.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> nichtig — <em>null und nichtig</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="klar">
+          <div class="q-prompt">4. Completa la binomial: <em>Sie sagte ihm klipp und ___ (claro), was sie dachte.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> klar — <em>klipp und klar</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Has dado exactamente en el clavo.">
+          <div class="q-prompt">5. Significado de <em>«mit deiner Analyse hast du ins Schwarze getroffen»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t1-q5" value="Has cometido un grave error."> <span>Has cometido un grave error.</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q5" value="Has dado exactamente en el clavo."> <span>Has dado exactamente en el clavo.</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q5" value="Has sido demasiado pesimista."> <span>Has sido demasiado pesimista.</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q5" value="Has llegado tarde."> <span>Has llegado tarde.</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Has dado exactamente en el clavo. — Metáfora del tiro al blanco (<em>ins Schwarze treffen</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Feuer">
+          <div class="q-prompt">6. Completa: <em>Mit deiner Bemerkung hast du nur noch Öl ins ___ (fuego) gegossen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> Feuer — <em>Öl ins Feuer gießen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="fertig">
+          <div class="q-prompt">7. Completa: <em>Nach dem Marathon war ich fix und ___ (agotado).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> fertig — <em>fix und fertig</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Por fosilización morfosintáctica y restricciones fonológicas de las Zwillingsformeln">
+          <div class="q-prompt">8. ¿Por qué no se puede invertir el orden de <em>«klipp und klar»</em> a <em>*«klar und klipp»</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t1-q8" value="Porque viola el caso dativo"> <span>Porque viola el caso dativo</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q8" value="Por fosilización morfosintáctica y restricciones fonológicas de las Zwillingsformeln"> <span>Por fosilización morfosintáctica y restricciones fonológicas de las Zwillingsformeln</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q8" value="Porque klipp es un verbo"> <span>Porque klipp es un verbo</span></label><label class="q-option"><input type="radio" name="c2-1-t1-q8" value="Sí se puede invertir"> <span>Sí se puede invertir</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Por fosilización morfosintáctica y restricciones fonológicas de las Zwillingsformeln — Las fórmulas binomiales presentan fijación irreversible.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Krach">
+          <div class="q-prompt">9. Completa: <em>Er hat die Aufnahmeprüfung mit Ach und ___ (por los pelos) geschafft.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> Krach — <em>mit Ach und Krach</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Kopf">
+          <div class="q-prompt">10. Completa: <em>Mit diesem Argument hast du den Nagel auf den ___ (cabeza) getroffen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> Kopf — <em>den Nagel auf den Kopf treffen</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('c2-1-t1')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('c2-1-t1')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="c2-1-t2">
+          <div class="topic-header">
+            <h2>C2.1.2 · Variación diatópica estándar: alemán de Alemania, Austria y Suiza (D-A-CH Plurizentrik)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> El alemán es una <strong>lengua pluricéntrica</strong> con tres variedades nacionales estándar codificadas: el alemán federal (<em>Bundesdeutsch</em>), el estándar austríaco (<em>Österreichisches Deutsch</em>, codificado en el <em>Österreichisches Wörterbuch</em>) y el estándar suizo (<em>Schweizer Hochdeutsch</em>). Las divergencias abarcan la ortografía (abolición de <strong>ß</strong> en Suiza y Liechtenstein en favor de <strong>ss</strong>), la morfología (selección de <em>sein</em> en Perfekt con verbos de posición en el sur, diferencias de género y <em>Fugenelemente</em>) y el léxico institucional y cotidiano (<em>Austriazismen</em> y <em>Helvetismen</em>).</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Ortografía suiza:</strong> En Suiza y Liechtenstein no existe la letra <strong>ß</strong>; se escribe siempre <strong>ss</strong> (<em>Strasse, gross, heissen</em>).</li>
+          <li><strong>Morfosintaxis regional estándar:</strong> En Austria, Suiza y el sur de Alemania, los verbos estáticos <em>sitzen, stehen, liegen</em> forman el <em>Perfekt</em> con <strong>sein</strong> (<em>ich bin gesessen, gestanden, gelegen</em>) en lugar de <em>haben</em> (<em>ich habe gesessen</em>, estándar septentrional). Asimismo, muchos compuestos llevan <em>-s-</em> en Austria/Suiza donde Alemania no lo usa (<em>Zugsverspätung, Aufnahmsprüfung</em>).</li>
+          <li><strong>Géneros divergentes:</strong> <em>das E-Mail</em> (AT/CH) vs. <em>die E-Mail</em> (DE); <em>das Teller</em> (AT/CH) vs. <em>der Teller</em> (DE); <em>der Radio</em> (CH) vs. <em>das Radio</em> (DE/AT).</li>
+          <li><strong>Léxico pluricéntrico esencial:</strong> <em>der Jänner / Februar</em> (AT) vs. <em>Januar / Februar</em> (DE/CH); <em>das Velo</em> (CH) vs. <em>das Fahrrad</em> (DE/AT); <em>parkieren</em> (CH) vs. <em>parken</em> (DE/AT); <em>die Matura</em> (AT/CH) vs. <em>das Abitur</em> (DE); <em>heuer</em> (AT/Baviera) = «este año» (<em>dieses Jahr</em>).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Alemania (DE)</th><th>Austria (AT)</th><th>Suiza (CH)</th><th>Significado</th></tr></thead>
+          <tbody>
+            <tr><td><em>das Abitur</em></td><td><em>die Matura</em></td><td><em>die Matura / Matur</em></td><td>examen de bachillerato</td></tr>
+            <tr><td><em>das Fahrrad</em></td><td><em>das Fahrrad / Rad</em></td><td><em>das Velo</em></td><td>bicicleta</td></tr>
+            <tr><td><em>parken</em></td><td><em>parken</em></td><td><em>parkieren</em></td><td>aparcar</td></tr>
+            <tr><td><em>die Tomate / Kartoffel</em></td><td><em>der Paradeiser / Erdapfel</em></td><td><em>die Tomate / Kartoffel</em></td><td>tomate / patata</td></tr>
+            <tr><td><em>die Straße (con ß)</em></td><td><em>die Straße (con ß)</em></td><td><em>die Strasse (con ss)</em></td><td>calle</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">In Wien bin ich zwei Stunden im Kaffeehaus gesessen.</div>
+              <div class="es-translation">En Viena estuve sentado dos horas en el café.</div>
+              <div class="gloss-note">Uso estándar austríaco/meridional de <em>sein</em> con <em>sitzen</em>.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">In Zürich darf man sein Velo nur an markierten Plätzen parkieren.</div>
+              <div class="es-translation">En Zúrich solo se permite aparcar la bicicleta en lugares señalizados.</div>
+              <div class="gloss-note">Helvetismos estándar: <em>Velo</em> y <em>parkieren</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-c2-1-t2" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="Sustituye siempre la ß por ss">
+          <div class="q-prompt">1. ¿Qué rasgo ortográfico distingue oficialmente al estándar escrito de Suiza?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t2-q1" value="No usa mayúsculas en sustantivos"> <span>No usa mayúsculas en sustantivos</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q1" value="Sustituye siempre la ß por ss"> <span>Sustituye siempre la ß por ss</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q1" value="No usa Umlaut (ä, ö, ü)"> <span>No usa Umlaut (ä, ö, ü)</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q1" value="Escribe todos los verbos al principio"> <span>Escribe todos los verbos al principio</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Sustituye siempre la ß por ss — En Suiza y Liechtenstein se emplea exclusivamente <em>ss</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="die Matura">
+          <div class="q-prompt">2. ¿Cómo se llama el examen final de secundaria en Austria y Suiza?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t2-q2" value="das Abitur"> <span>das Abitur</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q2" value="die Matura"> <span>die Matura</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q2" value="das Diplom"> <span>das Diplom</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q2" value="die Prüfung"> <span>die Prüfung</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> die Matura — <em>die Matura</em> (AT/CH) corresponde a <em>das Abitur</em> (DE).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Jänner">
+          <div class="q-prompt">3. Escribe el equivalente austríaco estándar de <em>Januar</em>:</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> Jänner — En Austria enero se denomina oficialmente <em>Jänner</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Velo">
+          <div class="q-prompt">4. Escribe el helvetismo estándar para <em>Fahrrad</em> (bicicleta):</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> Velo — <em>das Velo</em> (préstamo del francés adaptado al estándar suizo).</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="sein">
+          <div class="q-prompt">5. ¿Qué auxiliar usan <em>sitzen, stehen, liegen</em> en Perfekt en Austria, Suiza y sur de Alemania?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t2-q5" value="haben"> <span>haben</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q5" value="sein"> <span>sein</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q5" value="werden"> <span>werden</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q5" value="tun"> <span>tun</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> sein — <em>ich bin gesessen / gestanden / gelegen</em> es estándar en el área meridional D-A-CH.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="heuer">
+          <div class="q-prompt">6. Escribe el adverbio austríaco/bávaro equivalente a <em>«dieses Jahr»</em>:</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> heuer — <em>heuer</em> significa «este año».</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="parkieren">
+          <div class="q-prompt">7. Escribe el verbo suizo estándar equivalente a <em>parken</em>:</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> parkieren — <em>parkieren</em> es la forma estándar en Suiza.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Que existen varios centros nacionales con variedades estándar propias y legítimas (DE, AT, CH)">
+          <div class="q-prompt">8. ¿Qué significa el concepto sociolingüístico de <em>lengua pluricéntrica</em> aplicado al alemán?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t2-q8" value="Que solo Berlín fija la norma"> <span>Que solo Berlín fija la norma</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q8" value="Que existen varios centros nacionales con variedades estándar propias y legítimas (DE, AT, CH)"> <span>Que existen varios centros nacionales con variedades estándar propias y legítimas (DE, AT, CH)</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q8" value="Que es una lengua muerta"> <span>Que es una lengua muerta</span></label><label class="q-option"><input type="radio" name="c2-1-t2-q8" value="Que no tiene gramática escrita"> <span>Que no tiene gramática escrita</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Que existen varios centros nacionales con variedades estándar propias y legítimas (DE, AT, CH) — Definición de pluricentrismo lingüístico (Clyne / Ammon).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Strasse">
+          <div class="q-prompt">9. Escribe la palabra <em>Straße</em> según la norma ortográfica suiza:</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> Strasse — Sin <em>ß</em>: <em>Strasse</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Erdapfel">
+          <div class="q-prompt">10. Escribe el equivalente austríaco para <em>Kartoffel</em> (patata): <em>der ___</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> Erdapfel — <em>der Erdapfel</em> (plural: <em>Erdäpfel</em>).</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('c2-1-t2')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('c2-1-t2')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="c2-1-t3">
+          <div class="topic-header">
+            <h2>C2.1.3 · Registros lingüísticos y adecuación pragmática (Registerwechsel: Amtsdeutsch, Wissenschaftssprache, Umgangssprache)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> El dominio de nivel C2 exige modular el registro según el dominio comunicativo: desde la <strong>Umgangssprache</strong> (coloquial: apócopes como <em>ich hab’, ’ne</em>, partículas modales abundantes, <em>Perfekt</em> y <em>von + Dativ</em>) hasta la <strong>Wissenschaftssprache</strong> (lenguaje académico: desagentivación, pasiva y <em>Passiversatzformen</em>, <em>Nominalstil</em>, cautela epistémica o <em>Hedging</em>) y el <strong>Amtsdeutsch</strong> (lenguaje jurídico-administrativo).</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Cautela académica (<em>Hedging</em>) en Wissenschaftssprache:</strong> En alemán científico se evitan afirmaciones categóricas absolutas mediante fórmulas atenuadoras: <em>Es liegt die Vermutung nahe, dass...</em> («Cabe suponer que...»); <em>Die Befunde deuten darauf hin, dass...</em> («Los hallazgos apuntan a que...»); <em>Dies lässt sich dahingehend interpretieren, dass...</em></li>
+          <li><strong>Desagentivación (<em>Agensschwund</em>):</strong> Sustitución de <em>ich/wir</em> por construcciones impersonales (<em>Es lässt sich feststellen...</em>, <em>Im Folgenden wird untersucht...</em>).</li>
+          <li><strong>Marcadores de registro coloquial vs. formal:</strong> <em>kriegen</em> (coloq.) vs. <em>erhalten / bekommen</em> (formal); <em>kaputt</em> (coloq.) vs. <em>defekt / beschädigt</em> (formal); <em>wegen dem Regen</em> (coloq.) vs. <em>wegen des Regens</em> (estándar/formal).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Coloquial (<em>Umgangssprache</em>)</th><th>Estándar / Formal (<em>Schriftsprache</em>)</th><th>Rasgo lingüístico</th></tr></thead>
+          <tbody>
+            <tr><td><em>Ich hab’ keinen Bock darauf.</em></td><td><em>Ich habe daran kein Interesse.</em></td><td>Léxico idiomático + régimen preposicional</td></tr>
+            <tr><td><em>Man kann das leicht sehen.</em></td><td><em>Dies lässt sich unschwer erkennen.</em></td><td><em>Passiversatzform</em> + litotes culta</td></tr>
+            <tr><td><em>Ich finde, das stimmt nicht.</em></td><td><em>Diese These erweist sich als unhaltbar.</em></td><td>Desagentivación académica</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Im Rahmen der vorliegenden Untersuchung wird der Frage nachgegangen, inwieweit...</div>
+              <div class="es-translation">En el marco de la presente investigación se analiza hasta qué punto...</div>
+              <div class="gloss-note">Estilo académico impersonal con pasiva y oración interrogativa indirecta.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Es bleibt abzuwarten, ob sich diese Entwicklung langfristig durchsetzt.</div>
+              <div class="es-translation">Queda por ver si esta evolución se consolida a largo plazo.</div>
+              <div class="gloss-note">Fórmula epistémica de cautela argumentativa.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-c2-1-t3" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="Im vorliegenden Kapitel wird untersucht...">
+          <div class="q-prompt">1. Equivalente académico desagentivado de <em>«In diesem Kapitel untersuche ich...»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t3-q1" value="Ich gucke mir in diesem Kapitel an..."> <span>Ich gucke mir in diesem Kapitel an...</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q1" value="Im vorliegenden Kapitel wird untersucht..."> <span>Im vorliegenden Kapitel wird untersucht...</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q1" value="Man schaut mal in diesem Kapitel..."> <span>Man schaut mal in diesem Kapitel...</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q1" value="Ich will in diesem Kapitel untersuchen..."> <span>Ich will in diesem Kapitel untersuchen...</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Im vorliegenden Kapitel wird untersucht... — Uso de pasiva impersonal y participio atributivo (<em>vorliegend</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Ich habe dein Schreiben erhalten.">
+          <div class="q-prompt">2. Equivalente formal de <em>«Ich habe deinen Brief gekriegt»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t3-q2" value="Ich habe dein Schreiben erhalten."> <span>Ich habe dein Schreiben erhalten.</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q2" value="Ich kriegte deinen Brief."> <span>Ich kriegte deinen Brief.</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q2" value="Dein Brief kam bei mir rein."> <span>Dein Brief kam bei mir rein.</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q2" value="Ich hab deine Post."> <span>Ich hab deine Post.</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Ich habe dein Schreiben erhalten. — <em>das Schreiben</em> y <em>erhalten</em> pertenecen al registro epistolar/administrativo formal.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="darauf">
+          <div class="q-prompt">3. Completa la fórmula académica de cautela: <em>Die Daten deuten ___ hin, dass ein Zusammenhang besteht.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> darauf — <em>darauf hindeuten, dass ...</em> («apuntar a que...»).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="erwies">
+          <div class="q-prompt">4. Completa con el verbo culto de «resultar ser / revelarse como»: <em>Die Hypothese ___ (erweisen, sich) als zutreffend.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> erwies — <em>sich als + adjetivo erweisen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Desagentivación (pasiva, construcciones impersonales) y nominalización">
+          <div class="q-prompt">5. ¿Qué fenómeno caracteriza al estilo científico alemán (<em>Wissenschaftssprache</em>)?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t3-q5" value="Uso constante de la 1.ª persona singular (ich)"> <span>Uso constante de la 1.ª persona singular (ich)</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q5" value="Desagentivación (pasiva, construcciones impersonales) y nominalización"> <span>Desagentivación (pasiva, construcciones impersonales) y nominalización</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q5" value="Uso de apócopes coloquiales"> <span>Uso de apócopes coloquiales</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q5" value="Ausencia de oraciones subordinadas"> <span>Ausencia de oraciones subordinadas</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Desagentivación (pasiva, construcciones impersonales) y nominalización — Rasgos definitorios del alemán académico.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Vermutung">
+          <div class="q-prompt">6. Completa: <em>Es liegt die ___ (suposición) nahe, dass weitere Faktoren eine Rolle spielen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> Vermutung — Colocación académica: <em>Es liegt die Vermutung nahe, dass...</em></div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="defekt">
+          <div class="q-prompt">7. Sustituye el coloquial <em>kaputt</em> por su adjetivo técnico formal: <em>Das Gerät ist ___ (defectuoso).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> defekt — <em>defekt</em> (o <em>beschädigt</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Indagar / investigar una cuestión">
+          <div class="q-prompt">8. ¿Qué significa el verbo de registro culto <em>«einer Frage nachgehen»</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t3-q8" value="Ignorar una pregunta"> <span>Ignorar una pregunta</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q8" value="Indagar / investigar una cuestión"> <span>Indagar / investigar una cuestión</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q8" value="Hacer una pregunta tonta"> <span>Hacer una pregunta tonta</span></label><label class="q-option"><input type="radio" name="c2-1-t3-q8" value="Responder sin pensar"> <span>Responder sin pensar</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Indagar / investigar una cuestión — <em>einer Frage / einem Problem nachgehen (+ Dativ)</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="abzuwarten">
+          <div class="q-prompt">9. Completa: <em>Es bleibt ___ (abwarten, Gerundivo: zu + Inf.), wie sich die Lage entwickelt.</em> (dos palabras)</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> abzuwarten — <em>Es bleibt abzuwarten, ob/wie...</em> (una sola palabra en verbo separable).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Bezüglich">
+          <div class="q-prompt">10. Completa con la preposición formal: <em>___ (Con referencia a) Ihr Schreiben vom 3. März...</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> Bezüglich — <em>Bezüglich + Genitiv</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('c2-1-t3')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('c2-1-t3')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="c2-1-t4">
+          <div class="topic-header">
+            <h2>C2.1.4 · Construcciones sintácticas complejas y estructuras incrustadas (Schachtelsätze)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> La prosa ensayística, filosófica y jurídica alemana recurre con frecuencia a las <strong>oraciones incrustadas (<em>Schachtelsätze</em>)</strong>, en las que una oración de relativo o una subordinada adverbial se inserta en el interior del <em>Mittelfeld</em> de la oración matriz, generando una acumulación de verbos finitos y no finitos al final de la cláusula.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Jerarquía de cierre verbal en subordinadas anidadas:</strong> Cuando una subordinada contiene a su vez otra subordinada o una construcción infinitiva, cada nivel cierra su propio paréntesis antes de retomar la proposición matriz: <em>Der Vorschlag, <b>den die Kommission, nachdem sie alle Gutachten geprüft hatte, vorlegte</b>, wurde angenommen.</em></li>
+          <li><strong>Desambiguación mediante signos de puntuación y concordancia:</strong> En el análisis de <em>Schachtelsätze</em>, el número y persona de cada verbo finito al final permite emparejarlo inequívocamente con su respectivo sujeto.</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Nivel sintáctico</th><th>Constituyente</th><th>Cierre verbal correspondiente</th></tr></thead>
+          <tbody>
+            <tr><td>Nivel 1 (Matriz)</td><td><em>Der Vertrag, ...</em></td><td><em>... <strong>wurde</strong> gestern <strong>unterzeichnet</strong>.</em></td></tr>
+            <tr><td>Nivel 2 (Relativa)</td><td><em>... den beide Parteien, ...</em></td><td><em>... <strong>ausgehandelt hatten</strong>, ...</em></td></tr>
+            <tr><td>Nivel 3 (Temporal incrustada)</td><td><em>... nachdem lange <strong>gestritten worden war</strong>, ...</em></td><td>(cierra Nivel 3 antes de <em>ausgehandelt hatten</em>)</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Die Erkenntnis, dass Phänomene, die lange als unbedeutend galten, tiefgreifende Folgen haben können, hat sich durchgesetzt.</div>
+              <div class="es-translation">La constatación de que fenómenos que durante mucho tiempo se consideraron insignificantes pueden tener consecuencias profundas se ha impuesto.</div>
+              <div class="gloss-note">Tres niveles de incrustación resueltos mediante puntuación precisa.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-c2-1-t4" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="La inserción de una o varias subordinadas dentro de otra oración matriz">
+          <div class="q-prompt">1. ¿Qué caracteriza estructuralmente a un <em>Schachtelsatz</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t4-q1" value="Una oración sin verbos"> <span>Una oración sin verbos</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q1" value="La inserción de una o varias subordinadas dentro de otra oración matriz"> <span>La inserción de una o varias subordinadas dentro de otra oración matriz</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q1" value="Una lista de palabras sueltas"> <span>Una lista de palabras sueltas</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q1" value="Una pregunta retórica"> <span>Una pregunta retórica</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> La inserción de una o varias subordinadas dentro de otra oración matriz — Incrustación recursiva en el interior de la cláusula superior.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="ist berühmt">
+          <div class="q-prompt">2. En <em>«Das Buch, das der Autor, der gestern starb, geschrieben hat, ist berühmt»</em>, ¿qué verbo corresponde a <em>Das Buch</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t4-q2" value="starb"> <span>starb</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q2" value="geschrieben hat"> <span>geschrieben hat</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q2" value="ist berühmt"> <span>ist berühmt</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q2" value="der Autor"> <span>der Autor</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> ist berühmt — El predicado de la oración matriz cierra el periodo externo.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="hatte">
+          <div class="q-prompt">3. Completa el verbo de la relativa interna: <em>Die Studie, die Ergebnisse, die niemand erwartet ___ (haben, Prät.), präsentiert, sorgt für Aufsehen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> hatte — <em>niemand</em> (3.ª singular) → <em>erwartet hatte</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="überrascht">
+          <div class="q-prompt">4. Completa el verbo de la matriz: <em>Dass jemand, der so viel Erfahrung besitzt, einen solchen Fehler begeht, ___ (überraschen, Präs.) mich.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> überrascht — Toda la oración subjetiva con <em>Dass...</em> actúa como sujeto singular → <em>überrascht</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Delimitan estrictamente el inicio y el cierre de cada cláusula incrustada">
+          <div class="q-prompt">5. ¿Qué función cumplen las comas en los <em>Schachtelsätze</em> alemanes?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t4-q5" value="Son puramente decorativas"> <span>Son puramente decorativas</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q5" value="Delimitan estrictamente el inicio y el cierre de cada cláusula incrustada"> <span>Delimitan estrictamente el inicio y el cierre de cada cláusula incrustada</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q5" value="Solo se usan antes de und"> <span>Solo se usan antes de und</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q5" value="Se omiten en textos largos"> <span>Se omiten en textos largos</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Delimitan estrictamente el inicio y el cierre de cada cláusula incrustada — La puntuación sintáctica alemana es obligatoria para marcar los límites de cláusula.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="haben">
+          <div class="q-prompt">6. Completa: <em>Der Plan, den wir, obwohl viele Bedenken bestanden, umgesetzt ___ (haben, Präs.), funktioniert.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> haben — Sujeto de la relativa: <em>wir</em> → <em>umgesetzt haben</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="irrt">
+          <div class="q-prompt">7. Completa: <em>Wer glaubt, dass Probleme, wenn man sie ignoriert, von selbst verschwinden, ___ (irren, sich, Präs.).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> irrt — Sujeto de la matriz: <em>Wer...</em> (singular) → <em>irrt sich</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Transformar parte de las subordinadas en atributos participiales o sintagmas nominales, o dividir la oración">
+          <div class="q-prompt">8. Estrategia estilística recomendada en C2 cuando un <em>Schachtelsatz</em> compromete la legibilidad:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t4-q8" value="Añadir más comas sin verbos"> <span>Añadir más comas sin verbos</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q8" value="Transformar parte de las subordinadas en atributos participiales o sintagmas nominales, o dividir la oración"> <span>Transformar parte de las subordinadas en atributos participiales o sintagmas nominales, o dividir la oración</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q8" value="Eliminar los artículos"> <span>Eliminar los artículos</span></label><label class="q-option"><input type="radio" name="c2-1-t4-q8" value="Usar solo infinitivos"> <span>Usar solo infinitivos</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Transformar parte de las subordinadas en atributos participiales o sintagmas nominales, o dividir la oración — Equilibrio entre complejidad sintáctica y claridad comunicativa.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="ist">
+          <div class="q-prompt">9. Completa: <em>Die Tatsache, dass alles, was er vorhergesagt hatte, eingetroffen ___ (sein, Präs.), beweist seine Kompetenz.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> ist — Sujeto de la completiva: <em>alles</em> (singular) → <em>eingetroffen ist</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="wurde">
+          <div class="q-prompt">10. Completa: <em>Der Bericht, dem niemand, der die Fakten kannte, Glauben schenkte, ___ (werden, Prät.) zurückgezogen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> wurde — Sujeto de la matriz: <em>Der Bericht</em> (singular) → <em>wurde zurückgezogen</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('c2-1-t4')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('c2-1-t4')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="c2-1-t5">
+          <div class="topic-header">
+            <h2>C2.1.5 · Matices pragmáticos y retóricos (Ironie, Litotes, Euphemismus, Modalität)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> En el nivel C2, la competencia pragmática incluye el manejo de figuras de atenuación y énfasis como la <strong>litotes</strong> (negación de lo contrario para afirmar con elegancia, ej. <em>nicht unerheblich</em> = «considerable», <em>nicht unproblematisch</em> = «bastante problemático»), el <strong>eufemismo institucional</strong> y los marcadores léxicos de ironía o distanciamiento (<em>bekanntlich, wohlgemerkt, bezeichnenderweise, angeblich</em>).</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Litotes culta (doble negación atenuadora):</strong> Muy frecuente en el ensayo y la crítica académica: <em>nicht selten</em> (= a menudo), <em>nicht zuletzt</em> (= sobre todo / en gran medida), <em>nicht unumstritten</em> (= polémico), <em>keineswegs unbedeutend</em> (= muy relevante).</li>
+          <li><strong>Adverbios de comentario del hablante (<em>Kommentaradverbien</em>):</strong>
+            <ul>
+              <li><em>bezeichnenderweise:</em> significativamente / de manera reveladora.</li>
+              <li><em>bedauerlicherweise:</em> lamentablemente.</li>
+              <li><em>erfreulicherweise:</em> afortunadamente.</li>
+              <li><em>wohlgemerkt:</em> nótese bien / téngase en cuenta.</li>
+              <li><em>angeblich / vermeintlich:</em> supuestamente / presuntamente (marca escepticismo).</li>
+            </ul>
+          </li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Expresión atenuada / retórica</th><th>Significado pragmático directo</th><th>Recurso</th></tr></thead>
+          <tbody>
+            <tr><td><strong>nicht unerheblich</strong></td><td>considerable / sustancial</td><td>Litotes</td></tr>
+            <tr><td><strong>nicht zuletzt</strong></td><td>en gran medida / muy especialmente</td><td>Litotes enfática</td></tr>
+            <tr><td><strong>bezeichnenderweise</strong></td><td>de forma muy reveladora (con matiz crítico)</td><td>Adverbio evaluativo</td></tr>
+            <tr><td><strong>angeblich / vermeintlich</strong></td><td>supuestamente (el hablante no lo cree)</td><td>Marcador epistémico de duda</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Dieser Faktor hat nicht zuletzt aufgrund der geopolitischen Lage an Bedeutung gewonnen.</div>
+              <div class="es-translation">Este factor ha ganado importancia, muy especialmente a causa de la situación geopolítica.</div>
+              <div class="gloss-note"><em>nicht zuletzt</em> focaliza la causa principal con elegancia.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Bezeichnenderweise fehlte genau dieser Punkt im Abschlussbericht.</div>
+              <div class="es-translation">Significativamente, faltaba precisamente ese punto en el informe final.</div>
+              <div class="gloss-note"><em>Bezeichnenderweise</em> en Posición I orienta la interpretación crítica del lector.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-c2-1-t5" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="Considerable / bastante importante">
+          <div class="q-prompt">1. ¿Qué significa la litotes <em>«nicht unerheblich»</em>?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t5-q1" value="Insignificante"> <span>Insignificante</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q1" value="Considerable / bastante importante"> <span>Considerable / bastante importante</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q1" value="Completamente falso"> <span>Completamente falso</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q1" value="Imposible de medir"> <span>Imposible de medir</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Considerable / bastante importante — Negación del antónimo (<em>unerheblich</em> = insignificante) para afirmar con moderación.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="angeblich">
+          <div class="q-prompt">2. ¿Qué adverbio evaluativo significa «supuestamente / presuntamente» marcando escepticismo del hablante?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t5-q2" value="erfreulicherweise"> <span>erfreulicherweise</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q2" value="bekanntlich"> <span>bekanntlich</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q2" value="angeblich"> <span>angeblich</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q2" value="glücklicherweise"> <span>glücklicherweise</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> angeblich — <em>angeblich</em> (y <em>vermeintlich</em>) indican distancia epistémica.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="unumstritten">
+          <div class="q-prompt">3. Completa la litotes: <em>Seine Theorie ist keineswegs ___ (indiscutible, antónimo de umstritten).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> unumstritten — <em>keineswegs unumstritten</em> = «en absoluto indiscutible / muy debatida».</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Bedauerlicherweise">
+          <div class="q-prompt">4. Completa el adverbio evaluativo: <em>___ (Lamentablemente) konnten nicht alle Anträge berücksichtigt werden.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> Bedauerlicherweise — <em>Bedauerlicherweise</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Muy especialmente / en no menor medida">
+          <div class="q-prompt">5. Significado pragmático de <em>«nicht zuletzt»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t5-q5" value="Por última vez"> <span>Por última vez</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q5" value="Muy especialmente / en no menor medida"> <span>Muy especialmente / en no menor medida</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q5" value="Nunca jamás"> <span>Nunca jamás</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q5" value="Al final de la fila"> <span>Al final de la fila</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Muy especialmente / en no menor medida — Fórmula focalizadora de gran uso en alemán culto.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="wohlgemerkt">
+          <div class="q-prompt">6. Completa: <em>Das ist, ___ (téngase en cuenta / nótese bien), erst der Anfang der Reform.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> wohlgemerkt — <em>wohlgemerkt</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Bekanntlich">
+          <div class="q-prompt">7. Completa: <em>___ (Como es sabido) führt ein höherer CO₂-Ausstoß zur Erderwärmung.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> Bekanntlich — <em>Bekanntlich</em> apela al conocimiento compartido.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Litotes">
+          <div class="q-prompt">8. ¿Qué figura retórica es <em>«Das war keine schlechte Leistung»</em> para elogiar un gran resultado?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="c2-1-t5-q8" value="Hipérbole"> <span>Hipérbole</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q8" value="Litotes"> <span>Litotes</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q8" value="Pleonasmo"> <span>Pleonasmo</span></label><label class="q-option"><input type="radio" name="c2-1-t5-q8" value="Anáfora"> <span>Anáfora</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Litotes — Atenuación mediante la negación de lo contrario.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Bezeichnenderweise">
+          <div class="q-prompt">9. Completa: <em>___ (De manera reveladora/significativa) schwieg der Minister zu diesem Vorwurf.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> Bezeichnenderweise — <em>Bezeichnenderweise</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="gering">
+          <div class="q-prompt">10. Completa la litotes: <em>Die Kosten sind nicht ___ (despreciable / bajo: gering).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> gering — <em>nicht gering</em> = «cuantiosos».</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('c2-1-t5')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('c2-1-t5')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+      <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:2rem;"><a href="c1-2.html" class="btn-link secondary">← Anterior: C1.2</a><a href="c2-2.html" class="btn-link">Siguiente: C2.2 →</a></div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="cc-footer-wrap">
+      <p class="cc-attribution-line">
+        <a href="https://laarbelaezo.github.io/Umlaut-Deutschlab/" target="_blank" rel="noopener noreferrer">Umlaut · Deutschlab</a> © 2026 por <a href="https://github.com/laarbelaezo" target="_blank" rel="noopener noreferrer">Leonardo Alfonso Arbeláez Olarte</a> está bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener noreferrer">Creative Commons Atribución-CompartirIgual 4.0 Internacional</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" class="cc-icon-img"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" class="cc-icon-img"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA" class="cc-icon-img">
+      </p>
+      <p class="cc-data-note">Base léxica derivada de <a href="https://kaikki.org/" target="_blank" rel="noopener noreferrer">Kaikki.org</a> / <a href="https://www.wiktionary.org/" target="_blank" rel="noopener noreferrer">Wiktionary</a> bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA</a>.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/progress.js"></script>
+  <script src="../assets/js/exercises.js"></script>
+</body>
+</html>

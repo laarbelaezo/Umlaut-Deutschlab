@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="../assets/img/umlaut-icon.png">
+  <title>A2.1 | Umlaut · Deutschlab</title>
+  <link rel="stylesheet" href="../assets/css/tokens.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/exercises.css">
+</head>
+<body>
+  
+      <header class="site-header">
+    <nav class="nav-container" aria-label="Navegación principal">
+      <a href="../index.html" class="brand"><img src="../assets/img/umlaut-icon.png" alt="Umlaut" class="brand-icon"><span>Umlaut</span><span class="brand-sub">Deutschlab</span></a>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button">Modo claro</button>
+        <button id="nav-menu-toggle" class="hamburger-btn" type="button" aria-expanded="false" aria-controls="nav-drawer" aria-label="Abrir menú de categorías y navegación">
+          <span class="hamburger-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>Menú</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <div id="nav-backdrop" class="nav-backdrop"></div>
+  <aside id="nav-drawer" class="nav-drawer" aria-label="Categorías y niveles">
+    <div class="drawer-header">
+      <span class="drawer-title">Categorías y Navegación</span>
+      <button id="nav-drawer-close" class="drawer-close" type="button" aria-label="Cerrar menú">✕</button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-category">
+        <div class="drawer-cat-title">Herramientas de estudio y léxico</div>
+        <ul class="drawer-links">
+          <li><a href="../index.html" class=""><span>Inicio y buscador unificado</span><span>→</span></a></li>
+          <li><a href="../index.html#tablas-flexion"><span>Tablas de flexión completa</span><span>→</span></a></li>
+          <li><a href="../index.html#explorador-wortfeld"><span>Wortfeld y Wortfamilie</span><span>→</span></a></li>
+          <li><a href="../index.html#entrenador-genero"><span>Entrenador der / die / das</span><span>→</span></a></li>
+          <li><a href="../index.html#curriculo-gramatical"><span>Currículo gramatical (92 temas)</span><span>→</span></a></li>
+        </ul>
+      </div>
+
+      <div class="drawer-category">
+        <div class="drawer-cat-title">Niveles del MCER (A1–C2)</div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">A1 · Acceso</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/a1-1.html" class="">A1.1</a><a href="../niveles/a1-2.html" class="">A1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">A2 · Plataforma</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/a2-1.html" class="active">A2.1</a><a href="../niveles/a2-2.html" class="">A2.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">B1 · Umbral</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/b1-1.html" class="">B1.1</a><a href="../niveles/b1-2.html" class="">B1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">B2 · Avanzado</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/b2-1.html" class="">B2.1</a><a href="../niveles/b2-2.html" class="">B2.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">C1 · Dominio Operativo</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/c1-1.html" class="">C1.1</a><a href="../niveles/c1-2.html" class="">C1.2</a></div>
+          </div>
+        
+          <div class="drawer-level-group">
+            <div class="drawer-level-label">C2 · Dominio Avanzado</div>
+            <div class="drawer-sublevel-row"><a href="../niveles/c2-1.html" class="">C2.1</a><a href="../niveles/c2-2.html" class="">C2.2</a></div>
+          </div>
+        
+      </div>
+    </div>
+  </aside>
+    
+  <div class="page-shell">
+    <aside class="toc-sidebar" aria-label="Índice del subnivel">
+      <div class="toc-title">Temario A2.1 (8 temas)</div>
+      <ul class="toc-list">
+        <li><a href="#a2-1-t1"><span>1. Oraciones subordinadas</span><span class="toc-badge" data-toc-topic="a2-1-t1">0/10</span></a></li><li><a href="#a2-1-t2"><span>2. Verbos reflexivos</span><span class="toc-badge" data-toc-topic="a2-1-t2">0/10</span></a></li><li><a href="#a2-1-t3"><span>3. Wechselpräpositionen</span><span class="toc-badge" data-toc-topic="a2-1-t3">0/10</span></a></li><li><a href="#a2-1-t4"><span>4. El caso genitivo</span><span class="toc-badge" data-toc-topic="a2-1-t4">0/10</span></a></li><li><a href="#a2-1-t5"><span>5. Adverbios pronominales</span><span class="toc-badge" data-toc-topic="a2-1-t5">0/10</span></a></li><li><a href="#a2-1-t6"><span>6. Declinación del adjetivo atributivo</span><span class="toc-badge" data-toc-topic="a2-1-t6">0/10</span></a></li><li><a href="#a2-1-t7"><span>7. Pronombres indefinidos</span><span class="toc-badge" data-toc-topic="a2-1-t7">0/10</span></a></li><li><a href="#a2-1-t8"><span>8. Artículos y pronombres demostrativos</span><span class="toc-badge" data-toc-topic="a2-1-t8">0/10</span></a></li>
+      </ul>
+    </aside>
+    <main>
+      <section class="hero-card">
+        <h1>Nivel A2.1: Subordinación, Reflexividad, Genitivo y Declinación Adjetival</h1>
+        <p>Oraciones subordinadas (Verbletzt), verbos reflexivos, Wechselpräpositionen (Wo/Wohin), genitivo, adverbios pronominales, declinación del adjetivo e indefinidos.</p>
+        <div class="legend-bar">
+          <span><strong>Código cromático de casos:</strong></span>
+          <span class="badge-nom">Nominativ (Sujeto)</span>
+          <span class="badge-akk">Akkusativ (Obj. Directo)</span>
+          <span class="badge-dat">Dativ (Obj. Indirecto)</span>
+          <span class="badge-gen">Genitiv (Posesión / Régimen)</span>
+        </div>
+      </section>
+      
+        <article class="topic-card" id="a2-1-t1">
+          <div class="topic-header">
+            <h2>A2.1.1 · Oraciones subordinadas (Nebensätze): weil, da, dass y wenn</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> En el modelo topológico alemán, la conjunción subordinante ocupa la posición izquierda del paréntesis oracional (<em>linke Satzklammer</em>), bloqueando la subida del verbo finito y forzando la estructura asimétrica <strong>Verbo al final</strong> (<em>Verbletztstellung</em>). Si la subordinada encabeza el periodo, ocupa íntegramente el <em>Vorfeld</em> de la principal, por lo que el verbo de la principal sigue inmediatamente después de la coma.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Regla de oro sintáctica:</strong> En toda oración introducida por <em>weil, da, dass, wenn</em>, el verbo conjugado pasa al final absoluto (<em>... weil ich heute krank <b>bin</b></em>). Si hay un verbo separable, se vuelve a unir al final (<em>... weil der Zug um 8 Uhr <b>abfährt</b></em>). Si hay modal o auxiliar, el verbo conjugado va al final detrás del infinitivo o participio (<em>... dass er kommen <b>kann</b></em>).</li>
+          <li><strong>weil vs. da (causales):</strong> Ambas significan «porque / puesto que». <em>weil</em> introduce información nueva o focalizada y responde a <em>Warum?</em>; <em>da</em> suele encabezar la oración cuando la causa es conocida por el interlocutor.</li>
+          <li><strong>dass (completivas):</strong> Introduce proposiciones sustantivas de objeto o sujeto («que», ej. <em>Ich hoffe, dass du Zeit hast</em>).</li>
+          <li><strong>wenn (condicionales y temporales):</strong> Expresa condición real («si») o repetición temporal («cuando / siempre que»).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Orden</th><th><em>Vorfeld</em> (Pos. I)</th><th>Verbo principal (Pos. II)</th><th><em>Mittelfeld</em></th><th>Subordinada (<em>Verbletzt</em>)</th></tr></thead>
+          <tbody>
+            <tr><td>Principal + Subordinada</td><td>Ich</td><td><strong>bleibe</strong></td><td>zu Hause,</td><td><strong>weil</strong> ich Fieber <strong>habe</strong>.</td></tr>
+            <tr><td>Subordinada + Principal</td><td><strong>Weil</strong> ich Fieber <strong>habe</strong>,</td><td><strong>bleibe</strong></td><td>ich zu Hause.</td><td>—</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Ich weiß, dass er morgen nach Wien fliegt.</div>
+              <div class="es-translation">Sé que mañana vuela a Viena.</div>
+              <div class="gloss-note">Oración completiva con <em>dass</em>; el verbo <em>fliegt</em> cierra la subordinada.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Wenn das Wetter schön ist, gehen wir wandern.</div>
+              <div class="es-translation">Si hace buen tiempo, vamos de senderismo.</div>
+              <div class="gloss-note">La subordinada ocupa el <em>Vorfeld</em>; tras la coma sigue inmediatamente el verbo principal <em>gehen</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t1" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="... weil ich keine Zeit habe.">
+          <div class="q-prompt">1. Orden correcto con <em>weil</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t1-q1" value="... weil ich habe keine Zeit."> <span>... weil ich habe keine Zeit.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q1" value="... weil ich keine Zeit habe."> <span>... weil ich keine Zeit habe.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q1" value="... weil keine Zeit ich habe."> <span>... weil keine Zeit ich habe.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q1" value="... weil habe ich keine Zeit."> <span>... weil habe ich keine Zeit.</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> ... weil ich keine Zeit habe. — En las subordinadas el verbo conjugado va al final.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="bleiben wir">
+          <div class="q-prompt">2. Completa: <em>Wenn es regnet, ___ wir zu Hause.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t1-q2" value="wir bleiben"> <span>wir bleiben</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q2" value="bleiben wir"> <span>bleiben wir</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q2" value="geblieben wir"> <span>geblieben wir</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q2" value="wir geblieben"> <span>wir geblieben</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> bleiben wir — La subordinada ocupa la Posición I; tras la coma va el verbo en Posición II (<em>bleiben wir</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="anrufst">
+          <div class="q-prompt">3. Conjuga <em>anrufen</em> en subordinada: <em>Ich freue mich, dass du mich ___ (anrufen).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> anrufst — En subordinadas, los verbos separables no se separan: <em>anrufst</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="dass">
+          <div class="q-prompt">4. Completa con el nexo completivo: <em>Er sagt, ___ er heute später kommt.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> dass — Oración completiva introducida por <em>dass</em> (con doble s).</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="... dass ich nicht kommen kann.">
+          <div class="q-prompt">5. Orden correcto con verbo modal en subordinada:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t1-q5" value="... dass ich nicht kommen kann."> <span>... dass ich nicht kommen kann.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q5" value="... dass ich kann nicht kommen."> <span>... dass ich kann nicht kommen.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q5" value="... dass ich kommen nicht kann."> <span>... dass ich kommen nicht kann.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q5" value="... dass kann ich nicht kommen."> <span>... dass kann ich nicht kommen.</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> ... dass ich nicht kommen kann. — El verbo conjugado (<em>kann</em>) va al final, detrás del infinitivo (<em>kommen</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="weil">
+          <div class="q-prompt">6. Completa con el nexo causal (verbo al final): <em>Sie lernt Deutsch, ___ sie in Zürich arbeiten möchte.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> weil — Nexo causal subordinante: <em>weil</em> (o <em>da</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="denn deja el verbo en Pos. II; weil lo envía al final.">
+          <div class="q-prompt">7. Diferencia entre <em>denn</em> y <em>weil</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t1-q7" value="Ambos envían el verbo al final."> <span>Ambos envían el verbo al final.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q7" value="denn deja el verbo en Pos. II; weil lo envía al final."> <span>denn deja el verbo en Pos. II; weil lo envía al final.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q7" value="weil deja el verbo en Pos. II; denn al final."> <span>weil deja el verbo en Pos. II; denn al final.</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q7" value="No hay diferencia sintáctica."> <span>No hay diferencia sintáctica.</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> denn deja el verbo en Pos. II; weil lo envía al final. — <em>denn</em> es coordinante (Pos. 0); <em>weil</em> es subordinante (verbo al final).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="abgefahren ist">
+          <div class="q-prompt">8. Ordena el final: <em>Ich glaube, dass der Zug schon ___ ___ (abfahren, Perfekt).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 8">
+          <div class="q-explanation"><strong>Solución:</strong> abgefahren ist — Participio (<em>abgefahren</em>) + auxiliar conjugado al final (<em>ist</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Da">
+          <div class="q-prompt">9. Completa: <em>___ (Como / Puesto que) der Bus Verspätung hat, nehme ich ein Taxi.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t1-q9" value="Dass"> <span>Dass</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q9" value="Da"> <span>Da</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q9" value="Denn"> <span>Denn</span></label><label class="q-option"><input type="radio" name="a2-1-t1-q9" value="Aber"> <span>Aber</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Da — <em>Da</em> encabeza causas conocidas o temáticas con verbo al final.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="wenn">
+          <div class="q-prompt">10. Completa: <em>Sag mir bitte, ___ (si) du Hilfe brauchst.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> wenn — Condicional real con verbo al final: <em>wenn</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t1')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t1')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t2">
+          <div class="topic-header">
+            <h2>A2.1.2 · Verbos reflexivos (Reflexive Verben): pronombres en acusativo y dativo</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> En alemán, el pronombre reflexivo solo posee forma específica <strong>sich</strong> en 3.ª persona (singular y plural) y cortesía (<em>Sie</em>); en 1.ª y 2.ª persona recurre a los pronombres personales ordinarios. La alternancia entre <span class='badge-akk'>Acusativo</span> (<em>mich, dich</em>) y <span class='badge-dat'>Dativo</span> (<em>mir, dir</em>) depende de si la oración contiene otro complemento directo en acusativo.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Regla de distribución Acusativo vs. Dativo:</strong> Por defecto, el pronombre reflexivo va en <span class="badge-akk">Acusativo</span> (<em>Ich wasche <b>mich</b></em>). Sin embargo, si el verbo ya rige un objeto directo en acusativo (como una parte del cuerpo o prenda), el pronombre reflexivo pasa a <span class="badge-dat">Dativo</span> (<em>Ich wasche <b>mir</b> <span class="c-akk">die Hände</span></em>; <em>Ich ziehe <b>mir</b> <span class="c-akk">einen Mantel</span> an</em>).</li>
+          <li><strong>Verbos reflexivos frecuentes con régimen preposicional:</strong> <em>sich freuen auf + Akk.</em> (alegrarse por algo futuro), <em>sich freuen über + Akk.</em> (alegrarse por algo presente/pasado), <em>sich ärgern über + Akk.</em> (enfadarse por), <em>sich interessieren für + Akk.</em> (interesarse por), <em>sich erinnern an + Akk.</em> (acordarse de), <em>sich treffen mit + Dat.</em> (quedar con), <em>sich vorstellen + Dat.</em> (imaginarse algo).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Persona</th><th>Reflexivo <span class="c-akk">Akkusativ</span></th><th>Reflexivo <span class="c-dat">Dativ</span> (con otro Obj. Dir.)</th><th>Ejemplo contrastivo</th></tr></thead>
+          <tbody>
+            <tr><td>ich</td><td><strong>mich</strong></td><td><strong>mir</strong></td><td><em>Ich kämme <strong>mich</strong>. / Ich kämme <strong>mir</strong> die Haare.</em></td></tr>
+            <tr><td>du</td><td><strong>dich</strong></td><td><strong>dir</strong></td><td><em>Du wäschst <strong>dich</strong>. / Du wäschst <strong>dir</strong> das Gesicht.</em></td></tr>
+            <tr><td>er / sie / es</td><td><strong>sich</strong></td><td><strong>sich</strong></td><td><em>Er zieht <strong>sich</strong> an. / Er zieht <strong>sich</strong> die Schuhe an.</em></td></tr>
+            <tr><td>wir</td><td><strong>uns</strong></td><td><strong>uns</strong></td><td><em>Wir beeilen <strong>uns</strong>. / Wir merken <strong>uns</strong> das Wort.</em></td></tr>
+            <tr><td>ihr</td><td><strong>euch</strong></td><td><strong>euch</strong></td><td><em>Ihr setzt <strong>euch</strong>. / Ihr kauft <strong>euch</strong> ein Eis.</em></td></tr>
+            <tr><td>sie / Sie</td><td><strong>sich</strong></td><td><strong>sich</strong></td><td><em>Setzen Sie <strong>sich</strong> bitte!</em></td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Ich freue mich sehr auf den Urlaub.</div>
+              <div class="es-translation">Me hace mucha ilusión (me alegro por) las vacaciones futuras.</div>
+              <div class="gloss-note"><em>sich freuen auf + Akkusativ</em> expresa anticipación positiva.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Kannst du dir das vorstellen?</div>
+              <div class="es-translation">¿Te puedes imaginar eso?</div>
+              <div class="gloss-note"><em>sich etwas (Akk.) vorstellen</em> exige pronombre reflexivo en dativo: <em>dir</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t2" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="mir">
+          <div class="q-prompt">1. Completa: <em>Ich putze ___ jeden Morgen die Zähne.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t2-q1" value="mich"> <span>mich</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q1" value="mir"> <span>mir</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q1" value="sich"> <span>sich</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q1" value="mein"> <span>mein</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> mir — Al existir el objeto directo <em>die Zähne</em> (acusativo), el reflexivo pasa a dativo: <em>mir</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="dich">
+          <div class="q-prompt">2. Completa: <em>Warum ärgerst du ___ so sehr?</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t2-q2" value="dir"> <span>dir</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q2" value="dich"> <span>dich</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q2" value="sich"> <span>sich</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q2" value="euch"> <span>euch</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> dich — Sin otro objeto en acusativo, el reflexivo de <em>du</em> es <em>dich</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="sich">
+          <div class="q-prompt">3. Completa: <em>Meine Schwester interessiert ___ für Kunst.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> sich — 3.ª persona singular reflexivo: <em>sich</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="euch">
+          <div class="q-prompt">4. Completa: <em>Beeilt ___ (ihr), der Zug fährt gleich ab!</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> euch — Reflexivo de 2.ª plural: <em>euch</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="auf">
+          <div class="q-prompt">5. Elige la preposición correcta para un evento futuro: <em>Ich freue mich ___ das Konzert morgen.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t2-q5" value="über"> <span>über</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q5" value="auf"> <span>auf</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q5" value="für"> <span>für</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q5" value="an"> <span>an</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> auf — <em>sich freuen auf</em> se refiere a algo futuro; <em>über</em> a algo presente o pasado.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="uns">
+          <div class="q-prompt">6. Completa: <em>Wir treffen ___ um 18 Uhr vor dem Café.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> uns — 1.ª plural reflexivo/recíproco: <em>uns</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="dir">
+          <div class="q-prompt">7. Completa: <em>Zieh ___ (du) bitte eine warme Jacke an!</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> dir — <em>eine warme Jacke</em> es objeto directo en acusativo → reflexivo en dativo: <em>dir</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="sich">
+          <div class="q-prompt">8. Completa: <em>Herr Weber, setzen Sie ___ bitte!</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t2-q8" value="euch"> <span>euch</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q8" value="Ihnen"> <span>Ihnen</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q8" value="sich"> <span>sich</span></label><label class="q-option"><input type="radio" name="a2-1-t2-q8" value="Sie"> <span>Sie</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> sich — El pronombre reflexivo de cortesía <em>Sie</em> es siempre <em>sich</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="mich">
+          <div class="q-prompt">9. Completa: <em>Ich kann ___ nicht an seinen Namen erinnern.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> mich — <em>sich erinnern an + Akk.</em> lleva reflexivo en acusativo: <em>mich</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="sich">
+          <div class="q-prompt">10. Completa: <em>Er wünscht ___ (para sí mismo) ein neues Fahrrad.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> sich — 3.ª singular dativo reflexivo: <em>sich</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t2')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t2')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t3">
+          <div class="topic-header">
+            <h2>A2.1.3 · Wechselpräpositionen (Wo? vs. Wohin?) y pares verbales de posición/colocación</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> La oposición entre ubicación estática (<em>Wo?</em> + <span class='badge-dat'>Dativo</span>) y cambio de ubicación direccional (<em>Wohin?</em> + <span class='badge-akk'>Acusativo</span>) se refleja léxicamente en alemán mediante una serie de pares verbales de origen causativo: los verbos intransitivos fuertes expresan estado/posición (<em>liegen, stehen, sitzen</em>), mientras que sus correlatos transitivos débiles (formados históricamente con sufijo causativo <em>*-jan</em>) expresan la acción de colocar (<em>legen, stellen, setzen</em>).</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Regla de caso:</strong> Si la acción implica desplazamiento hacia un destino nuevo (<em>Wohin?</em>), la preposición rige <span class="badge-akk">Acusativo</span> (<em>Ich stelle die Flasche auf <b>den</b> Tisch</em>). Si la acción ocurre dentro de un mismo lugar o describe un estado resultante (<em>Wo?</em>), rige <span class="badge-dat">Dativo</span> (<em>Die Flasche steht auf <b>dem</b> Tisch</em>).</li>
+          <li><strong>Pares verbales fundamentales:</strong>
+            <ul>
+              <li><em>liegen (lag, hat gelegen)</em> [estar tumbado/horizontal] vs. <em>legen (legte, hat gelegt)</em> [poner tumbado].</li>
+              <li><em>stehen (stand, hat gestanden)</em> [estar de pie/vertical] vs. <em>stellen (stellte, hat gestellt)</em> [poner de pie/vertical].</li>
+              <li><em>sitzen (saß, hat gesessen)</em> [estar sentado] vs. <em>setzen (setzte, hat gesetzt)</em> [sentar].</li>
+              <li><em>hängen (hing, hat gehangen)</em> [estar colgado, intr.] vs. <em>hängen (hängte, hat gehängt)</em> [colgar algo, trans.].</li>
+              <li><em>stecken (steckte, hat gesteckt)</em> [estar metido, intr.] vs. <em>stecken (steckte, hat gesteckt)</em> [meter algo dentro, trans.].</li>
+            </ul>
+          </li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Orientación</th><th>Estado: <em>Wo?</em> + <span class="c-dat">Dativ</span> (Intransitivo / Irregular)</th><th>Acción: <em>Wohin?</em> + <span class="c-akk">Akkusativ</span> (Transitivo / Regular)</th></tr></thead>
+          <tbody>
+            <tr><td>Horizontal</td><td><em>Das Buch <strong>liegt</strong> auf <span class="c-dat">dem</span> Tisch.</em></td><td><em>Ich <strong>lege</strong> das Buch auf <span class="c-akk">den</span> Tisch.</em></td></tr>
+            <tr><td>Vertical</td><td><em>Die Vase <strong>steht</strong> auf <span class="c-dat">dem</span> Regal.</em></td><td><em>Sie <strong>stellt</strong> die Vase auf <span class="c-akk">das</span> Regal.</em></td></tr>
+            <tr><td>Sentado</td><td><em>Das Kind <strong>sitzt</strong> auf <span class="c-dat">dem</span> Stuhl.</em></td><td><em>Der Vater <strong>setzt</strong> das Kind auf <span class="c-akk">den</span> Stuhl.</em></td></tr>
+            <tr><td>Colgado</td><td><em>Das Bild <strong>hängt</strong> an <span class="c-dat">der</span> Wand.</em></td><td><em>Er <strong>hängt</strong> das Bild an <span class="c-akk">die</span> Wand.</em></td></tr>
+            <tr><td>Introducido</td><td><em>Der Schlüssel <strong>steckt</strong> <span class="c-dat">im</span> Schloss.</em></td><td><em>Ich <strong>stecke</strong> den Schlüssel <span class="c-akk">ins</span> Schloss.</em></td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Wir gehen heute Abend ins Kino. (in + das = ins)</div>
+              <div class="es-translation">Esta noche vamos al cine.</div>
+              <div class="gloss-note"><em>Wohin?</em> → acusativo neutro (<em>in das Kino</em>).</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Gestern haben wir zwei Stunden im Kino gesessen.</div>
+              <div class="es-translation">Ayer estuvimos sentados dos horas en el cine.</div>
+              <div class="gloss-note"><em>Wo?</em> → dativo neutro (<em>in dem Kino</em>) + verbo estático <em>sitzen</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t3" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="stelle">
+          <div class="q-prompt">1. Completa: <em>Ich ___ (poner vertical) die Milch in den Kühlschrank.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t3-q1" value="stehe"> <span>stehe</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q1" value="stelle"> <span>stelle</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q1" value="liege"> <span>liege</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q1" value="lege"> <span>lege</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> stelle — Acción transitiva de colocar verticalmente (<em>Wohin?</em>): <em>stelle</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="liegt">
+          <div class="q-prompt">2. Completa: <em>Die Zeitung ___ auf dem Sofa.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t3-q2" value="legt"> <span>legt</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q2" value="stellt"> <span>stellt</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q2" value="liegt"> <span>liegt</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q2" value="setzt"> <span>setzt</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> liegt — Estado horizontal estático (<em>Wo?</em>): <em>liegt</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="den">
+          <div class="q-prompt">3. Completa con artículo: <em>Er hängt die Lampe über ___ (der) Tisch.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> den — Acción direccional (<em>Wohin?</em>): acusativo masculino <em>den</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="dem">
+          <div class="q-prompt">4. Completa con artículo: <em>Die Lampe hängt über ___ (der) Tisch.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> dem — Ubicación estática (<em>Wo?</em>): dativo masculino <em>dem</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="hat gehangen">
+          <div class="q-prompt">5. Participio II del verbo estático <em>hängen</em> (<em>Wo?</em>):</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t3-q5" value="hat gehängt"> <span>hat gehängt</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q5" value="hat gehangen"> <span>hat gehangen</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q5" value="ist gehängt"> <span>ist gehängt</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q5" value="hat gehingt"> <span>hat gehingt</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> hat gehangen — El verbo intransitivo fuerte hace <em>hing → hat gehangen</em>; el transitivo débil hace <em>hängte → hat gehängt</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="ins">
+          <div class="q-prompt">6. Completa con contracción: <em>Wir fahren am Wochenende ___ (in + das) Gebirge.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> ins — <em>Wohin?</em> + neutro: <em>in + das = ins</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="die">
+          <div class="q-prompt">7. Completa: <em>Sie steckt das Geld in ___ (die) Tasche.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> die — <em>Wohin?</em> + femenino acusativo: <em>die</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="setzen">
+          <div class="q-prompt">8. Completa: <em>Die Kinder ___ (sentarse) sich auf den Teppich.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t3-q8" value="sitzen"> <span>sitzen</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q8" value="setzen"> <span>setzen</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q8" value="saßen"> <span>saßen</span></label><label class="q-option"><input type="radio" name="a2-1-t3-q8" value="gesessen"> <span>gesessen</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> setzen — Verbo reflexivo/transitivo de movimiento hacia una posición: <em>setzen sich</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="gelegen">
+          <div class="q-prompt">9. Participio II de <em>liegen</em>: <em>Das Handy hat unter dem Bett ___.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> gelegen — Verbo fuerte <em>liegen → lag → hat gelegen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="ans">
+          <div class="q-prompt">10. Completa con contracción: <em>Er setzt sich ___ (an + das) Fenster.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> ans — <em>Wohin?</em> + neutro: <em>an + das = ans</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t3')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t3')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t4">
+          <div class="topic-header">
+            <h2>A2.1.4 · El caso genitivo (Genitiv): posesión, nombres propios y preposiciones</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> El <span class='badge-gen'>Genitivo</span> es el caso adnominal por excelencia para expresar pertenencia, relación parte-todo y dependencia de preposiciones cultas. Morfológicamente se caracteriza por el sufijo <strong>-(e)s</strong> tanto en el determinante como en el propio sustantivo masculino y neutro singular (doble marcación flexiva).</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Morfología del Genitivo:</strong>
+            <ul>
+              <li><em>Masculino y Neutro singular:</em> Artículo <strong>des / eines / meines</strong> + sustantivo con <strong>-s</strong> (polisílabos: <em>des Lehrers, des Autos</em>) o <strong>-es</strong> (monosílabos y acabados en sibilante <em>-s, -ß, -z, -x</em>: <em>des Mannes, des Hauses, des Kindes</em>).</li>
+              <li><em>Femenino singular y Plural:</em> Artículo <strong>der / einer / meiner</strong> sin desinencia adicional en el sustantivo (<em>der Frau, der Kinder</em>).</li>
+            </ul>
+          </li>
+          <li><strong>Genitivo sajón con nombres propios:</strong> Los nombres propios sin artículo preceden al sustantivo poseído añadiendo <strong>-s</strong> sin apóstrofo (<em>Annas Buch, Peters Auto</em>). Si el nombre termina en <em>-s, -ß, -x, -z</em>, se añade solo un apóstrofo (<em>Max’ Buch</em>).</li>
+          <li><strong>Preposiciones frecuentes con genitivo:</strong> <em>wegen</em> (a causa de), <em>trotz</em> (a pesar de), <em>während</em> (durante). En la lengua hablada coloquial, el genitivo adnominal suele sustituirse por <strong>von + Dativ</strong> (<em>das Auto von meinem Vater</em>).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Categoría (<span class="c-gen">Genitiv</span>)</th><th>Masculino</th><th>Femenino</th><th>Neutro</th><th>Plural</th></tr></thead>
+          <tbody>
+            <tr><td>Artículo definido</td><td><span class="c-gen">des</span> Mann<strong>es</strong></td><td><span class="c-gen">der</span> Frau</td><td><span class="c-gen">des</span> Kind<strong>es</strong></td><td><span class="c-gen">der</span> Kinder</td></tr>
+            <tr><td>Artículo indefinido</td><td><span class="c-gen">eines</span> Lehrer<strong>s</strong></td><td><span class="c-gen">einer</span> Stadt</td><td><span class="c-gen">eines</span> Auto<strong>s</strong></td><td>—</td></tr>
+            <tr><td>Posesivo (<em>mein-</em>)</td><td><span class="c-gen">meines</span> Bruder<strong>s</strong></td><td><span class="c-gen">meiner</span> Mutter</td><td><span class="c-gen">meines</span> Land<strong>es</strong></td><td><span class="c-gen">meiner</span> Eltern</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Wegen des starken Regens bleiben wir im Hotel.</div>
+              <div class="es-translation">A causa de la fuerte lluvia nos quedamos en el hotel.</div>
+              <div class="gloss-note"><em>wegen + Genitiv</em> masculino (<em>des ... Regens</em>).</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Trotz der Kälte geht er ohne Mantel spazieren.</div>
+              <div class="es-translation">A pesar del frío sale a pasear sin abrigo.</div>
+              <div class="gloss-note"><em>trotz + Genitiv</em> femenino (<em>der Kälte</em>).</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Lukas’ Schwester studiert Medizin in Heidelberg.</div>
+              <div class="es-translation">La hermana de Lukas estudia medicina en Heidelberg.</div>
+              <div class="gloss-note">Nombre propio terminado en <em>-s</em> lleva apóstrofo sin repetir la <em>s</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t4" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="des Hauses">
+          <div class="q-prompt">1. Forma correcta de genitivo para <em>das Haus</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t4-q1" value="des Haus"> <span>des Haus</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q1" value="des Hauses"> <span>des Hauses</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q1" value="dem Hauses"> <span>dem Hauses</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q1" value="der Hauses"> <span>der Hauses</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> des Hauses — Monosílabo neutro acabado en <em>-s</em> exige <em>des Hauses</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="der">
+          <div class="q-prompt">2. Completa: <em>Während ___ (die) Ferien fahren wir nach Italien.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t4-q2" value="den"> <span>den</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q2" value="dem"> <span>dem</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q2" value="der"> <span>der</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q2" value="des"> <span>des</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> der — <em>während</em> rige genitivo; el genitivo plural definido es <em>der</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Marias Tasche">
+          <div class="q-prompt">3. Escribe el genitivo sajón de <em>Maria</em> + <em>Tasche</em>: <em>Das ist ___ ___.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> Marias Tasche — Nombre propio antepuesto añade <em>-s</em> sin apóstrofo: <em>Marias Tasche</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="meines">
+          <div class="q-prompt">4. Completa: <em>Das Büro ___ (mein) Chefs (masc.) ist im 3. Stock.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> meines — Genitivo masculino posesivo: <em>meines Chefs</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="das Fahrrad von meinem Bruder">
+          <div class="q-prompt">5. Sustitución coloquial correcta de <em>«das Fahrrad meines Bruders»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t4-q5" value="das Fahrrad für meinen Bruder"> <span>das Fahrrad für meinen Bruder</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q5" value="das Fahrrad von meinem Bruder"> <span>das Fahrrad von meinem Bruder</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q5" value="das Fahrrad bei meinem Bruder"> <span>das Fahrrad bei meinem Bruder</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q5" value="das Fahrrad zu meinem Bruder"> <span>das Fahrrad zu meinem Bruder</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> das Fahrrad von meinem Bruder — La perífrasis equivalente usa <em>von + Dativ</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="des">
+          <div class="q-prompt">6. Completa: <em>Trotz ___ (das) schlechten Wetters gehen wir raus.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> des — Genitivo neutro definido: <em>des</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Masculinos y neutros">
+          <div class="q-prompt">7. ¿Qué sustantivos añaden <em>-(e)s</em> en genitivo singular?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t4-q7" value="Todos los géneros"> <span>Todos los géneros</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q7" value="Solo femeninos"> <span>Solo femeninos</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q7" value="Masculinos y neutros"> <span>Masculinos y neutros</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q7" value="Solo plurales"> <span>Solo plurales</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Masculinos y neutros — Únicamente los sustantivos masculinos y neutros llevan desinencia <em>-(e)s</em> en genitivo singular.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Thomas’ Auto">
+          <div class="q-prompt">8. Escribe el genitivo sajón correcto de <em>Thomas</em> + <em>Auto</em>:</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 8">
+          <div class="q-explanation"><strong>Solución:</strong> Thomas’ Auto — Los nombres propios acabados en <em>-s, -ß, -z, -x</em> llevan apóstrofo: <em>Thomas’ Auto</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="einer">
+          <div class="q-prompt">9. Completa: <em>Wegen ___ (eine) Krankheit konnte sie nicht kommen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> einer — Genitivo femenino indefinido: <em>einer</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="des Autos">
+          <div class="q-prompt">10. Completa: <em>Die Farbe ___ (el coche, das Auto) gefällt mir.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t4-q10" value="des Auto"> <span>des Auto</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q10" value="des Autos"> <span>des Autos</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q10" value="dem Autos"> <span>dem Autos</span></label><label class="q-option"><input type="radio" name="a2-1-t4-q10" value="der Autos"> <span>der Autos</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> des Autos — Sustantivo neutro polisílabo añade <em>-s</em>: <em>des Autos</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t4')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t4')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t5">
+          <div class="topic-header">
+            <h2>A2.1.5 · Adverbios pronominales (Pronominaladverbien): da(r)- y wo(r)-</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> En alemán existe una restricción animacidad-referencia en los complementos preposicionales pronominalizados: cuando el referente es <strong>inanimado, abstracto o toda una oración</strong>, la secuencia <em>preposición + pronombre</em> se fusiona en un adverbio pronominal compuesto con <strong>da(r)-</strong> (anafórico/catafórico) o <strong>wo(r)-</strong> (interrogativo/relativo). Si el referente es <strong>humano o animado</strong>, se mantiene obligatoriamente <em>preposición + pronombre personal</em>.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Regla fonética de enlace (-r-):</strong> Si la preposición comienza por vocal (<em>an, auf, aus, in, über, um, unter</em>), se intercala una <strong>-r-</strong> epentética (<em>daran, darauf, darüber, woran, worauf, worüber</em>). Si empieza por consonante, se une directamente (<em>damit, davon, dazu, womit, wovon, wozu</em>).</li>
+          <li><strong>Contraste Cosa/Idea vs. Persona:</strong>
+            <ul>
+              <li><em>Cosa/Idea:</em> <em>Wartest du auf den Bus? — Ja, ich warte <b>darauf</b>. / <b>Worauf</b> wartest du?</em></li>
+              <li><em>Persona:</em> <em>Wartest du auf deinen Freund? — Ja, ich warte <b>auf ihn</b>. / <b>Auf wen</b> wartest du?</em></li>
+            </ul>
+          </li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Preposición</th><th>Referencia a cosa/idea (Declarativa)</th><th>Referencia a cosa/idea (Pregunta)</th><th>Referencia a persona (Pregunta / Respuesta)</th></tr></thead>
+          <tbody>
+            <tr><td><em>auf</em></td><td><strong>darauf</strong></td><td><strong>worauf</strong></td><td><em>Auf wen? — Auf ihn / sie</em></td></tr>
+            <tr><td><em>über</em></td><td><strong>darüber</strong></td><td><strong>worüber</strong></td><td><em>Über wen? — Über ihn / sie</em></td></tr>
+            <tr><td><em>an</em></td><td><strong>daran</strong></td><td><strong>woran</strong></td><td><em>An wen? — An ihn / sie</em></td></tr>
+            <tr><td><em>von</em></td><td><strong>davon</strong></td><td><strong>wovon</strong></td><td><em>Von wem? — Von ihm / ihr</em></td></tr>
+            <tr><td><em>mit</em></td><td><strong>damit</strong></td><td><strong>womit</strong></td><td><em>Mit wem? — Mit ihm / ihr</em></td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Worüber sprecht ihr? — Wir sprechen darüber, dass die Prüfung schwer war.</div>
+              <div class="es-translation">¿De qué estáis hablando? — Hablamos de que el examen fue difícil.</div>
+              <div class="gloss-note"><em>darüber</em> funciona aquí como correlato anticipador de toda la subordinada con <em>dass</em>.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Mit wem fährst du nach Berlin? — Mit meiner Kollegin.</div>
+              <div class="es-translation">¿Con quién vas a Berlín? — Con mi compañera.</div>
+              <div class="gloss-note">Referencia humana exige <em>Mit wem?</em>, nunca <em>womit</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t5" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="Wovon träumst du?">
+          <div class="q-prompt">1. Pregunta correcta para <em>«Ich träume von einem eigenen Haus»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t5-q1" value="Von wem träumst du?"> <span>Von wem träumst du?</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q1" value="Wovon träumst du?"> <span>Wovon träumst du?</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q1" value="Worüber träumst du?"> <span>Worüber träumst du?</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q1" value="Davon träumst du?"> <span>Davon träumst du?</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Wovon träumst du? — <em>ein eigenes Haus</em> es inanimado y el verbo rige <em>von</em> → <em>Wovon</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="An wen denkst du oft?">
+          <div class="q-prompt">2. Pregunta correcta para <em>«Ich denke oft an meine Großmutter»</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t5-q2" value="Woran denkst du oft?"> <span>Woran denkst du oft?</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q2" value="An wen denkst du oft?"> <span>An wen denkst du oft?</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q2" value="An wem denkst du oft?"> <span>An wem denkst du oft?</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q2" value="Daran denkst du oft?"> <span>Daran denkst du oft?</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> An wen denkst du oft? — <em>meine Großmutter</em> es una persona y <em>denken an</em> rige acusativo → <em>An wen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="dafür">
+          <div class="q-prompt">3. Sustituye <em>für dieses Thema</em>: <em>Interessierst du dich für dieses Thema? — Ja, ich interessiere mich ___.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> dafür — <em>da + für = dafür</em> (sin <em>-r-</em> porque <em>für</em> empieza por consonante).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Woran">
+          <div class="q-prompt">4. Completa con el interrogativo para cosa: <em>___ (¿En qué?) erinnerst du dich?</em> (<em>sich erinnern an</em>)</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> Woran — <em>wo + r + an = Woran</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Ja, ich habe schon mit ihm gesprochen.">
+          <div class="q-prompt">5. Respuesta correcta: <em>«Hast du schon mit dem Chef gesprochen?»</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t5-q5" value="Ja, ich habe schon damit gesprochen."> <span>Ja, ich habe schon damit gesprochen.</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q5" value="Ja, ich habe schon mit ihm gesprochen."> <span>Ja, ich habe schon mit ihm gesprochen.</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q5" value="Ja, ich habe schon mit ihn gesprochen."> <span>Ja, ich habe schon mit ihn gesprochen.</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q5" value="Ja, ich habe schon womit gesprochen."> <span>Ja, ich habe schon womit gesprochen.</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Ja, ich habe schon mit ihm gesprochen. — Referencia a persona (<em>dem Chef</em>) + <em>mit</em> (dativo) = <em>mit ihm</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="darüber">
+          <div class="q-prompt">6. Completa: <em>Ich freue mich sehr ___ (por ello: über das Geschenk).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> darüber — <em>da + r + über = darüber</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Womit">
+          <div class="q-prompt">7. Completa: <em>___ (¿Con qué?) schreibst du? — Mit einem Bleistift.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> Womit — Instrumento inanimado con <em>mit</em>: <em>Womit</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Porque la preposición empieza por vocal">
+          <div class="q-prompt">8. ¿Por qué <em>darauf</em> lleva una <em>-r-</em> intermedia?</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t5-q8" value="Porque es plural"> <span>Porque es plural</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q8" value="Porque la preposición empieza por vocal"> <span>Porque la preposición empieza por vocal</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q8" value="Porque es genitivo"> <span>Porque es genitivo</span></label><label class="q-option"><input type="radio" name="a2-1-t5-q8" value="Es opcional"> <span>Es opcional</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Porque la preposición empieza por vocal — Se inserta una <em>-r-</em> epentética antihiática ante vocales.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="dafür">
+          <div class="q-prompt">9. Completa: <em>Ich danke dir herzlich ___ (por ello: für deine Hilfe).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> dafür — <em>da + für = dafür</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Wovon">
+          <div class="q-prompt">10. Completa: <em>___ (¿De qué?) hängt die Entscheidung ab?</em> (<em>abhängen von</em>)</div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> Wovon — <em>wo + von = Wovon</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t5')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t5')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t6">
+          <div class="topic-header">
+            <h2>A2.1.6 · Declinación del adjetivo atributivo (débil, mixta y fuerte)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> La flexión del adjetivo atributivo (antepuesto al sustantivo) obedece en alemán al principio estructural de <strong>economía marcadora (Monoflexion)</strong>: el grupo nominal necesita exhibir una vez la desinencia fuerte (pronominal) de género, número y caso. Si el determinante ya porta dicha marca fuerte, el adjetivo adopta desinencias débiles neutras (<em>-e / -en</em>); si el determinante carece de marca o no existe artículo, el adjetivo asume la desinencia fuerte del artículo definido.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>1. Declinación débil (tras artículo definido <em>der, die, das</em> o demostrativo <em>dieser, jeder, welcher</em>):</strong> El determinante ya marca el caso; el adjetivo solo toma <strong>-e</strong> en los 5 casos del «cuadro interior» (Nominativo singular en los tres géneros + Acusativo femenino y neutro) y <strong>-en</strong> en todos los demás casos (incluido todo el plural y todo el dativo).</li>
+          <li><strong>2. Declinación mixta (tras artículo indefinido <em>ein</em>, negativo <em>kein</em> o posesivo <em>mein, dein...</em>):</strong> En las tres casillas donde <em>ein/mein</em> carece de terminación (Nom. masc. <em>ein</em>, Nom. neutro <em>ein</em>, Akk. neutro <em>ein</em>), el adjetivo adopta la marca fuerte de género (<strong>-er, -es, -es</strong>). En el resto coincide con la débil (<em>-e</em> en Nom./Akk. fem., y <em>-en</em> en Akk. masc., todo Dativo y todo Plural).</li>
+          <li><strong>3. Declinación fuerte (sin artículo / artículo cero):</strong> El adjetivo recibe directamente la terminación del artículo definido (<em>-er, -e, -es, -en, -em...</em>), salvo en genitivo masc./neutro donde toma <em>-en</em>.</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Caso</th><th>Masculino</th><th>Femenino</th><th>Neutro</th><th>Plural</th></tr></thead>
+          <tbody>
+            <tr><td colspan="5"><strong>1. Declinación débil (tras <em>der / die / das / dieser</em>)</strong></td></tr>
+            <tr><td><span class="c-nom">Nominativ</span></td><td>der alt<strong>e</strong> Mann</td><td>die alt<strong>e</strong> Frau</td><td>das alt<strong>e</strong> Haus</td><td>die alt<strong>en</strong> Leute</td></tr>
+            <tr><td><span class="c-akk">Akkusativ</span></td><td>den alt<strong>en</strong> Mann</td><td>die alt<strong>e</strong> Frau</td><td>das alt<strong>e</strong> Haus</td><td>die alt<strong>en</strong> Leute</td></tr>
+            <tr><td><span class="c-dat">Dativ</span></td><td>dem alt<strong>en</strong> Mann</td><td>der alt<strong>en</strong> Frau</td><td>dem alt<strong>en</strong> Haus</td><td>den alt<strong>en</strong> Leuten</td></tr>
+            <tr><td colspan="5"><strong>2. Declinación mixta (tras <em>ein / kein / mein</em>)</strong></td></tr>
+            <tr><td><span class="c-nom">Nominativ</span></td><td>ein alt<strong>er</strong> Mann</td><td>eine alt<strong>e</strong> Frau</td><td>ein alt<strong>es</strong> Haus</td><td>meine alt<strong>en</strong> Freunde</td></tr>
+            <tr><td><span class="c-akk">Akkusativ</span></td><td>einen alt<strong>en</strong> Mann</td><td>eine alt<strong>e</strong> Frau</td><td>ein alt<strong>es</strong> Haus</td><td>meine alt<strong>en</strong> Freunde</td></tr>
+            <tr><td><span class="c-dat">Dativ</span></td><td>einem alt<strong>en</strong> Mann</td><td>einer alt<strong>en</strong> Frau</td><td>einem alt<strong>en</strong> Haus</td><td>meinen alt<strong>en</strong> Freunden</td></tr>
+            <tr><td colspan="5"><strong>3. Declinación fuerte (sin artículo)</strong></td></tr>
+            <tr><td><span class="c-nom">Nominativ</span></td><td>kalt<strong>er</strong> Kaffee</td><td>frisch<strong>e</strong> Milch</td><td>kalt<strong>es</strong> Wasser</td><td>gut<strong>e</strong> Freunde</td></tr>
+            <tr><td><span class="c-akk">Akkusativ</span></td><td>kalt<strong>en</strong> Kaffee</td><td>frisch<strong>e</strong> Milch</td><td>kalt<strong>es</strong> Wasser</td><td>gut<strong>e</strong> Freunde</td></tr>
+            <tr><td><span class="c-dat">Dativ</span></td><td>kalt<strong>em</strong> Kaffee</td><td>frisch<strong>er</strong> Milch</td><td>kalt<strong>em</strong> Wasser</td><td>gut<strong>en</strong> Freunden</td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Ich trinke morgens gern einen starken Kaffee.</div>
+              <div class="es-translation">Por las mañanas me gusta beber un café fuerte.</div>
+              <div class="gloss-note">Acusativo masculino tras <em>einen</em> → <em>starken</em>.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Wir wohnen in einer ruhigen Straße.</div>
+              <div class="es-translation">Vivimos en una calle tranquila.</div>
+              <div class="gloss-note">Dativo femenino tras <em>einer</em> → <em>ruhigen</em>.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Frisches Brot schmeckt am besten.</div>
+              <div class="es-translation">El pan fresco es el que mejor sabe.</div>
+              <div class="gloss-note">Nominativo neutro sin artículo → marca fuerte <em>-es</em> (<em>Frisches</em>).</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t6" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="neuer">
+          <div class="q-prompt">1. Completa: <em>Das ist ein ___ (neu) Computer (masc.).</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t6-q1" value="neue"> <span>neue</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q1" value="neuer"> <span>neuer</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q1" value="neuen"> <span>neuen</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q1" value="neuem"> <span>neuem</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> neuer — Nominativo masculino tras <em>ein</em> (declinación mixta): <em>neuer</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="kleine">
+          <div class="q-prompt">2. Completa: <em>Der ___ (klein) Hund spielt im Garten.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t6-q2" value="kleiner"> <span>kleiner</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q2" value="kleine"> <span>kleine</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q2" value="kleinen"> <span>kleinen</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q2" value="kleinem"> <span>kleinem</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> kleine — Nominativo masculino tras artículo definido <em>der</em> (declinación débil): <em>kleine</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="schwarze">
+          <div class="q-prompt">3. Completa: <em>Ich kaufe mir eine ___ (schwarz) Jacke (fem.).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> schwarze — Acusativo femenino tras <em>eine</em>: <em>schwarze</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="alten">
+          <div class="q-prompt">4. Completa: <em>Wir helfen dem ___ (alt) Mann (masc., Dat.).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> alten — En dativo tras determinante, el adjetivo siempre acaba en <em>-en</em>: <em>alten</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="kaltes">
+          <div class="q-prompt">5. Completa sin artículo: <em>Ich trinke gern ___ (kalt) Wasser (neutro, Akk.).</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t6-q5" value="kalte"> <span>kalte</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q5" value="kalten"> <span>kalten</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q5" value="kaltes"> <span>kaltes</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q5" value="kaltem"> <span>kaltem</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> kaltes — Declinación fuerte neutro acusativo: <em>kaltes</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="jungen">
+          <div class="q-prompt">6. Completa: <em>Die ___ (jung) Studenten (plural, Nom.) lernen viel.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> jungen — En plural tras artículo definido, el adjetivo lleva siempre <em>-en</em>: <em>jungen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="großes">
+          <div class="q-prompt">7. Completa: <em>Er hat ein ___ (groß) Problem (neutro, Akk.).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 7">
+          <div class="q-explanation"><strong>Solución:</strong> großes — Acusativo neutro tras <em>ein</em>: <em>großes</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="freundlichen">
+          <div class="q-prompt">8. Completa sin artículo: <em>Mit ___ (freundlich) Grüßen (plural, Dat.)</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t6-q8" value="freundliche"> <span>freundliche</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q8" value="freundlicher"> <span>freundlicher</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q8" value="freundlichen"> <span>freundlichen</span></label><label class="q-option"><input type="radio" name="a2-1-t6-q8" value="freundlichem"> <span>freundlichem</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> freundlichen — Dativo plural sin artículo (fuerte): <em>freundlichen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="modernen">
+          <div class="q-prompt">9. Completa: <em>Sie wohnt in einem ___ (modern) Haus (neutro, Dat.).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> modernen — Dativo neutro tras <em>einem</em>: <em>modernen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Guter">
+          <div class="q-prompt">10. Completa sin artículo: <em>___ (gut) Wein (masc., Nom.) ist oft teuer.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 10">
+          <div class="q-explanation"><strong>Solución:</strong> Guter — Nominativo masculino fuerte: <em>Guter</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t6')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t6')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t7">
+          <div class="topic-header">
+            <h2>A2.1.7 · Pronombres indefinidos (Indefinitpronomen)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> Los pronombres indefinidos alemanes se dividen en <strong>invariables</strong> (<em>etwas, nichts, alles, man</em>) y <strong>flexivos</strong> (<em>jemand, niemand, einer/keiner, welcher</em>). Es fundamental distinguir el pronombre impersonal <strong>man</strong> (escrito con una sola <em>n</em> y siempre sujeto en nominativo, derivado de <em>Mann</em>) del sustantivo <em>der Mann</em>.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>etwas / nichts / alles:</strong> Invariables. Se refieren a cosas o conceptos generales («algo / nada / todo»).</li>
+          <li><strong>man:</strong> Pronombre impersonal («se / uno»). Solo existe en nominativo y concuerda con la 3.ª persona singular (<em>Hier spricht man Deutsch</em>). En acusativo y dativo se suple mediante <strong>einen</strong> y <strong>einem</strong> respectivamente (<em>Das nervt einen</em>; <em>Das tut einem gut</em>).</li>
+          <li><strong>jemand / niemand:</strong> «Alguien / nadie» (solo personas). Opcionalmente admiten desinencias en acusativo (<em>jemand(en)</em>) y dativo (<em>jemand(em)</em>).</li>
+          <li><strong>einer / keiner / welcher (en función pronominal):</strong> Sustituyen a un sustantivo contable ya mencionado, adoptando las terminaciones fuertes del artículo definido (<em>Hast du einen Kuli? — Ja, hier ist <b>einer</b> / Nein, ich habe <b>keinen</b> / Ich brauche <b>welche</b></em> [plural]).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Caso</th><th>Masculino</th><th>Femenino</th><th>Neutro</th><th>Plural (<em>welch- / kein-</em>)</th></tr></thead>
+          <tbody>
+            <tr><td><span class="c-nom">Nominativ</span></td><td>ein<strong>er</strong> / kein<strong>er</strong> / welch<strong>er</strong></td><td>ein<strong>e</strong> / kein<strong>e</strong> / welch<strong>e</strong></td><td>ein<strong>(e)s</strong> / kein<strong>(e)s</strong> / welch<strong>es</strong></td><td>kein<strong>e</strong> / welch<strong>e</strong></td></tr>
+            <tr><td><span class="c-akk">Akkusativ</span></td><td>ein<strong>en</strong> / kein<strong>en</strong> / welch<strong>en</strong></td><td>ein<strong>e</strong> / kein<strong>e</strong> / welch<strong>e</strong></td><td>ein<strong>(e)s</strong> / kein<strong>(e)s</strong> / welch<strong>es</strong></td><td>kein<strong>e</strong> / welch<strong>e</strong></td></tr>
+            <tr><td><span class="c-dat">Dativ</span></td><td>ein<strong>em</strong> / kein<strong>em</strong> / welch<strong>em</strong></td><td>ein<strong>er</strong> / kein<strong>er</strong> / welch<strong>er</strong></td><td>ein<strong>em</strong> / kein<strong>em</strong> / welch<strong>em</strong></td><td>kein<strong>en</strong> / welch<strong>en</strong></td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Hast du noch Äpfel? — Ja, im Korb liegen noch welche.</div>
+              <div class="es-translation">¿Todavía tienes manzanas? — Sí, en la cesta quedan algunas.</div>
+              <div class="gloss-note"><em>welche</em> actúa como pronombre indefinido plural equivalente a «algunos/as».</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Wenn man müde ist, hilft einem ein Spaziergang.</div>
+              <div class="es-translation">Cuando uno está cansado, un paseo le sienta bien.</div>
+              <div class="gloss-note"><em>man</em> en nominativo se transforma en <em>einem</em> en dativo.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t7" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="man">
+          <div class="q-prompt">1. Completa: <em>In Österreich spricht ___ Deutsch.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t7-q1" value="Mann"> <span>Mann</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q1" value="man"> <span>man</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q1" value="einen"> <span>einen</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q1" value="jemand"> <span>jemand</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> man — El pronombre impersonal «se/uno» se escribe <em>man</em> con una <em>n</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="keinen">
+          <div class="q-prompt">2. Respuesta pronominal: <em>«Hast du einen Regenschirm?» — «Nein, ich habe ___.»</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t7-q2" value="kein"> <span>kein</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q2" value="keiner"> <span>keiner</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q2" value="keinen"> <span>keinen</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q2" value="keines"> <span>keines</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> keinen — <em>der Regenschirm</em> en acusativo masculino pronominal: <em>keinen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="einer">
+          <div class="q-prompt">3. Respuesta pronominal (Nom. masc.): <em>«Ist hier ein Arzt?» — «Ja, dort steht ___.»</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> einer — Nominativo masculino pronominal lleva desinencia fuerte <em>-er</em>: <em>einer</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="nichts">
+          <div class="q-prompt">4. Completa: <em>Ich habe heute ___ (nada) gegessen.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> nichts — Pronombre indefinido negativo para cosas: <em>nichts</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="einem">
+          <div class="q-prompt">5. Forma en dativo del pronombre impersonal <em>man</em>:</div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t7-q5" value="man"> <span>man</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q5" value="einen"> <span>einen</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q5" value="einem"> <span>einem</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q5" value="ihm"> <span>ihm</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> einem — El paradigma supletivo de <em>man</em> es: Nom. <em>man</em>, Akk. <em>einen</em>, Dat. <em>einem</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="jemand">
+          <div class="q-prompt">6. Completa: <em>Hat ___ (alguien) meine Brille gesehen?</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> jemand — Pronombre indefinido afirmativo para personas: <em>jemand</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="welche">
+          <div class="q-prompt">7. Sustituye <em>Bananen</em> (plural): <em>«Brauchst du Bananen?» — «Ja, ich kaufe ___.»</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t7-q7" value="einer"> <span>einer</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q7" value="welche"> <span>welche</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q7" value="etwas"> <span>etwas</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q7" value="ein"> <span>ein</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> welche — <em>welche</em> funciona como plural de <em>einer/eine/eines</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="eins">
+          <div class="q-prompt">8. Respuesta pronominal (Akk. neutro): <em>«Hast du ein Auto?» — «Ja, ich habe ___.»</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 8">
+          <div class="q-explanation"><strong>Solución:</strong> eins — Neutro pronominal: <em>eins</em> (o <em>eines</em>).</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Niemand">
+          <div class="q-prompt">9. Completa: <em>___ (Nadie) war im Büro.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> Niemand — Pronombre negativo para personas: <em>Niemand</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="etwas">
+          <div class="q-prompt">10. Completa: <em>Möchtest du ___ (algo) trinken?</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t7-q10" value="nichts"> <span>nichts</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q10" value="etwas"> <span>etwas</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q10" value="man"> <span>man</span></label><label class="q-option"><input type="radio" name="a2-1-t7-q10" value="welcher"> <span>welcher</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> etwas — Pronombre indefinido para cosas: <em>etwas</em>.</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t7')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t7')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+        <article class="topic-card" id="a2-1-t8">
+          <div class="topic-header">
+            <h2>A2.1.8 · Artículos y pronombres demostrativos (dieser y der/die/das pronominal)</h2>
+            <span class="topic-tag">10 ejercicios</span>
+          </div>
+          <div class="philology-note"><strong>Nota gramatical:</strong> El demostrativo <strong>dieser, diese, dieses</strong> («este/esta/esto») sigue exactamente las terminaciones fuertes del artículo definido (con <em>-es</em> en neutro nominativo/acusativo). Por su parte, los artículos definidos <strong>der, die, das</strong> pueden funcionar de manera autónoma como <strong>pronombres demostrativos tónicos</strong> en el habla cotidiana, diferenciándose de los artículos en el <strong>dativo plural (denen)</strong> y en el <strong>genitivo (dessen, deren)</strong>.</div>
+          <div class="theory-block">
+        <ul>
+          <li><strong>Paradigma de <em>dies-</em>:</strong> <em>dieser</em> (m. Nom.), <em>diesen</em> (m. Akk.), <em>diesem</em> (m./n. Dat.), <em>diese</em> (f. Nom./Akk. y Pl. Nom./Akk.), <em>dieses</em> (n. Nom./Akk. y m./n. Gen.), <em>dieser</em> (f. Dat./Gen. y Pl. Gen.), <em>diesen</em> (Pl. Dat.).</li>
+          <li><strong>Uso pronominal de <em>der, die, das</em>:</strong> En lengua hablada se emplea con frecuencia para señalar o retomar referentes con énfasis en lugar de <em>er/sie/es</em> (<em>Kennst du den neuen Kollegen? — Ja, <b>den</b> kenne ich</em>). En dativo plural adopta la forma alargada <strong>denen</strong> (<em>Mit <b>denen</b> spreche ich nicht</em>).</li>
+        </ul>
+        </div>
+          
+        <div class="table-wrap"><table>
+          <thead><tr><th>Caso</th><th>Masculino</th><th>Femenino</th><th>Neutro</th><th>Plural (<em>dies- / der</em> pron.)</th></tr></thead>
+          <tbody>
+            <tr><td><span class="c-nom">Nominativ</span></td><td>dies<strong>er</strong> / der</td><td>dies<strong>e</strong> / die</td><td>dies<strong>es</strong> / das</td><td>dies<strong>e</strong> / die</td></tr>
+            <tr><td><span class="c-akk">Akkusativ</span></td><td>dies<strong>en</strong> / den</td><td>dies<strong>e</strong> / die</td><td>dies<strong>es</strong> / das</td><td>dies<strong>e</strong> / die</td></tr>
+            <tr><td><span class="c-dat">Dativ</span></td><td>dies<strong>em</strong> / dem</td><td>dies<strong>er</strong> / der</td><td>dies<strong>em</strong> / dem</td><td>dies<strong>en</strong> / <strong>denen</strong></td></tr>
+            <tr><td><span class="c-gen">Genitiv</span></td><td>dies<strong>es</strong> / <strong>dessen</strong></td><td>dies<strong>er</strong> / <strong>deren</strong></td><td>dies<strong>es</strong> / <strong>dessen</strong></td><td>dies<strong>er</strong> / <strong>deren</strong></td></tr>
+          </tbody>
+        </table></div>
+        
+          <div class="examples-box">
+            <h3>Ejemplos comentados</h3>
+            
+            <div class="example-item">
+              <div class="de-sentence">Welchen Mantel nimmst du? — Ich nehme diesen hier.</div>
+              <div class="es-translation">¿Qué abrigo te llevas? — Me llevo este de aquí.</div>
+              <div class="gloss-note">Acusativo masculino: <em>diesen</em>.</div>
+            </div>
+            
+            <div class="example-item">
+              <div class="de-sentence">Dort stehen meine Nachbarn. Mit denen verstehe ich mich gut.</div>
+              <div class="es-translation">Allí están mis vecinos. Con ellos me llevo bien.</div>
+              <div class="gloss-note">Dativo plural del demostrativo <em>der/die/das</em>: <em>denen</em>.</div>
+            </div>
+            
+          </div>
+          
+    <section class="exercise-section" id="ex-a2-1-t8" aria-label="Ejercicios del tema">
+      <div class="exercise-header">
+        <h3>Batería de Ejercicios (10 ítems)</h3>
+        <div class="umlaut-bar">
+          <span>Caracteres alemanes:</span>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ä')">ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ö')">ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ü')">ü</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('ß')">ß</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ä')">Ä</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ö')">Ö</button>
+          <button type="button" class="umlaut-btn" onclick="insertGermanChar('Ü')">Ü</button>
+        </div>
+      </div>
+      
+        <div class="q-card" data-type="mc" data-answer="Dieser">
+          <div class="q-prompt">1. Completa: <em>___ (Este) Tisch (masc., Nom.) ist aus Eiche.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t8-q1" value="Diese"> <span>Diese</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q1" value="Dieser"> <span>Dieser</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q1" value="Dieses"> <span>Dieses</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q1" value="Diesen"> <span>Diesen</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Dieser — Masculino singular nominativo: <em>Dieser</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="diese">
+          <div class="q-prompt">2. Completa: <em>Ich kenne ___ (esta) Stadt (fem., Akk.) sehr gut.</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t8-q2" value="dieser"> <span>dieser</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q2" value="diesen"> <span>diesen</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q2" value="diese"> <span>diese</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q2" value="dieses"> <span>dieses</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> diese — Femenino singular acusativo: <em>diese</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="diesem">
+          <div class="q-prompt">3. Completa: <em>In ___ (este) Gebäude (neutro, Dat.) arbeitet mein Vater.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 3">
+          <div class="q-explanation"><strong>Solución:</strong> diesem — Dativo neutro: <em>diesem</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="denen">
+          <div class="q-prompt">4. Completa con el pronombre demostrativo en dativo plural: <em>Das sind meine Freunde. Ich helfe ___ gern.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 4">
+          <div class="q-explanation"><strong>Solución:</strong> denen — El dativo plural del demostrativo <em>die</em> es <em>denen</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="dieses">
+          <div class="q-prompt">5. Completa: <em>Wie findest du ___ (este) Buch (neutro, Akk.)?</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t8-q5" value="dieser"> <span>dieser</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q5" value="diese"> <span>diese</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q5" value="dieses"> <span>dieses</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q5" value="diesen"> <span>diesen</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> dieses — Neutro singular acusativo: <em>dieses</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="diesem">
+          <div class="q-prompt">6. Completa: <em>Wir fahren mit ___ (este) Zug (masc., Dat.).</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 6">
+          <div class="q-explanation"><strong>Solución:</strong> diesem — Dativo masculino: <em>diesem</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Den">
+          <div class="q-prompt">7. Uso pronominal enfático: <em>«Siehst du den Mann dort? ___ habe ich gestern getroffen.»</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t8-q7" value="Der"> <span>Der</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q7" value="Den"> <span>Den</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q7" value="Dem"> <span>Dem</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q7" value="Denen"> <span>Denen</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Den — Objeto directo masculino en acusativo: <em>Den</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="Diese">
+          <div class="q-prompt">8. Completa: <em>___ (Estas) Schuhe (plural, Nom.) sind zu teuer.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 8">
+          <div class="q-explanation"><strong>Solución:</strong> Diese — Plural nominativo: <em>Diese</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="fill" data-answer="dieser">
+          <div class="q-prompt">9. Completa: <em>Aus ___ (esta) Region (fem., Dat.) kommt guter Wein.</em></div>
+          <input type="text" class="q-input" placeholder="Escribe tu respuesta en alemán..." aria-label="Respuesta pregunta 9">
+          <div class="q-explanation"><strong>Solución:</strong> dieser — Dativo femenino: <em>dieser</em>.</div>
+        </div>
+        
+        <div class="q-card" data-type="mc" data-answer="Das">
+          <div class="q-prompt">10. Pronombre demostrativo neutro para identificar algo: <em>«___ ist mein Bruder.»</em></div>
+          <div class="q-options"><label class="q-option"><input type="radio" name="a2-1-t8-q10" value="Der"> <span>Der</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q10" value="Das"> <span>Das</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q10" value="Diesem"> <span>Diesem</span></label><label class="q-option"><input type="radio" name="a2-1-t8-q10" value="Denen"> <span>Denen</span></label></div>
+          <div class="q-explanation"><strong>Solución:</strong> Das — <em>Das</em> actúa como sujeto demostrativo invariable en presentaciones (<em>Das ist / Das sind</em>).</div>
+        </div>
+        
+      <div class="exercise-actions">
+        <button type="button" class="btn-primary" onclick="evaluateTopic('a2-1-t8')">Corregir los 10 ejercicios</button>
+        <button type="button" class="btn-secondary" onclick="resetTopic('a2-1-t8')">Reiniciar</button>
+      </div>
+      <div class="score-summary" role="status"></div>
+    </section>
+    
+        </article>
+        
+      <div style="display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-top:2rem;"><a href="a1-2.html" class="btn-link secondary">← Anterior: A1.2</a><a href="a2-2.html" class="btn-link">Siguiente: A2.2 →</a></div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="cc-footer-wrap">
+      <p class="cc-attribution-line">
+        <a href="https://laarbelaezo.github.io/Umlaut-Deutschlab/" target="_blank" rel="noopener noreferrer">Umlaut · Deutschlab</a> © 2026 por <a href="https://github.com/laarbelaezo" target="_blank" rel="noopener noreferrer">Leonardo Alfonso Arbeláez Olarte</a> está bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="license noopener noreferrer">Creative Commons Atribución-CompartirIgual 4.0 Internacional</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="CC" class="cc-icon-img"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="BY" class="cc-icon-img"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="SA" class="cc-icon-img">
+      </p>
+      <p class="cc-data-note">Base léxica derivada de <a href="https://kaikki.org/" target="_blank" rel="noopener noreferrer">Kaikki.org</a> / <a href="https://www.wiktionary.org/" target="_blank" rel="noopener noreferrer">Wiktionary</a> bajo licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA</a>.</p>
+    </div>
+  </footer>
+  <script src="../assets/js/theme.js"></script>
+  <script src="../assets/js/progress.js"></script>
+  <script src="../assets/js/exercises.js"></script>
+</body>
+</html>

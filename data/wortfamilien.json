@@ -1,0 +1,799 @@
+[
+  {
+    "id": "fam_sagen",
+    "headword": "sagen",
+    "pos": "Verb",
+    "root": "sag- (Wortstamm)",
+    "description": "Palabras derivadas de la raíz verbal sag- mediante prefijos separables e inseparables y sufijos nominales.",
+    "items": [
+      {
+        "word": "ansagen",
+        "pos": "Verb",
+        "formation": "Prefijo an- + sagen",
+        "meaning": "anunciar (en radio, eventos o estaciones)",
+        "example": "Der Schaffner sagt die nächste Station an."
+      },
+      {
+        "word": "absagen",
+        "pos": "Verb",
+        "formation": "Prefijo ab- + sagen",
+        "meaning": "cancelar, rechazar una invitación o cita",
+        "example": "Leider muss ich das Treffen für morgen absagen."
+      },
+      {
+        "word": "zusagen",
+        "pos": "Verb",
+        "formation": "Prefijo zu- + sagen",
+        "meaning": "confirmar asistencia, aceptar o prometer",
+        "example": "Fast alle eingeladenen Kunden haben zugesagt."
+      },
+      {
+        "word": "vorsagen",
+        "pos": "Verb",
+        "formation": "Prefijo vor- + sagen",
+        "meaning": "soplar (una respuesta) o dictar",
+        "example": "Im Unterricht darf man beim Test nicht vorsagen."
+      },
+      {
+        "word": "die Aussage",
+        "pos": "Nomen (die)",
+        "formation": "Prefijo aus- + sag- + -e",
+        "meaning": "declaración, enunciado, testimonio",
+        "example": "Seine Aussage war völlig überzeugend."
+      },
+      {
+        "word": "die Absage",
+        "pos": "Nomen (die)",
+        "formation": "Prefijo ab- + sag- + -e",
+        "meaning": "cancelación, rechazo",
+        "example": "Wir haben eine schriftliche Absage erhalten."
+      },
+      {
+        "word": "die Ansage",
+        "pos": "Nomen (die)",
+        "formation": "Prefijo an- + sag- + -e",
+        "meaning": "anuncio por altavoz, aviso claro",
+        "example": "Achten Sie auf die Ansagen am Bahnhof."
+      },
+      {
+        "word": "die Sage",
+        "pos": "Nomen (die)",
+        "formation": "Raíz sag- + -e",
+        "meaning": "leyenda, relato tradicional",
+        "example": "Die Sage von der Loreley ist weltbekannt."
+      }
+    ]
+  },
+  {
+    "id": "fam_sehen",
+    "headword": "sehen",
+    "pos": "Verb",
+    "root": "seh- / sicht- (Wortstamm)",
+    "description": "Familia derivada de la raíz verbal seh- y su sustantivo verbal Sicht.",
+    "items": [
+      {
+        "word": "ansehen",
+        "pos": "Verb",
+        "formation": "Prefijo an- + sehen",
+        "meaning": "mirar fijamente, examinar, ver una película",
+        "example": "Wir sehen uns morgen den neuen Film an."
+      },
+      {
+        "word": "aussehen",
+        "pos": "Verb",
+        "formation": "Prefijo aus- + sehen",
+        "meaning": "tener aspecto, parecer",
+        "example": "Du siehst heute sehr zufrieden aus."
+      },
+      {
+        "word": "fernsehen",
+        "pos": "Verb",
+        "formation": "Adverbio fern + sehen",
+        "meaning": "ver la televisión",
+        "example": "Abends sehen wir selten fern."
+      },
+      {
+        "word": "übersehen",
+        "pos": "Verb",
+        "formation": "Prefijo über- + sehen",
+        "meaning": "pasar por alto, no notar",
+        "example": "Ich habe diesen Fehler leider übersehen."
+      },
+      {
+        "word": "die Ansicht",
+        "pos": "Nomen (die)",
+        "formation": "an- + sicht",
+        "meaning": "opinión, punto de vista, vista",
+        "example": "Meiner Ansicht nach ist diese Lösung ideal."
+      },
+      {
+        "word": "die Aussicht",
+        "pos": "Nomen (die)",
+        "formation": "aus- + sicht",
+        "meaning": "vista panorámica, perspectiva futura",
+        "example": "Vom Balkon hat man eine herrliche Aussicht."
+      },
+      {
+        "word": "sichtbar",
+        "pos": "Adjektiv",
+        "formation": "sicht + Sufijo -bar",
+        "meaning": "visible",
+        "example": "Der Fortschritt ist deutlich sichtbar."
+      }
+    ]
+  },
+  {
+    "id": "fam_verhandeln",
+    "headword": "verhandeln",
+    "pos": "Verb",
+    "root": "handel- (Wortstamm)",
+    "description": "Términos vinculados a la acción, el comercio y la negociación.",
+    "items": [
+      {
+        "word": "handeln",
+        "pos": "Verb",
+        "formation": "Raíz handel- + -n",
+        "meaning": "actuar, tratar sobre, comerciar",
+        "example": "Es handelt sich um ein wichtiges Angebot."
+      },
+      {
+        "word": "behandeln",
+        "pos": "Verb",
+        "formation": "Prefijo be- + handeln",
+        "meaning": "tratar (un tema o a un paciente)",
+        "example": "Das Kapitel behandelt die Deklination der Nomen."
+      },
+      {
+        "word": "die Verhandlung",
+        "pos": "Nomen (die)",
+        "formation": "verhandel- + -ung",
+        "meaning": "negociación, vista judicial",
+        "example": "Die Verhandlungen verliefen sehr konstruktiv."
+      },
+      {
+        "word": "der Handel",
+        "pos": "Nomen (der)",
+        "formation": "Conversión de raíz",
+        "meaning": "comercio",
+        "example": "Der internationale Handel wächst stetig."
+      },
+      {
+        "word": "der Händler",
+        "pos": "Nomen (der)",
+        "formation": "händl- + -er",
+        "meaning": "comerciante, distribuidor",
+        "example": "Der Händler bietet gute Rabatte an."
+      },
+      {
+        "word": "die Handlung",
+        "pos": "Nomen (die)",
+        "formation": "handl- + -ung",
+        "meaning": "acción, trama (de una obra)",
+        "example": "Die Handlung des Romans spielt in Berlin."
+      }
+    ]
+  },
+  {
+    "id": "fam_informieren",
+    "headword": "informieren",
+    "pos": "Verb",
+    "root": "inform- (Wortstamm)",
+    "description": "Derivados nominales, adjetivales y verbales de la base inform-.",
+    "items": [
+      {
+        "word": "sich informieren",
+        "pos": "Verb (refl.)",
+        "formation": "informieren + Reflexivpronomen",
+        "meaning": "informarse, documentarse",
+        "example": "Bitte informieren Sie sich auf unserer Webseite."
+      },
+      {
+        "word": "die Information",
+        "pos": "Nomen (die)",
+        "formation": "inform- + -ation",
+        "meaning": "información",
+        "example": "Weitere Informationen finden Sie im Anhang."
+      },
+      {
+        "word": "informativ",
+        "pos": "Adjektiv",
+        "formation": "inform- + -ativ",
+        "meaning": "informativo, instructivo",
+        "example": "Der Vortrag war äußerst informativ."
+      },
+      {
+        "word": "der Informant",
+        "pos": "Nomen (der)",
+        "formation": "inform- + -ant (n-Dekl.)",
+        "meaning": "informante",
+        "example": "Der Journalist schützt seinen Informanten."
+      }
+    ]
+  },
+  {
+    "id": "fam_gehen",
+    "headword": "gehen",
+    "pos": "Verb",
+    "root": "geh- / gang- (Wortstamm)",
+    "description": "Amplia familia léxica formada por prefijación verbal y derivación nominal con ablaut (geh- / gang).",
+    "items": [
+      {
+        "word": "ausgehen",
+        "pos": "Verb",
+        "formation": "Prefijo aus- + gehen",
+        "meaning": "salir (de ocio), agotarse, partir de un supuesto",
+        "example": "Am Samstagabend gehen wir mit Freunden aus."
+      },
+      {
+        "word": "eingehen",
+        "pos": "Verb",
+        "formation": "Prefijo ein- + gehen",
+        "meaning": "entrar, llegar (correo/pedido), abordar un tema",
+        "example": "Ihre Bestellung ist heute bei uns eingegangen."
+      },
+      {
+        "word": "umgehen",
+        "pos": "Verb",
+        "formation": "Prefijo um- + gehen",
+        "meaning": "tratar/manejar (separable) o eludir (inseparable)",
+        "example": "Sie kann sehr gut mit neuen Programmen umgehen."
+      },
+      {
+        "word": "der Ausgang",
+        "pos": "Nomen (der)",
+        "formation": "aus- + gang",
+        "meaning": "salida, desenlace",
+        "example": "Der Ausgang befindet sich rechts neben dem Aufzug."
+      },
+      {
+        "word": "der Eingang",
+        "pos": "Nomen (der)",
+        "formation": "ein- + gang",
+        "meaning": "entrada, recepción",
+        "example": "Wir treffen uns vor dem Haupteingang."
+      },
+      {
+        "word": "die Gehhilfe",
+        "pos": "Nomen (die)",
+        "formation": "geh- + Hilfe (Composición)",
+        "meaning": "andador, ayuda para caminar",
+        "example": "Nach der Operation brauchte er kurz eine Gehhilfe."
+      },
+      {
+        "word": "der Fußgänger",
+        "pos": "Nomen (der)",
+        "formation": "Fuß + gäng- + -er",
+        "meaning": "peatón",
+        "example": "In der Fußgängerzone sind Autos verboten."
+      }
+    ]
+  },
+  {
+    "id": "fam_arbeiten",
+    "headword": "arbeiten",
+    "pos": "Verb",
+    "root": "arbeit- (Wortstamm)",
+    "description": "Derivados verbales, nominales y adjetivales de la raíz arbeit-.",
+    "items": [
+      {
+        "word": "bearbeiten",
+        "pos": "Verb",
+        "formation": "Prefijo be- + arbeiten",
+        "meaning": "procesar, editar, tramitar",
+        "example": "Ihr Antrag wird gerade bearbeitet."
+      },
+      {
+        "word": "erarbeiten",
+        "pos": "Verb",
+        "formation": "Prefijo er- + arbeiten",
+        "meaning": "elaborar con esfuerzo",
+        "example": "Die Gruppe erarbeitet eine gemeinsame Präsentation."
+      },
+      {
+        "word": "die Arbeit",
+        "pos": "Nomen (die)",
+        "formation": "Raíz nominal",
+        "meaning": "trabajo, empleo, obra",
+        "example": "Die Arbeit macht mir großen Spaß."
+      },
+      {
+        "word": "der Arbeitgeber",
+        "pos": "Nomen (der)",
+        "formation": "Arbeit + Geber",
+        "meaning": "empleador, empresa",
+        "example": "Ein guter Arbeitgeber fördert Weiterbildung."
+      },
+      {
+        "word": "der Arbeitnehmer",
+        "pos": "Nomen (der)",
+        "formation": "Arbeit + Nehmer",
+        "meaning": "empleado, trabajador",
+        "example": "Alle Arbeitnehmer haben Anspruch auf Urlaub."
+      },
+      {
+        "word": "arbeitslos",
+        "pos": "Adjektiv",
+        "formation": "Arbeit + -s- + -los",
+        "meaning": "desempleado",
+        "example": "Dank der Umschulung ist er nicht mehr arbeitslos."
+      }
+    ]
+  },
+  {
+    "id": "fam_sprechen",
+    "headword": "sprechen",
+    "pos": "Verb",
+    "root": "sprech- / sprach- / spruch- (Wortstamm)",
+    "description": "Familia con alternancia vocálica (ablaut) en verbos y sustantivos.",
+    "items": [
+      {
+        "word": "besprechen",
+        "pos": "Verb",
+        "formation": "Prefijo be- + sprechen",
+        "meaning": "discutir, acordar, comentar",
+        "example": "Wir besprechen die Details im Meeting."
+      },
+      {
+        "word": "versprechen",
+        "pos": "Verb",
+        "formation": "Prefijo ver- + sprechen",
+        "meaning": "prometer (o equivocarse al hablar)",
+        "example": "Ich verspreche dir, pünktlich zu sein."
+      },
+      {
+        "word": "widersprechen",
+        "pos": "Verb",
+        "formation": "Prefijo wider- + sprechen",
+        "meaning": "contradecir (rige Dativ)",
+        "example": "Niemand widersprach diesem Vorschlag."
+      },
+      {
+        "word": "die Sprache",
+        "pos": "Nomen (die)",
+        "formation": "sprach- + -e",
+        "meaning": "idioma, lengua, lenguaje",
+        "example": "Deutsch ist eine sehr präzise Sprache."
+      },
+      {
+        "word": "das Gespräch",
+        "pos": "Nomen (das)",
+        "formation": "Ge- + spräch",
+        "meaning": "conversación, entrevista",
+        "example": "Das Vorstellungsgespräch lief ausgezeichnet."
+      },
+      {
+        "word": "der Sprecher",
+        "pos": "Nomen (der)",
+        "formation": "sprech- + -er",
+        "meaning": "portavoz, locutor, hablante",
+        "example": "Der Sprecher des Unternehmens gab eine Erklärung ab."
+      }
+    ]
+  },
+  {
+    "id": "fam_schreiben",
+    "headword": "schreiben",
+    "pos": "Verb",
+    "root": "schreib- / schrift- (Wortstamm)",
+    "description": "Familia derivada de schreib- y del sustantivo Schrift.",
+    "items": [
+      {
+        "word": "unterschreiben",
+        "pos": "Verb",
+        "formation": "Prefijo unter- + schreiben",
+        "meaning": "firmar",
+        "example": "Bitte unterschreiben Sie den Vertrag unten rechts."
+      },
+      {
+        "word": "beschreiben",
+        "pos": "Verb",
+        "formation": "Prefijo be- + schreiben",
+        "meaning": "describir",
+        "example": "Können Sie den Weg zum Bahnhof beschreiben?"
+      },
+      {
+        "word": "die Schrift",
+        "pos": "Nomen (die)",
+        "formation": "Raíz nominal",
+        "meaning": "escritura, letra, escrito",
+        "example": "Seine Handschrift ist sehr gut lesbar."
+      },
+      {
+        "word": "die Unterschrift",
+        "pos": "Nomen (die)",
+        "formation": "unter- + Schrift",
+        "meaning": "firma",
+        "example": "Ohne Unterschrift ist das Dokument ungültig."
+      },
+      {
+        "word": "schriftlich",
+        "pos": "Adjektiv",
+        "formation": "Schrift + -lich",
+        "meaning": "por escrito, escrito",
+        "example": "Wir bitten um eine schriftliche Bestätigung."
+      }
+    ]
+  },
+  {
+    "id": "fam_geben",
+    "headword": "geben",
+    "pos": "Verb",
+    "root": "geb- / gab- (Wortstamm)",
+    "description": "Derivados verbales y nominales de geben.",
+    "items": [
+      {
+        "word": "aufgeben",
+        "pos": "Verb",
+        "formation": "Prefijo auf- + geben",
+        "meaning": "rendirse, entregar (equipaje/tarea)",
+        "example": "Man sollte bei Schwierigkeiten nicht sofort aufgeben."
+      },
+      {
+        "word": "ausgeben",
+        "pos": "Verb",
+        "formation": "Prefijo aus- + geben",
+        "meaning": "gastar (dinero), repartir",
+        "example": "Er gibt viel Geld für Fachbücher aus."
+      },
+      {
+        "word": "die Aufgabe",
+        "pos": "Nomen (die)",
+        "formation": "auf- + Gabe",
+        "meaning": "tarea, ejercicio, deber",
+        "example": "Diese Aufgabe ist leicht zu lösen."
+      },
+      {
+        "word": "das Ergebnis",
+        "pos": "Nomen (das)",
+        "formation": "er- + geb- + -nis",
+        "meaning": "resultado",
+        "example": "Das Ergebnis der Prüfung ist sehr gut."
+      }
+    ]
+  },
+  {
+    "id": "fam_nehmen",
+    "headword": "nehmen",
+    "pos": "Verb",
+    "root": "nehm- / nahm- (Wortstamm)",
+    "description": "Familia de palabras de nehmen.",
+    "items": [
+      {
+        "word": "annehmen",
+        "pos": "Verb",
+        "formation": "Prefijo an- + nehmen",
+        "meaning": "aceptar, suponer",
+        "example": "Wir nehmen Ihr Angebot gerne an."
+      },
+      {
+        "word": "teilnehmen",
+        "pos": "Verb",
+        "formation": "Teil + nehmen",
+        "meaning": "participar (an + Dat.)",
+        "example": "Viele Studierende nehmen am Kurs teil."
+      },
+      {
+        "word": "das Unternehmen",
+        "pos": "Nomen (das)",
+        "formation": "unter- + nehmen",
+        "meaning": "empresa, compañía",
+        "example": "Das Unternehmen wächst international."
+      },
+      {
+        "word": "die Teilnahme",
+        "pos": "Nomen (die)",
+        "formation": "Teil + Nahme",
+        "meaning": "participación",
+        "example": "Vielen Dank für Ihre Teilnahme!"
+      }
+    ]
+  },
+  {
+    "id": "fam_fahren",
+    "headword": "fahren",
+    "pos": "Verb",
+    "root": "fahr- / fuhr- (Wortstamm)",
+    "description": "Familia léxica vinculada al transporte y la experiencia.",
+    "items": [
+      {
+        "word": "abfahren",
+        "pos": "Verb",
+        "formation": "Prefijo ab- + fahren",
+        "meaning": "partir, salir (tren/bus)",
+        "example": "Der Zug fährt pünktlich um 8:15 Uhr ab."
+      },
+      {
+        "word": "erfahren",
+        "pos": "Verb",
+        "formation": "Prefijo er- + fahren",
+        "meaning": "enterarse, experimentar",
+        "example": "Gestern habe ich die Neuigkeit erfahren."
+      },
+      {
+        "word": "die Fahrt",
+        "pos": "Nomen (die)",
+        "formation": "fahr- + -t",
+        "meaning": "viaje, trayecto",
+        "example": "Gute Fahrt und komm gut an!"
+      },
+      {
+        "word": "das Fahrzeug",
+        "pos": "Nomen (das)",
+        "formation": "fahr- + Zeug",
+        "meaning": "vehículo",
+        "example": "Elektrofahrzeuge werden immer beliebter."
+      },
+      {
+        "word": "die Erfahrung",
+        "pos": "Nomen (die)",
+        "formation": "erfahr- + -ung",
+        "meaning": "experiencia",
+        "example": "Sie hat viel Erfahrung im Kundenservice."
+      }
+    ]
+  },
+  {
+    "id": "fam_kaufen",
+    "headword": "kaufen",
+    "pos": "Verb",
+    "root": "kauf- (Wortstamm)",
+    "description": "Familia de palabras de kaufen.",
+    "items": [
+      {
+        "word": "einkaufen",
+        "pos": "Verb",
+        "formation": "Prefijo ein- + kaufen",
+        "meaning": "hacer la compra",
+        "example": "Wir kaufen am Samstag im Supermarkt ein."
+      },
+      {
+        "word": "verkaufen",
+        "pos": "Verb",
+        "formation": "Prefijo ver- + kaufen",
+        "meaning": "vender",
+        "example": "Die Firma verkauft nachhaltige Produkte."
+      },
+      {
+        "word": "der Käufer",
+        "pos": "Nomen (der)",
+        "formation": "käuf- + -er",
+        "meaning": "comprador",
+        "example": "Der Käufer unterschreibt den Kaufvertrag."
+      },
+      {
+        "word": "der Einkauf",
+        "pos": "Nomen (der)",
+        "formation": "ein- + Kauf",
+        "meaning": "compra",
+        "example": "Der Einkauf war schnell erledigt."
+      }
+    ]
+  },
+  {
+    "id": "fam_kunde",
+    "headword": "Kunde",
+    "pos": "Nomen",
+    "root": "kund- (Wortstamm)",
+    "description": "Familia léxica derivada de la raíz kund-.",
+    "items": [
+      {
+        "word": "sich erkundigen",
+        "pos": "Verb",
+        "formation": "Prefijo er- + kund- + -igen",
+        "meaning": "informarse, preguntar por algo",
+        "example": "Ich erkundige mich nach den Preisen."
+      },
+      {
+        "word": "kündigen",
+        "pos": "Verb",
+        "formation": "künd- + -igen",
+        "meaning": "rescindir un contrato, renunciar o despedir",
+        "example": "Er hat seinen alten Handyvertrag gekündigt."
+      },
+      {
+        "word": "die Kündigung",
+        "pos": "Nomen (die)",
+        "formation": "kündig- + -ung",
+        "meaning": "rescisión, renuncia, despido",
+        "example": "Die Kündigung muss schriftlich erfolgen."
+      },
+      {
+        "word": "die Kundschaft",
+        "pos": "Nomen (die)",
+        "formation": "Kunde + -schaft",
+        "meaning": "clientela (colectivo)",
+        "example": "Das Geschäft hat eine treue Kundschaft."
+      },
+      {
+        "word": "kundig",
+        "pos": "Adjektiv",
+        "formation": "kund- + -ig",
+        "meaning": "experto, conocedor",
+        "example": "Ein fachkundiger Berater hilft Ihnen weiter."
+      }
+    ]
+  },
+  {
+    "id": "fam_erfolgreich",
+    "headword": "erfolgreich",
+    "pos": "Adjektiv",
+    "root": "folg- (Wortstamm)",
+    "description": "Familia de palabras en torno a seguir, consecuencia y éxito.",
+    "items": [
+      {
+        "word": "folgen",
+        "pos": "Verb",
+        "formation": "Raíz folg- + -en",
+        "meaning": "seguir (rige Dativ)",
+        "example": "Bitte folgen Sie den Anweisungen."
+      },
+      {
+        "word": "erfolgen",
+        "pos": "Verb",
+        "formation": "Prefijo er- + folgen",
+        "meaning": "producirse, tener lugar (formal)",
+        "example": "Die Lieferung erfolgt innerhalb von drei Tagen."
+      },
+      {
+        "word": "der Erfolg",
+        "pos": "Nomen (der)",
+        "formation": "er- + folg",
+        "meaning": "éxito",
+        "example": "Wir wünschen Ihnen viel Erfolg!"
+      },
+      {
+        "word": "die Folge",
+        "pos": "Nomen (die)",
+        "formation": "folg- + -e",
+        "meaning": "consecuencia, episodio",
+        "example": "Das hat weitreichende Folgen."
+      },
+      {
+        "word": "erfolglos",
+        "pos": "Adjektiv",
+        "formation": "Erfolg + -los",
+        "meaning": "infructuoso, sin éxito",
+        "example": "Alle Versuche blieben leider erfolglos."
+      }
+    ]
+  },
+  {
+    "id": "fam_stehen",
+    "headword": "stehen",
+    "pos": "Verb",
+    "root": "steh- / stand- / ständ- (Wortstamm)",
+    "description": "Familia léxica productiva derivada de la raíz verbal stehen (estar de pie, posición, estado).",
+    "items": [
+      {
+        "word": "stehen",
+        "pos": "Verb",
+        "formation": "Raíz steh- + -en",
+        "meaning": "estar de pie",
+        "example": "Der Tisch steht am Fenster."
+      },
+      {
+        "word": "verstehen",
+        "pos": "Verb",
+        "formation": "Prefijo ver- + stehen",
+        "meaning": "entender, comprender",
+        "example": "Verstehst du diese Regel?"
+      },
+      {
+        "word": "entstehen",
+        "pos": "Verb",
+        "formation": "Prefijo ent- + stehen",
+        "meaning": "surgir, originarse",
+        "example": "Hier entsteht ein neues Viertel."
+      },
+      {
+        "word": "der Zustand",
+        "pos": "Nomen (der)",
+        "formation": "zu- + stand",
+        "meaning": "estado, condición",
+        "example": "Das Haus ist in einem guten Zustand."
+      },
+      {
+        "word": "der Gegenstand",
+        "pos": "Nomen (der)",
+        "formation": "gegen- + stand",
+        "meaning": "objeto, tema de estudio",
+        "example": "Dieser Gegenstand ist sehr wertvoll."
+      },
+      {
+        "word": "verständlich",
+        "pos": "Adjektiv",
+        "formation": "verstand + -lich",
+        "meaning": "comprensible",
+        "example": "Ihre Erklärung war sehr verständlich."
+      }
+    ]
+  },
+  {
+    "id": "fam_entscheiden",
+    "headword": "entscheiden",
+    "pos": "Verb",
+    "root": "scheid- / schied- (Wortstamm)",
+    "description": "Familia léxica derivada de scheiden (separar, distinguir, decidir).",
+    "items": [
+      {
+        "word": "entscheiden",
+        "pos": "Verb",
+        "formation": "Prefijo ent- + scheiden",
+        "meaning": "decidir",
+        "example": "Wir müssen uns heute entscheiden."
+      },
+      {
+        "word": "unterscheiden",
+        "pos": "Verb",
+        "formation": "Prefijo unter- + scheiden",
+        "meaning": "distinguir, diferenciar",
+        "example": "Man muss zwei Fälle unterscheiden."
+      },
+      {
+        "word": "die Entscheidung",
+        "pos": "Nomen (die)",
+        "formation": "entscheid- + -ung",
+        "meaning": "decisión",
+        "example": "Das war eine kluge Entscheidung."
+      },
+      {
+        "word": "der Unterschied",
+        "pos": "Nomen (der)",
+        "formation": "unter- + schied",
+        "meaning": "diferencia",
+        "example": "Der Unterschied ist deutlich erkennbar."
+      },
+      {
+        "word": "entscheidend",
+        "pos": "Adjektiv",
+        "formation": "Partizip I de entscheiden",
+        "meaning": "decisivo, crucial",
+        "example": "Das ist ein entscheidender Faktor."
+      }
+    ]
+  },
+  {
+    "id": "fam_denken",
+    "headword": "denken",
+    "pos": "Verb",
+    "root": "denk- / dacht- / dächt- (Wortstamm)",
+    "description": "Familia léxica en torno al pensamiento, la reflexión y la memoria.",
+    "items": [
+      {
+        "word": "denken",
+        "pos": "Verb",
+        "formation": "Raíz denk- + -en",
+        "meaning": "pensar",
+        "example": "Ich denke oft an unsere Reise."
+      },
+      {
+        "word": "nachdenken",
+        "pos": "Verb",
+        "formation": "Prefijo nach- + denken",
+        "meaning": "reflexionar",
+        "example": "Darüber muss ich genau nachdenken."
+      },
+      {
+        "word": "der Gedanke",
+        "pos": "Nomen (der)",
+        "formation": "Ge- + dank- + -e",
+        "meaning": "pensamiento, idea",
+        "example": "Ein guter Gedanke!"
+      },
+      {
+        "word": "das Gedächtnis",
+        "pos": "Nomen (das)",
+        "formation": "Ge- + dächt- + -nis",
+        "meaning": "memoria",
+        "example": "Sie hat ein hervorragendes Gedächtnis."
+      },
+      {
+        "word": "denkbar",
+        "pos": "Adjektiv",
+        "formation": "denk- + -bar",
+        "meaning": "concebible, posible",
+        "example": "Eine andere Lösung ist kaum denkbar."
+      }
+    ]
+  }
+]

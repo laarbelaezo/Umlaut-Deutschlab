@@ -1,0 +1,202 @@
+[
+  {
+    "lemma": "erfolgreich",
+    "pos": "Adjektiv",
+    "level": "A2",
+    "meaning": "exitoso",
+    "komparativ": "erfolgreicher",
+    "superlativPred": "am erfolgreichsten",
+    "superlativAttr": "der erfolgreichste",
+    "example": "Ich habe erfolgreich Projekte geleitet.",
+    "translation": "He dirigido proyectos con éxito.",
+    "wortfeldId": "wf_erfolgreich",
+    "wortfamilieId": "fam_erfolgreich"
+  },
+  {
+    "lemma": "gut",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "bueno, bien",
+    "komparativ": "besser",
+    "superlativPred": "am besten",
+    "superlativAttr": "der beste",
+    "example": "Das ist eine sehr gute Idee.",
+    "translation": "Esa es una muy buena idea."
+  },
+  {
+    "lemma": "groß",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "grande, alto",
+    "komparativ": "größer",
+    "superlativPred": "am größten",
+    "superlativAttr": "der größte",
+    "example": "Berlin ist die größte Stadt Deutschlands.",
+    "translation": "Berlín es la ciudad más grande de Alemania."
+  },
+  {
+    "lemma": "schnell",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "rápido",
+    "komparativ": "schneller",
+    "superlativPred": "am schnellsten",
+    "superlativAttr": "der schnellste",
+    "example": "Mit dem ICE reist man sehr schnell.",
+    "translation": "Con el tren ICE se viaja muy rápido."
+  },
+  {
+    "lemma": "wichtig",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "importante",
+    "komparativ": "wichtiger",
+    "superlativPred": "am wichtigsten",
+    "superlativAttr": "der wichtigste",
+    "example": "Regelmäßiges Üben ist besonders wichtig.",
+    "translation": "Practicar con regularidad es especialmente importante."
+  },
+  {
+    "lemma": "freundlich",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "amable",
+    "komparativ": "freundlicher",
+    "superlativPred": "am freundlichsten",
+    "superlativAttr": "der freundlichste",
+    "example": "Die Mitarbeiter sind immer sehr freundlich.",
+    "translation": "Los empleados son siempre muy amables."
+  },
+  {
+    "lemma": "klein",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "pequeño",
+    "komparativ": "kleiner",
+    "superlativPred": "am kleinsten",
+    "superlativAttr": "der kleinste",
+    "example": "Wir wohnen in einer kleinen Wohnung.",
+    "translation": "Vivimos en un apartamento pequeño."
+  },
+  {
+    "lemma": "alt",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "viejo, antiguo",
+    "komparativ": "älter",
+    "superlativPred": "am ältesten",
+    "superlativAttr": "der älteste",
+    "example": "Heidelberg hat die älteste Universität Deutschlands.",
+    "translation": "Heidelberg tiene la universidad más antigua de Alemania."
+  },
+  {
+    "lemma": "jung",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "joven",
+    "komparativ": "jünger",
+    "superlativPred": "am jüngsten",
+    "superlativAttr": "der jüngste",
+    "example": "Meine jüngere Schwester studiert Medizin.",
+    "translation": "Mi hermana menor estudia medicina."
+  },
+  {
+    "lemma": "hoch",
+    "pos": "Adjektiv",
+    "level": "A2",
+    "meaning": "alto",
+    "komparativ": "höher",
+    "superlativPred": "am höchsten",
+    "superlativAttr": "der höchste",
+    "example": "Die Zugspitze ist der höchste Berg Deutschlands.",
+    "translation": "El Zugspitze es la montaña más alta de Alemania."
+  },
+  {
+    "lemma": "teuer",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "caro",
+    "komparativ": "teurer",
+    "superlativPred": "am teuersten",
+    "superlativAttr": "der teuerste",
+    "example": "In Zürich sind die Mieten sehr teuer.",
+    "translation": "En Zúrich los alquileres son muy caros."
+  },
+  {
+    "lemma": "dunkel",
+    "pos": "Adjektiv",
+    "level": "A2",
+    "meaning": "oscuro",
+    "komparativ": "dunkler",
+    "superlativPred": "am dunkelsten",
+    "superlativAttr": "der dunkelste",
+    "example": "Im Winter wird es schon um 16 Uhr dunkel.",
+    "translation": "En invierno oscurece ya a las 16 horas."
+  },
+  {
+    "lemma": "stark",
+    "pos": "Adjektiv",
+    "level": "A2",
+    "meaning": "fuerte",
+    "komparativ": "stärker",
+    "superlativPred": "am stärksten",
+    "superlativAttr": "der stärkste",
+    "example": "Der Wind ist heute besonders stark.",
+    "translation": "El viento es hoy especialmente fuerte."
+  },
+  {
+    "lemma": "kalt",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "frío",
+    "komparativ": "kälter",
+    "superlativPred": "am kältesten",
+    "superlativAttr": "der kälteste",
+    "example": "Der Januar ist oft der kälteste Monat.",
+    "translation": "Enero es a menudo el mes más frío."
+  },
+  {
+    "lemma": "warm",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "cálido, caliente",
+    "komparativ": "wärmer",
+    "superlativPred": "am wärmsten",
+    "superlativAttr": "der wärmste",
+    "example": "Im Juli ist es am wärmsten.",
+    "translation": "En julio hace más calor."
+  },
+  {
+    "lemma": "nah",
+    "pos": "Adjektiv",
+    "level": "A2",
+    "meaning": "cercano",
+    "komparativ": "näher",
+    "superlativPred": "am nächsten",
+    "superlativAttr": "der nächste",
+    "example": "Der Bahnhof liegt ganz nah.",
+    "translation": "La estación queda muy cerca."
+  },
+  {
+    "lemma": "viel",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "mucho",
+    "komparativ": "mehr",
+    "superlativPred": "am meisten",
+    "superlativAttr": "die meisten",
+    "example": "Die meisten Studenten sprechen zwei Fremdsprachen.",
+    "translation": "La mayoría de los estudiantes hablan dos lenguas extranjeras."
+  },
+  {
+    "lemma": "interessant",
+    "pos": "Adjektiv",
+    "level": "A1",
+    "meaning": "interesante",
+    "komparativ": "interessanter",
+    "superlativPred": "am interessantesten",
+    "superlativAttr": "der interessanteste",
+    "example": "Das Seminar war äußerst interessant.",
+    "translation": "El seminario fue sumamente interesante."
+  }
+]

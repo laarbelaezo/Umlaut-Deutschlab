@@ -1,0 +1,38 @@
+[
+  {
+    "article": "der",
+    "category": "Terminaciones morfológicas masculinas",
+    "rule": "Sustantivos terminados en -er (agentes/instrumentos), -ling, -ig, -ich, -ismus, -or, -ant, -ent.",
+    "examples": "der Lehrer, der Frühling, der Honig, der Teppich, der Tourismus, der Motor"
+  },
+  {
+    "article": "der",
+    "category": "Campos semánticos masculinos",
+    "rule": "Días de la semana, meses, estaciones del año, puntos cardinales, fenómenos meteorológicos y marcas de autos.",
+    "examples": "der Montag, der Januar, der Sommer, der Norden, der Regen, der Wind"
+  },
+  {
+    "article": "die",
+    "category": "Terminaciones morfológicas femeninas",
+    "rule": "Sustantivos terminados en -ung, -heit, -keit, -schaft, -tion, -tät, -ik, -ei, -ie, -ur, -anz, -enz.",
+    "examples": "die Zeitung, die Freiheit, die Möglichkeit, die Freundschaft, die Situation, die Musik, die Bäckerei"
+  },
+  {
+    "article": "die",
+    "category": "Campos semánticos femeninos",
+    "rule": "Mayoría de sustantivos terminados en -e (bisílabos), árboles, flores, frutas y números sustantivados.",
+    "examples": "die Sprache, die Blume, die Rose, die Banane, die Eins"
+  },
+  {
+    "article": "das",
+    "category": "Terminaciones morfológicas neutras",
+    "rule": "Diminutivos en -chen y -lein, así como sustantivos terminados en -ment, -um, -tum, -ma, -nis, -o.",
+    "examples": "das Mädchen, das Fräulein, das Dokument, das Museum, das Eigentum, das Thema"
+  },
+  {
+    "article": "das",
+    "category": "Prefijo Ge- e infinitivos/adjetivos sustantivados",
+    "rule": "Colectivos con prefijo Ge- y verbos en infinitivo usados como sustantivo.",
+    "examples": "das Gebäude, das Gespräch, das Essen, das Lernen, das Grün"
+  }
+]

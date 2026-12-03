@@ -1,0 +1,1024 @@
+[
+  {
+    "id": "wf_sagen",
+    "headword": "sagen",
+    "pos": "Verb",
+    "title": "Wortfeld «sagen» (Verbos de comunicación verbal)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que expresan actos de habla y transmisión de información con distintos grados de formalidad, intención comunicativa y contexto.",
+    "items": [
+      {
+        "word": "sagen",
+        "pos": "Verb",
+        "register": "Neutro / Estándar",
+        "nuance": "Expresión general para comunicar algo verbalmente.",
+        "example": "Er sagt mir immer die Wahrheit.",
+        "translation": "Él siempre me dice la verdad."
+      },
+      {
+        "word": "mitteilen",
+        "pos": "Verb",
+        "register": "Formal / Profesional",
+        "nuance": "Informar oficialmente sobre un hecho o decisión.",
+        "example": "Wir möchten Ihnen mitteilen, dass der Termin verschoben wurde.",
+        "translation": "Queremos comunicarle que la cita fue pospuesta."
+      },
+      {
+        "word": "erklären",
+        "pos": "Verb",
+        "register": "Neutro / Explicativo",
+        "nuance": "Aclarar o detallar algo para que se comprenda.",
+        "example": "Die Lehrerin erklärt den Unterschied zwischen Wortfeld und Wortfamilie.",
+        "translation": "La profesora explica la diferencia entre campo semántico y familia léxica."
+      },
+      {
+        "word": "sprechen",
+        "pos": "Verb",
+        "register": "Neutro / Formal",
+        "nuance": "Hablar, articular palabras o conversar sobre un tema.",
+        "example": "Wir müssen dringend über das Projekt sprechen.",
+        "translation": "Tenemos que hablar urgentemente sobre el proyecto."
+      },
+      {
+        "word": "antworten",
+        "pos": "Verb",
+        "register": "Neutro",
+        "nuance": "Responder a una pregunta o mensaje.",
+        "example": "Bitte antworten Sie bis Freitag auf diese E-Mail.",
+        "translation": "Por favor responda a este correo antes del viernes."
+      },
+      {
+        "word": "erwidern",
+        "pos": "Verb",
+        "register": "Elevado / Literario",
+        "nuance": "Replicar o responder con cierta formalidad o énfasis.",
+        "example": "„Das sehe ich anders“, erwiderte der Direktor.",
+        "translation": "«Eso lo veo de otra manera», replicó el director."
+      },
+      {
+        "word": "ausdrücken",
+        "pos": "Verb",
+        "register": "Neutro / Culto",
+        "nuance": "Formular ideas, opiniones o sentimientos con precisión.",
+        "example": "Sie kann ihre Gedanken auf Deutsch sehr klar ausdrücken.",
+        "translation": "Ella puede expresar sus pensamientos en alemán con mucha claridad."
+      },
+      {
+        "word": "rufen",
+        "pos": "Verb",
+        "register": "Informal / Expresivo",
+        "nuance": "Llamar en voz alta o gritar para atraer atención.",
+        "example": "Er ruft seinen Kollegen über den Flur.",
+        "translation": "Él llama a su colega a través del pasillo."
+      },
+      {
+        "word": "fragen",
+        "pos": "Verb",
+        "register": "Neutro",
+        "nuance": "Formular una pregunta para obtener información.",
+        "example": "Darf ich Sie etwas fragen?",
+        "translation": "¿Puedo preguntarle algo?"
+      },
+      {
+        "word": "beurteilen",
+        "pos": "Verb",
+        "register": "Formal / Analítico",
+        "nuance": "Valorar, juzgar o emitir un criterio sobre algo.",
+        "example": "Es ist schwer, die Situation objektiv zu beurteilen.",
+        "translation": "Es difícil juzgar la situación objetivamente."
+      },
+      {
+        "word": "auffordern",
+        "pos": "Verb",
+        "register": "Formal / Directivo",
+        "nuance": "Instar o pedir formalmente a alguien que haga algo.",
+        "example": "Der Moderator fordert die Gäste zur Diskussion auf.",
+        "translation": "El moderador invita/insta a los invitados al debate."
+      },
+      {
+        "word": "befehlen",
+        "pos": "Verb",
+        "register": "Autoritario / Jerárquico",
+        "nuance": "Dar una orden estricta que debe cumplirse.",
+        "example": "Der Kapitän befiehlt, den Hafen sofort zu verlassen.",
+        "translation": "El capitán ordena abandonar el puerto de inmediato."
+      }
+    ]
+  },
+  {
+    "id": "wf_sehen",
+    "headword": "sehen",
+    "pos": "Verb",
+    "title": "Wortfeld «sehen» (Percepción visual)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos de percepción visual que diferencian la intención, la duración de la mirada y el registro.",
+    "items": [
+      {
+        "word": "sehen",
+        "pos": "Verb",
+        "register": "Neutro / Estándar",
+        "nuance": "Percibir con la vista de forma general o involuntaria.",
+        "example": "Ich sehe gerne Serien auf Deutsch.",
+        "translation": "Me gusta ver series en alemán."
+      },
+      {
+        "word": "schauen",
+        "pos": "Verb",
+        "register": "Neutro / Sur D-A-CH",
+        "nuance": "Dirigir la mirada con atención hacia algo.",
+        "example": "Ich schaue gerne Serien am Wochenende.",
+        "translation": "Me gusta mirar series el fin de semana."
+      },
+      {
+        "word": "gucken",
+        "pos": "Verb",
+        "register": "Coloquial (Umgangssprache)",
+        "nuance": "Mirar de manera informal o curiosa.",
+        "example": "Ich gucke gerne Serien nach der Arbeit.",
+        "translation": "Veo series después del trabajo."
+      },
+      {
+        "word": "blicken",
+        "pos": "Verb",
+        "register": "Elevado / Escrito",
+        "nuance": "Lanzar una mirada breve o dirigir la vista en una dirección.",
+        "example": "Sie blickt aus dem Fenster auf die Straße.",
+        "translation": "Ella mira por la ventana hacia la calle."
+      },
+      {
+        "word": "betrachten",
+        "pos": "Verb",
+        "register": "Formal / Reflexivo",
+        "nuance": "Observar detenidamente y con análisis.",
+        "example": "Wir betrachten dieses Problem aus verschiedenen Perspektiven.",
+        "translation": "Analizamos/contemplamos este problema desde distintas perspectivas."
+      },
+      {
+        "word": "beobachten",
+        "pos": "Verb",
+        "register": "Neutro / Técnico",
+        "nuance": "Seguir con atención un proceso o comportamiento durante un tiempo.",
+        "example": "Die Forscher beobachten die Entwicklung genau.",
+        "translation": "Los investigadores observan el desarrollo con exactitud."
+      }
+    ]
+  },
+  {
+    "id": "wf_verhandeln",
+    "headword": "verhandeln",
+    "pos": "Verb",
+    "title": "Wortfeld «verhandeln» (Negociación y diálogo profesional)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos utilizados en reuniones, acuerdos comerciales y debates para expresar distintos grados de cooperación o regateo.",
+    "items": [
+      {
+        "word": "verhandeln",
+        "pos": "Verb",
+        "register": "Formal / Comercial",
+        "nuance": "Tratativas formales para llegar a un acuerdo o contrato.",
+        "example": "Wir verhandeln derzeit über die Vertragsbedingungen.",
+        "translation": "Actualmente negociamos las condiciones del contrato."
+      },
+      {
+        "word": "diskutieren",
+        "pos": "Verb",
+        "register": "Neutro / Sachlich",
+        "nuance": "Intercambiar argumentos sobre un tema de manera objetiva.",
+        "example": "Lassen Sie uns die Details noch einmal diskutieren.",
+        "translation": "Discutamos los detalles una vez más."
+      },
+      {
+        "word": "debattieren",
+        "pos": "Verb",
+        "register": "Formal / Público",
+        "nuance": "Debatir posturas opuestas en un foro o parlamento.",
+        "example": "Im Parlament wird intensiv über das Gesetz debattiert.",
+        "translation": "En el parlamento se debate intensamente sobre la ley."
+      },
+      {
+        "word": "besprechen",
+        "pos": "Verb",
+        "register": "Neutro / Laboral",
+        "nuance": "Comentar y coordinar asuntos prácticos en equipo.",
+        "example": "Morgen besprechen wir den Zeitplan im Team.",
+        "translation": "Mañana comentamos el cronograma en equipo."
+      },
+      {
+        "word": "aushandeln",
+        "pos": "Verb",
+        "register": "Activo / Estratégico",
+        "nuance": "Lograr condiciones concretas tras una negociación intensa.",
+        "example": "Wir müssen noch bessere Konditionen aushandeln.",
+        "translation": "Todavía tenemos que negociar mejores condiciones."
+      }
+    ]
+  },
+  {
+    "id": "wf_informieren",
+    "headword": "informieren",
+    "pos": "Verb",
+    "title": "Wortfeld «informieren» (Comunicar novedades y avisos)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Alternativas verbales para transmitir noticias o datos según el canal y la formalidad.",
+    "items": [
+      {
+        "word": "informieren",
+        "pos": "Verb",
+        "register": "Neutro / Directo",
+        "nuance": "Dar información clara y objetiva sobre un asunto.",
+        "example": "Wir informieren Sie über unsere neuen Dienstleistungen!",
+        "translation": "¡Le informamos sobre nuestros nuevos servicios!"
+      },
+      {
+        "word": "mitteilen",
+        "pos": "Verb",
+        "register": "Formal / Epistolar",
+        "nuance": "Comunicar formalmente en cartas o correos oficiales.",
+        "example": "Wir möchten Sie darüber informieren, dass unser Angebot erweitert wurde.",
+        "translation": "Deseamos informarle que nuestra oferta ha sido ampliada."
+      },
+      {
+        "word": "bekannt geben",
+        "pos": "Verb",
+        "register": "Oficial / Institucional",
+        "nuance": "Hacer público un anuncio o resultado oficial.",
+        "example": "Die Firma gibt bekannt, dass eine neue Filiale eröffnet wird.",
+        "translation": "La empresa da a conocer que se abrirá una nueva sucursal."
+      },
+      {
+        "word": "ankündigen",
+        "pos": "Verb",
+        "register": "Comercial / Expectativa",
+        "nuance": "Anunciar por adelantado un evento o lanzamiento.",
+        "example": "Wir freuen uns, Ihnen ein neues Produkt anzukündigen.",
+        "translation": "Nos complace anunciarles un nuevo producto."
+      },
+      {
+        "word": "benachrichtigen",
+        "pos": "Verb",
+        "register": "Administrativo",
+        "nuance": "Notificar a alguien cuando ocurre algo esperado.",
+        "example": "Sobald das Paket eintrifft, benachrichtigen wir Sie.",
+        "translation": "En cuanto llegue el paquete, le notificaremos."
+      }
+    ]
+  },
+  {
+    "id": "wf_gehen",
+    "headword": "gehen",
+    "pos": "Verb",
+    "title": "Wortfeld «gehen» (Desplazamiento a pie)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos de movimiento a pie que precisan ritmo, propósito o estilo del caminar.",
+    "items": [
+      {
+        "word": "gehen",
+        "pos": "Verb",
+        "register": "Neutro / Estándar",
+        "nuance": "Caminar o ir de un lugar a otro sin matiz especial.",
+        "example": "Ich gehe jeden Morgen zu Fuß zur Arbeit.",
+        "translation": "Voy caminando al trabajo todas las mañanas."
+      },
+      {
+        "word": "laufen",
+        "pos": "Verb",
+        "register": "Neutro / Dinámico",
+        "nuance": "Correr o caminar rápido.",
+        "example": "Er läuft dreimal pro Woche im Park.",
+        "translation": "Él corre tres veces por semana en el parque."
+      },
+      {
+        "word": "spazieren",
+        "pos": "Verb",
+        "register": "Neutro / Ocio",
+        "nuance": "Pasear tranquilamente por placer.",
+        "example": "Am Sonntag spazieren wir durch die Altstadt.",
+        "translation": "El domingo paseamos por el casco antiguo."
+      },
+      {
+        "word": "schlendern",
+        "pos": "Verb",
+        "register": "Expresivo / Literario",
+        "nuance": "Deambular sin prisa mirando alrededor.",
+        "example": "Sie schlendert gemütlich über den Markt.",
+        "translation": "Ella pasea sin prisa por el mercado."
+      },
+      {
+        "word": "wandern",
+        "pos": "Verb",
+        "register": "Neutro / Naturaleza",
+        "nuance": "Hacer senderismo o excursiones a pie.",
+        "example": "Im Sommer wandern wir gern in den Alpen.",
+        "translation": "En verano nos gusta hacer senderismo en los Alpes."
+      },
+      {
+        "word": "schreiten",
+        "pos": "Verb",
+        "register": "Elevado / Solemne",
+        "nuance": "Caminar con paso firme, pausado o ceremonioso.",
+        "example": "Der Redner schreitet langsam zum Podium.",
+        "translation": "El orador avanza pausadamente hacia el podio."
+      }
+    ]
+  },
+  {
+    "id": "wf_arbeiten",
+    "headword": "arbeiten",
+    "pos": "Verb",
+    "title": "Wortfeld «arbeiten» (Actividad laboral)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que expresan desempeño profesional, esfuerzo o actividad laboral.",
+    "items": [
+      {
+        "word": "arbeiten",
+        "pos": "Verb",
+        "register": "Neutro / Estándar",
+        "nuance": "Realizar una actividad laboral o intelectual.",
+        "example": "Sie arbeitet als Projektleiterin in München.",
+        "translation": "Ella trabaja como directora de proyectos en Múnich."
+      },
+      {
+        "word": "tätig sein",
+        "pos": "Verb (locución)",
+        "register": "Formal / Curricular",
+        "nuance": "Ejercer una función o profesión.",
+        "example": "Er ist seit fünf Jahren im Vertrieb tätig.",
+        "translation": "Él ejerce desde hace cinco años en el área de ventas."
+      },
+      {
+        "word": "wirken",
+        "pos": "Verb",
+        "register": "Elevado / Formal",
+        "nuance": "Obrar, producir efecto o desempeñarse en un ámbito.",
+        "example": "Die Professorin wirkt an mehreren Forschungsprojekten mit.",
+        "translation": "La profesora colabora en varios proyectos de investigación."
+      },
+      {
+        "word": "jobben",
+        "pos": "Verb",
+        "register": "Coloquial",
+        "nuance": "Hacer trabajos temporales o a tiempo parcial.",
+        "example": "Während des Studiums jobbt er in einem Café.",
+        "translation": "Durante los estudios trabaja a tiempo parcial en un café."
+      },
+      {
+        "word": "schuften",
+        "pos": "Verb",
+        "register": "Coloquial / Enfático",
+        "nuance": "Trabajar muy duro o sin descanso.",
+        "example": "Vor der Messe mussten alle Kollegen richtig schuften.",
+        "translation": "Antes de la feria todos los colegas tuvieron que trabajar durísimo."
+      }
+    ]
+  },
+  {
+    "id": "wf_sprechen",
+    "headword": "sprechen",
+    "pos": "Verb",
+    "title": "Wortfeld «sprechen» (Expresión oral y conversación)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que describen distintas formas de hablar, conversar o exponer oralmente.",
+    "items": [
+      {
+        "word": "sprechen",
+        "pos": "Verb",
+        "register": "Neutro / Formal",
+        "nuance": "Hablar un idioma o conversar con alguien.",
+        "example": "Sprechen Sie Deutsch oder Englisch?",
+        "translation": "¿Habla usted alemán o inglés?"
+      },
+      {
+        "word": "reden",
+        "pos": "Verb",
+        "register": "Neutro / Cotidiano",
+        "nuance": "Hablar o charlar de manera más espontánea.",
+        "example": "Wir haben stundenlang über unsere Pläne geredet.",
+        "translation": "Hablamos durante horas sobre nuestros planes."
+      },
+      {
+        "word": "sich unterhalten",
+        "pos": "Verb",
+        "register": "Neutro / Social",
+        "nuance": "Mantener una conversación amena.",
+        "example": "Auf der Konferenz habe ich mich lange mit ihr unterhalten.",
+        "translation": "En la conferencia conversé largo rato con ella."
+      },
+      {
+        "word": "vortragen",
+        "pos": "Verb",
+        "register": "Formal / Expositivo",
+        "nuance": "Exponer un tema ante un público.",
+        "example": "Er trägt seine Ergebnisse sehr souverän vor.",
+        "translation": "Él expone sus resultados con mucha seguridad."
+      },
+      {
+        "word": "plaudern",
+        "pos": "Verb",
+        "register": "Distendido / Familiar",
+        "nuance": "Charlar de temas ligeros y cotidianos.",
+        "example": "Bei einer Tasse Kaffee plaudern wir über das Wochenende.",
+        "translation": "Con una taza de café charlamos sobre el fin de semana."
+      }
+    ]
+  },
+  {
+    "id": "wf_schreiben",
+    "headword": "schreiben",
+    "pos": "Verb",
+    "title": "Wortfeld «schreiben» (Producción escrita)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que especifican el tipo de redacción o registro escrito.",
+    "items": [
+      {
+        "word": "schreiben",
+        "pos": "Verb",
+        "register": "Neutro / Estándar",
+        "nuance": "Redactar cualquier texto, carta o mensaje.",
+        "example": "Ich schreibe dir heute Abend eine Nachricht.",
+        "translation": "Te escribo un mensaje esta noche."
+      },
+      {
+        "word": "verfassen",
+        "pos": "Verb",
+        "register": "Formal / Culto",
+        "nuance": "Redactar un texto elaborado (informe, artículo, contrato).",
+        "example": "Sie verfasst einen ausführlichen Bericht.",
+        "translation": "Ella redacta un informe detallado."
+      },
+      {
+        "word": "formulieren",
+        "pos": "Verb",
+        "register": "Formal / Preciso",
+        "nuance": "Expresar una idea por escrito eligiendo las palabras exactas.",
+        "example": "Diese E-Mail ist sehr höflich formuliert.",
+        "translation": "Este correo está formulado de manera muy cortés."
+      },
+      {
+        "word": "notieren",
+        "pos": "Verb",
+        "register": "Neutro / Práctico",
+        "nuance": "Anotar datos breves para recordarlos.",
+        "example": "Bitte notieren Sie sich die Telefonnummer.",
+        "translation": "Por favor anote el número de teléfono."
+      },
+      {
+        "word": "protokollieren",
+        "pos": "Verb",
+        "register": "Administrativo",
+        "nuance": "Levantar acta de una reunión o sesión.",
+        "example": "Eine Kollegin protokolliert alle Beschlüsse.",
+        "translation": "Una colega levanta acta de todas las decisiones."
+      }
+    ]
+  },
+  {
+    "id": "wf_kunde",
+    "headword": "Kunde",
+    "pos": "Nomen",
+    "title": "Wortfeld «Kunde» (Sustantivos del ámbito comercial)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo sustantivos (Nomen)",
+    "description": "Sustantivos que designan al receptor de un bien o servicio, diferenciando el tipo de relación comercial.",
+    "items": [
+      {
+        "word": "der Kunde",
+        "pos": "Nomen (der)",
+        "register": "General / Comercio",
+        "nuance": "Comprador o usuario habitual de un comercio o empresa.",
+        "example": "Unsere Kunden stehen für uns an erster Stelle.",
+        "translation": "Nuestros clientes son nuestra prioridad."
+      },
+      {
+        "word": "der Klient",
+        "pos": "Nomen (der)",
+        "register": "Asesoría / Legal",
+        "nuance": "Persona que recibe servicios profesionales de asesoría (abogados, consultores).",
+        "example": "Unsere Klienten erhalten eine maßgeschneiderte Betreuung.",
+        "translation": "Nuestros clientes reciben una atención personalizada."
+      },
+      {
+        "word": "der Verbraucher",
+        "pos": "Nomen (der)",
+        "register": "Economía / Consumo",
+        "nuance": "Usuario final que adquiere bienes para consumo propio.",
+        "example": "Der Schutz der Verbraucher ist gesetzlich geregelt.",
+        "translation": "La protección de los consumidores está regulada por ley."
+      },
+      {
+        "word": "der Abnehmer",
+        "pos": "Nomen (der)",
+        "register": "Distribución / B2B",
+        "nuance": "Comprador mayorista o destinatario regular de mercancías.",
+        "example": "Wir suchen neue Abnehmer für unsere Produkte in Europa.",
+        "translation": "Buscamos nuevos compradores para nuestros productos en Europa."
+      },
+      {
+        "word": "der Auftraggeber",
+        "pos": "Nomen (der)",
+        "register": "Proyectos / Servicios",
+        "nuance": "Quien encarga y financia un proyecto o servicio específico.",
+        "example": "Unser Auftraggeber hat spezifische Anforderungen an das Produkt.",
+        "translation": "Nuestro cliente/contratante tiene requisitos específicos para el producto."
+      }
+    ]
+  },
+  {
+    "id": "wf_montag",
+    "headword": "Montag",
+    "pos": "Nomen",
+    "title": "Wortfeld «Wochentage» (Días de la semana)",
+    "type": "geschlossenes Wortfeld",
+    "posLabel": "Solo sustantivos (Nomen)",
+    "description": "Ejemplo clásico de campo semántico cerrado (geschlossenes Wortfeld): tiene un número fijo de elementos que no puede ampliarse.",
+    "items": [
+      {
+        "word": "der Montag",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Primer día laboral de la semana.",
+        "example": "Montags haben viele Museen geschlossen.",
+        "translation": "Los lunes muchos museos están cerrados."
+      },
+      {
+        "word": "der Dienstag",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Segundo día de la semana.",
+        "example": "Am Dienstag findet unsere Besprechung statt.",
+        "translation": "El martes tiene lugar nuestra reunión."
+      },
+      {
+        "word": "der Mittwoch",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Mitad de la semana.",
+        "example": "Mittwochs arbeite ich im Homeoffice.",
+        "translation": "Los miércoles trabajo desde casa."
+      },
+      {
+        "word": "der Donnerstag",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Cuarto día de la semana.",
+        "example": "Am Donnerstag reisen wir nach Wien.",
+        "translation": "El jueves viajamos a Viena."
+      },
+      {
+        "word": "der Freitag",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Quinto día laboral de la semana.",
+        "example": "Freitagnachmittag endet die Arbeitswoche.",
+        "translation": "El viernes por la tarde termina la semana laboral."
+      },
+      {
+        "word": "der Samstag",
+        "pos": "Nomen (der)",
+        "register": "Estándar (Norte: Sonnabend)",
+        "nuance": "Primer día del fin de semana.",
+        "example": "Am Samstag gehen wir auf den Wochenmarkt.",
+        "translation": "El sábado vamos al mercado semanal."
+      },
+      {
+        "word": "der Sonntag",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Día de descanso dominical.",
+        "example": "Sonntags sind die Geschäfte in Deutschland geschlossen.",
+        "translation": "Los domingos las tiendas en Alemania están cerradas."
+      }
+    ]
+  },
+  {
+    "id": "wf_kampagne",
+    "headword": "Kampagne",
+    "pos": "Nomen",
+    "title": "Wortfeld «Marketing-Begriffe» (Conceptos de marketing)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo sustantivos (Nomen)",
+    "description": "Ejemplo de campo semántico abierto (offenes Wortfeld): incorpora constantemente nuevos términos según evoluciona el sector.",
+    "items": [
+      {
+        "word": "die Kampagne",
+        "pos": "Nomen (die)",
+        "register": "Profesional",
+        "nuance": "Conjunto de acciones publicitarias planificadas.",
+        "example": "Die digitale Kampagne startet nächste Woche.",
+        "translation": "La campaña digital comienza la próxima semana."
+      },
+      {
+        "word": "das Branding",
+        "pos": "Nomen (das)",
+        "register": "Marketing / Anglizismus",
+        "nuance": "Construcción y gestión de identidad de marca.",
+        "example": "Ein starkes Branding schafft Wiedererkennung.",
+        "translation": "Una identidad de marca sólida crea reconocimiento."
+      },
+      {
+        "word": "die Positionierung",
+        "pos": "Nomen (die)",
+        "register": "Estrategia",
+        "nuance": "Ubicación distintiva de una marca en el mercado.",
+        "example": "Die klare Positionierung überzeugt neue Kunden.",
+        "translation": "El posicionamiento claro convence a nuevos clientes."
+      },
+      {
+        "word": "die Zielgruppe",
+        "pos": "Nomen (die)",
+        "register": "Profesional",
+        "nuance": "Segmento específico de público al que se dirige un producto.",
+        "example": "Wir analysieren die Bedürfnisse unserer Zielgruppe.",
+        "translation": "Analizamos las necesidades de nuestro público objetivo."
+      },
+      {
+        "word": "die Reichweite",
+        "pos": "Nomen (die)",
+        "register": "Comunicación / Medios",
+        "nuance": "Alcance o número de personas impactadas por un mensaje.",
+        "example": "Durch soziale Medien steigt die Reichweite schnell.",
+        "translation": "A través de redes sociales el alcance sube rápido."
+      },
+      {
+        "word": "die Kundenbindung",
+        "pos": "Nomen (die)",
+        "register": "Comercial",
+        "nuance": "Fidelización de clientes a largo plazo.",
+        "example": "Guter Service stärkt die Kundenbindung.",
+        "translation": "Un buen servicio fortalece la fidelización de clientes."
+      }
+    ]
+  },
+  {
+    "id": "wf_erfolgreich",
+    "headword": "erfolgreich",
+    "pos": "Adjektiv",
+    "title": "Wortfeld «erfolgreich» (Adjetivos de rendimiento y eficacia)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo adjetivos (Adjektive)",
+    "description": "Adjetivos que describen el éxito, la productividad y la competencia en contextos profesionales.",
+    "items": [
+      {
+        "word": "erfolgreich",
+        "pos": "Adjektiv",
+        "register": "General / Estándar",
+        "nuance": "Que alcanza los objetivos propuestos con éxito.",
+        "example": "Ich habe erfolgreich Projekte geleitet.",
+        "translation": "He dirigido proyectos con éxito."
+      },
+      {
+        "word": "leistungsfähig",
+        "pos": "Adjektiv",
+        "register": "Profesional / Técnico",
+        "nuance": "Con alta capacidad de rendimiento y resistencia.",
+        "example": "Ich bin leistungsfähig und arbeite ergebnisorientiert.",
+        "translation": "Tengo alto rendimiento y trabajo orientado a resultados."
+      },
+      {
+        "word": "kompetent",
+        "pos": "Adjektiv",
+        "register": "Profesional / Cualificación",
+        "nuance": "Que posee sólidos conocimientos y criterio experto.",
+        "example": "Ich bin kompetent in den Bereichen Marketing und Vertrieb.",
+        "translation": "Soy competente en las áreas de marketing y ventas."
+      },
+      {
+        "word": "effizient",
+        "pos": "Adjektiv",
+        "register": "Gestión / Procesos",
+        "nuance": "Que logra resultados óptimos con el menor desperdicio de recursos.",
+        "example": "Wir brauchen effizientere Arbeitsabläufe.",
+        "translation": "Necesitamos flujos de trabajo más eficientes."
+      },
+      {
+        "word": "gewinnbringend",
+        "pos": "Adjektiv",
+        "register": "Financiero / Comercial",
+        "nuance": "Que genera beneficios económicos o utilidad clara.",
+        "example": "Das war eine äußerst gewinnbringende Kooperation.",
+        "translation": "Esa fue una cooperación sumamente provechosa/rentable."
+      },
+      {
+        "word": "produktiv",
+        "pos": "Adjektiv",
+        "register": "Neutro / Laboral",
+        "nuance": "Que produce mucho en poco tiempo.",
+        "example": "Das Meeting heute Morgen war sehr produktiv.",
+        "translation": "La reunión de esta mañana fue muy productiva."
+      }
+    ]
+  },
+  {
+    "id": "wf_essen",
+    "headword": "essen",
+    "pos": "Verb",
+    "title": "Wortfeld «essen / trinken» (Ingerir alimentos y bebidas)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que diferencian modo, registro y contexto de alimentación.",
+    "items": [
+      {
+        "word": "essen",
+        "pos": "Verb",
+        "register": "Neutro / Estándar",
+        "nuance": "Comer en general (personas).",
+        "example": "Wir essen um 13 Uhr zu Mittag.",
+        "translation": "Almorzamos a la 1 de la tarde."
+      },
+      {
+        "word": "speisen",
+        "pos": "Verb",
+        "register": "Culto / Formal",
+        "nuance": "Cenar o comer en un restaurante elegante.",
+        "example": "Die Gäste speisen im großen Saal.",
+        "translation": "Los invitados cenan en el gran salón."
+      },
+      {
+        "word": "fressen",
+        "pos": "Verb",
+        "register": "Coloquial / Animal",
+        "nuance": "Comer (animales) o comer con voracidad.",
+        "example": "Der Hund frisst sein Futter.",
+        "translation": "El perro come su alimento."
+      },
+      {
+        "word": "naschen",
+        "pos": "Verb",
+        "register": "Coloquial",
+        "nuance": "Picar dulces o golosinas.",
+        "example": "Abends nascht er gern Schokolade.",
+        "translation": "Por las noches le gusta picar chocolate."
+      },
+      {
+        "word": "genießen",
+        "pos": "Verb",
+        "register": "Elevado",
+        "nuance": "Saborear y disfrutar una comida o bebida.",
+        "example": "Sie genießt eine Tasse frischen Kaffee.",
+        "translation": "Ella disfruta una taza de café fresco."
+      }
+    ]
+  },
+  {
+    "id": "wf_verstehen",
+    "headword": "verstehen",
+    "pos": "Verb",
+    "title": "Wortfeld «verstehen» (Comprender y captar)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que expresan distintos grados de comprensión intelectual, auditiva o empática.",
+    "items": [
+      {
+        "word": "verstehen",
+        "pos": "Verb",
+        "register": "Neutro",
+        "nuance": "Entender el sentido lingüístico o lógico.",
+        "example": "Ich verstehe den Satz vollkommen.",
+        "translation": "Entiendo la oración por completo."
+      },
+      {
+        "word": "begreifen",
+        "pos": "Verb",
+        "register": "Elevado",
+        "nuance": "Comprender profundamente un concepto complejo.",
+        "example": "Er hat das Prinzip endlich begriffen.",
+        "translation": "Él por fin comprendió el principio."
+      },
+      {
+        "word": "nachvollziehen",
+        "pos": "Verb",
+        "register": "Formal / Empático",
+        "nuance": "Comprender las razones o sentimientos de otro.",
+        "example": "Ich kann Ihre Entscheidung gut nachvollziehen.",
+        "translation": "Puedo comprender bien su decisión."
+      },
+      {
+        "word": "erfassen",
+        "pos": "Verb",
+        "register": "Académico",
+        "nuance": "Captar en su totalidad un fenómeno o texto.",
+        "example": "Der Text erfasst die Hauptprobleme der Epoche.",
+        "translation": "El texto capta los problemas principales de la época."
+      }
+    ]
+  },
+  {
+    "id": "wf_entscheiden",
+    "headword": "entscheiden",
+    "pos": "Verb",
+    "title": "Wortfeld «entscheiden» (Decidir y elegir)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo verbos (Verben)",
+    "description": "Verbos que matizan la toma de decisiones personales, jurídicas o institucionales.",
+    "items": [
+      {
+        "word": "entscheiden",
+        "pos": "Verb",
+        "register": "Neutro / Formal",
+        "nuance": "Tomar una decisión tras deliberar.",
+        "example": "Das Gericht entscheidet morgen über den Fall.",
+        "translation": "El tribunal decide mañana sobre el caso."
+      },
+      {
+        "word": "beschließen",
+        "pos": "Verb",
+        "register": "Institucional",
+        "nuance": "Acordar o decretar en grupo o comité.",
+        "example": "Der Ausschuss hat neue Regeln beschlossen.",
+        "translation": "El comité acordó nuevas reglas."
+      },
+      {
+        "word": "wählen",
+        "pos": "Verb",
+        "register": "Neutro",
+        "nuance": "Elegir entre varias opciones o votar.",
+        "example": "Wir wählen das zweite Thema.",
+        "translation": "Elegimos el segundo tema."
+      },
+      {
+        "word": "sich entschließen",
+        "pos": "Verb",
+        "register": "Elevado",
+        "nuance": "Resolverse finalmente a hacer algo.",
+        "example": "Sie entschloss sich, nach Berlin zu ziehen.",
+        "translation": "Ella se resolvió a mudarse a Berlín."
+      }
+    ]
+  },
+  {
+    "id": "wf_tier",
+    "headword": "Hund",
+    "pos": "Nomen",
+    "title": "Wortfeld «Tiere & Haustiere» (Animales y mascotas)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo sustantivos (Nomen)",
+    "description": "Sustantivos que designan animales domésticos y comunes, diferenciando especie, tamaño y relación con el ser humano.",
+    "items": [
+      {
+        "word": "der Hund",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Perro (animal doméstico de compañía o trabajo).",
+        "example": "Der Hund läuft fröhlich durch den Park.",
+        "translation": "El perro corre alegremente por el parque."
+      },
+      {
+        "word": "die Katze",
+        "pos": "Nomen (die)",
+        "register": "Estándar",
+        "nuance": "Gato (felino doméstico).",
+        "example": "Unsere Katze schläft gerne auf dem Sofa.",
+        "translation": "Nuestro gato duerme a gusto en el sofá."
+      },
+      {
+        "word": "der Welpe",
+        "pos": "Nomen (der)",
+        "register": "Específico",
+        "nuance": "Cachorro de perro (también de lobo o zorro).",
+        "example": "Der kleine Welpe braucht noch viel Training.",
+        "translation": "El pequeño cachorro todavía necesita mucho entrenamiento."
+      },
+      {
+        "word": "das Pferd",
+        "pos": "Nomen (das)",
+        "register": "Estándar",
+        "nuance": "Caballo.",
+        "example": "Sie reitet jedes Wochenende auf ihrem Pferd.",
+        "translation": "Ella monta a caballo cada fin de semana."
+      },
+      {
+        "word": "der Vogel",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Pájaro, ave.",
+        "example": "Morgens singen viele Vögel im Garten.",
+        "translation": "Por la mañana cantan muchos pájaros en el jardín."
+      },
+      {
+        "word": "der Fisch",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Pez.",
+        "example": "Im Aquarium schwimmen bunte Fische.",
+        "translation": "En el acuario nadan peces de colores."
+      },
+      {
+        "word": "das Kaninchen",
+        "pos": "Nomen (das)",
+        "register": "Estándar",
+        "nuance": "Conejo (mascota o silvestre).",
+        "example": "Das Kaninchen frisst frische Karotten.",
+        "translation": "El conejo come zanahorias frescas."
+      }
+    ]
+  },
+  {
+    "id": "wf_wetter",
+    "headword": "Regen",
+    "pos": "Nomen",
+    "title": "Wortfeld «Wetter & Niederschlag» (Clima y precipitaciones)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo sustantivos (Nomen)",
+    "description": "Sustantivos que describen fenómenos meteorológicos y estados del tiempo.",
+    "items": [
+      {
+        "word": "der Regen",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Lluvia.",
+        "example": "Der Regen dauert den ganzen Tag.",
+        "translation": "La lluvia dura todo el día."
+      },
+      {
+        "word": "der Schnee",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Nieve.",
+        "example": "Im Winter liegt viel Schnee in den Bergen.",
+        "translation": "En invierno hay mucha nieve en las montañas."
+      },
+      {
+        "word": "der Wind",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Viento.",
+        "example": "An der Küste weht ein starker Wind.",
+        "translation": "En la costa sopla un viento fuerte."
+      },
+      {
+        "word": "das Gewitter",
+        "pos": "Nomen (das)",
+        "register": "Estándar",
+        "nuance": "Tormenta eléctrica.",
+        "example": "Am Abend zieht ein schweres Gewitter auf.",
+        "translation": "Por la tarde se aproxima una fuerte tormenta."
+      },
+      {
+        "word": "der Nebel",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Niebla.",
+        "example": "Wegen des Nebels sieht man kaum die Straße.",
+        "translation": "Debido a la niebla apenas se ve la calle."
+      }
+    ]
+  },
+  {
+    "id": "wf_verkehr",
+    "headword": "Auto",
+    "pos": "Nomen",
+    "title": "Wortfeld «Verkehrsmittel» (Medios de transporte)",
+    "type": "offenes Wortfeld",
+    "posLabel": "Solo sustantivos (Nomen)",
+    "description": "Sustantivos que designan vehículos terrestres, ferroviarios y aéreos.",
+    "items": [
+      {
+        "word": "das Auto",
+        "pos": "Nomen (das)",
+        "register": "Estándar",
+        "nuance": "Automóvil, coche.",
+        "example": "Das Auto steht vor dem Haus.",
+        "translation": "El coche está delante de la casa."
+      },
+      {
+        "word": "der Zug",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Tren.",
+        "example": "Der Zug fährt pünktlich um 8 Uhr ab.",
+        "translation": "El tren sale puntual a las 8."
+      },
+      {
+        "word": "das Fahrrad",
+        "pos": "Nomen (das)",
+        "register": "Estándar",
+        "nuance": "Bicicleta.",
+        "example": "In der Stadt fahre ich oft mit dem Fahrrad.",
+        "translation": "En la ciudad monto a menudo en bicicleta."
+      },
+      {
+        "word": "der Bus",
+        "pos": "Nomen (der)",
+        "register": "Estándar",
+        "nuance": "Autobús.",
+        "example": "Der Bus hält direkt vor der Universität.",
+        "translation": "El autobús para justo frente a la universidad."
+      },
+      {
+        "word": "das Flugzeug",
+        "pos": "Nomen (das)",
+        "register": "Estándar",
+        "nuance": "Avión.",
+        "example": "Das Flugzeug landet in zwanzig Minuten.",
+        "translation": "El avión aterriza en veinte minutos."
+      }
+    ]
+  }
+]

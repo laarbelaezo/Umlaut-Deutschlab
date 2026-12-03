@@ -1,0 +1,1172 @@
+[
+  {
+    "lemma": "sagen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "decir",
+    "aux": "haben",
+    "verbType": "débil (regular)",
+    "transitive": true,
+    "valency": "etwas (Akk.) zu jemandem (Dat.) sagen",
+    "stammformen": {
+      "infinitiv": "sagen",
+      "praeteritum": "sagte",
+      "partizip2": "gesagt"
+    },
+    "stems": {
+      "pres": "sag",
+      "prat": "sag",
+      "konj1": "sag",
+      "konj2": "sagt",
+      "impSg": "sag"
+    },
+    "wortfeldId": "wf_sagen",
+    "wortfamilieId": "fam_sagen"
+  },
+  {
+    "lemma": "sehen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "ver, mirar",
+    "aux": "haben",
+    "verbType": "fuerte (e → ie / a / e)",
+    "transitive": true,
+    "valency": "jemanden / etwas (Akk.) sehen",
+    "stammformen": {
+      "infinitiv": "sehen",
+      "praeteritum": "sah",
+      "partizip2": "gesehen"
+    },
+    "stems": {
+      "pres": "seh",
+      "pres2": "sieh",
+      "pres3": "sieh",
+      "prat": "sah",
+      "konj1": "seh",
+      "konj2": "säh",
+      "impSg": "sieh"
+    },
+    "wortfeldId": "wf_sehen",
+    "wortfamilieId": "fam_sehen"
+  },
+  {
+    "lemma": "verhandeln",
+    "pos": "Verb",
+    "level": "B1",
+    "meaning": "negociar",
+    "aux": "haben",
+    "verbType": "débil (-eln)",
+    "transitive": true,
+    "valency": "über etwas (Akk.) mit jemandem (Dat.) verhandeln",
+    "stammformen": {
+      "infinitiv": "verhandeln",
+      "praeteritum": "verhandelte",
+      "partizip2": "verhandelt"
+    },
+    "stems": {
+      "pres": "verhandel",
+      "pres1": "verhandl",
+      "prat": "verhandel",
+      "konj1": "verhandel",
+      "konj2": "verhandelt",
+      "impSg": "verhandle"
+    },
+    "wortfeldId": "wf_verhandeln",
+    "wortfamilieId": "fam_verhandeln"
+  },
+  {
+    "lemma": "informieren",
+    "pos": "Verb",
+    "level": "A2",
+    "meaning": "informar",
+    "aux": "haben",
+    "verbType": "débil (-ieren, sin ge-)",
+    "transitive": true,
+    "valency": "jemanden (Akk.) über etwas (Akk.) informieren",
+    "stammformen": {
+      "infinitiv": "informieren",
+      "praeteritum": "informierte",
+      "partizip2": "informiert"
+    },
+    "stems": {
+      "pres": "informier",
+      "prat": "informier",
+      "konj1": "informier",
+      "konj2": "informiert",
+      "impSg": "informiere"
+    },
+    "wortfeldId": "wf_informieren",
+    "wortfamilieId": "fam_informieren"
+  },
+  {
+    "lemma": "gehen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "ir, caminar, andar",
+    "aux": "sein",
+    "verbType": "fuerte (e → i / a)",
+    "transitive": false,
+    "valency": "wohin (Akk.) / zu jemandem (Dat.) gehen",
+    "stammformen": {
+      "infinitiv": "gehen",
+      "praeteritum": "ging",
+      "partizip2": "gegangen"
+    },
+    "stems": {
+      "pres": "geh",
+      "prat": "ging",
+      "konj1": "geh",
+      "konj2": "ging",
+      "impSg": "geh"
+    },
+    "wortfeldId": "wf_gehen",
+    "wortfamilieId": "fam_gehen"
+  },
+  {
+    "lemma": "arbeiten",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "trabajar",
+    "aux": "haben",
+    "verbType": "débil (epéntesis -e-)",
+    "transitive": false,
+    "valency": "an etwas (Dat.) / bei einer Firma (Dat.) / als + Beruf arbeiten",
+    "stammformen": {
+      "infinitiv": "arbeiten",
+      "praeteritum": "arbeitete",
+      "partizip2": "gearbeitet"
+    },
+    "stems": {
+      "pres": "arbeit",
+      "epenthesis": true,
+      "prat": "arbeit",
+      "konj1": "arbeit",
+      "konj2": "arbeitet",
+      "impSg": "arbeite"
+    },
+    "wortfeldId": "wf_arbeiten",
+    "wortfamilieId": "fam_arbeiten"
+  },
+  {
+    "lemma": "sprechen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "hablar",
+    "aux": "haben",
+    "verbType": "fuerte (e → i / a / o)",
+    "transitive": true,
+    "valency": "mit jemandem (Dat.) über etwas (Akk.) sprechen",
+    "stammformen": {
+      "infinitiv": "sprechen",
+      "praeteritum": "sprach",
+      "partizip2": "gesprochen"
+    },
+    "stems": {
+      "pres": "sprech",
+      "pres2": "sprich",
+      "pres3": "sprich",
+      "prat": "sprach",
+      "konj1": "sprech",
+      "konj2": "spräch",
+      "impSg": "sprich"
+    },
+    "wortfeldId": "wf_sprechen",
+    "wortfamilieId": "fam_sprechen"
+  },
+  {
+    "lemma": "schreiben",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "escribir",
+    "aux": "haben",
+    "verbType": "fuerte (ei → ie / ie)",
+    "transitive": true,
+    "valency": "jemandem (Dat.) etwas (Akk.) schreiben",
+    "stammformen": {
+      "infinitiv": "schreiben",
+      "praeteritum": "schrieb",
+      "partizip2": "geschrieben"
+    },
+    "stems": {
+      "pres": "schreib",
+      "prat": "schrieb",
+      "konj1": "schreib",
+      "konj2": "schrieb",
+      "impSg": "schreib"
+    },
+    "wortfeldId": "wf_schreiben",
+    "wortfamilieId": "fam_schreiben"
+  },
+  {
+    "lemma": "sein",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "ser, estar",
+    "aux": "sein",
+    "verbType": "irregular (supletivo)",
+    "transitive": false,
+    "valency": "Nominativ (Prädikativ)",
+    "stammformen": {
+      "infinitiv": "sein",
+      "praeteritum": "war",
+      "partizip2": "gewesen"
+    },
+    "customConj": {
+      "pres": [
+        "bin",
+        "bist",
+        "ist",
+        "sind",
+        "seid",
+        "sind"
+      ],
+      "prat": [
+        "war",
+        "warst",
+        "war",
+        "waren",
+        "wart",
+        "waren"
+      ],
+      "konj1": [
+        "sei",
+        "seiest",
+        "sei",
+        "seien",
+        "seiet",
+        "seien"
+      ],
+      "konj2": [
+        "wäre",
+        "wärest",
+        "wäre",
+        "wären",
+        "wäret",
+        "wären"
+      ],
+      "imp": {
+        "du": "sei",
+        "ihr": "seid",
+        "Sie": "seien Sie",
+        "wir": "seien wir"
+      }
+    }
+  },
+  {
+    "lemma": "haben",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "tener, haber",
+    "aux": "haben",
+    "verbType": "irregular",
+    "transitive": true,
+    "valency": "etwas (Akk.) haben",
+    "stammformen": {
+      "infinitiv": "haben",
+      "praeteritum": "hatte",
+      "partizip2": "gehabt"
+    },
+    "customConj": {
+      "pres": [
+        "habe",
+        "hast",
+        "hat",
+        "haben",
+        "habt",
+        "haben"
+      ],
+      "prat": [
+        "hatte",
+        "hattest",
+        "hatte",
+        "hatten",
+        "hattet",
+        "hatten"
+      ],
+      "konj1": [
+        "habe",
+        "habest",
+        "habe",
+        "haben",
+        "habet",
+        "haben"
+      ],
+      "konj2": [
+        "hätte",
+        "hättest",
+        "hätte",
+        "hätten",
+        "hättet",
+        "hätten"
+      ],
+      "imp": {
+        "du": "hab",
+        "ihr": "habt",
+        "Sie": "haben Sie",
+        "wir": "haben wir"
+      }
+    }
+  },
+  {
+    "lemma": "werden",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "llegar a ser, convertirse, hacerse (auxiliar de futuro y pasiva)",
+    "aux": "sein",
+    "verbType": "fuerte / auxiliar",
+    "transitive": false,
+    "valency": "Nominativ / zu + Dativ",
+    "stammformen": {
+      "infinitiv": "werden",
+      "praeteritum": "wurde",
+      "partizip2": "geworden"
+    },
+    "customConj": {
+      "pres": [
+        "werde",
+        "wirst",
+        "wird",
+        "werden",
+        "werdet",
+        "werden"
+      ],
+      "prat": [
+        "wurde",
+        "wurdest",
+        "wurde",
+        "wurden",
+        "wurdet",
+        "wurden"
+      ],
+      "konj1": [
+        "werde",
+        "werdest",
+        "werde",
+        "werden",
+        "werdet",
+        "werden"
+      ],
+      "konj2": [
+        "würde",
+        "würdest",
+        "würde",
+        "würden",
+        "würdet",
+        "würden"
+      ],
+      "imp": {
+        "du": "werde",
+        "ihr": "werdet",
+        "Sie": "werden Sie",
+        "wir": "werden wir"
+      }
+    }
+  },
+  {
+    "lemma": "geben",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "dar",
+    "aux": "haben",
+    "verbType": "fuerte (e → i / a / e)",
+    "transitive": true,
+    "valency": "jemandem (Dat.) etwas (Akk.) geben",
+    "stammformen": {
+      "infinitiv": "geben",
+      "praeteritum": "gab",
+      "partizip2": "gegeben"
+    },
+    "stems": {
+      "pres": "geb",
+      "pres2": "gib",
+      "pres3": "gib",
+      "prat": "gab",
+      "konj1": "geb",
+      "konj2": "gäb",
+      "impSg": "gib"
+    },
+    "wortfamilieId": "fam_geben"
+  },
+  {
+    "lemma": "nehmen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "tomar, coger",
+    "aux": "haben",
+    "verbType": "fuerte (e → imm / a / omm)",
+    "transitive": true,
+    "valency": "etwas (Akk.) nehmen",
+    "stammformen": {
+      "infinitiv": "nehmen",
+      "praeteritum": "nahm",
+      "partizip2": "genommen"
+    },
+    "stems": {
+      "pres": "nehm",
+      "pres2": "nimm",
+      "pres3": "nimm",
+      "prat": "nahm",
+      "konj1": "nehm",
+      "konj2": "nähm",
+      "impSg": "nimm"
+    },
+    "wortfamilieId": "fam_nehmen"
+  },
+  {
+    "lemma": "fahren",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "ir en vehículo, conducir",
+    "aux": "sein",
+    "verbType": "fuerte (a → ä / u / a)",
+    "transitive": true,
+    "valency": "mit dem Zug (Dat.) nach Berlin fahren",
+    "stammformen": {
+      "infinitiv": "fahren",
+      "praeteritum": "fuhr",
+      "partizip2": "gefahren"
+    },
+    "stems": {
+      "pres": "fahr",
+      "pres2": "fähr",
+      "pres3": "fähr",
+      "prat": "fuhr",
+      "konj1": "fahr",
+      "konj2": "führ",
+      "impSg": "fahr"
+    },
+    "wortfamilieId": "fam_fahren"
+  },
+  {
+    "lemma": "kaufen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "comprar",
+    "aux": "haben",
+    "verbType": "débil (regular)",
+    "transitive": true,
+    "valency": "jemandem (Dat.) etwas (Akk.) kaufen",
+    "stammformen": {
+      "infinitiv": "kaufen",
+      "praeteritum": "kaufte",
+      "partizip2": "gekauft"
+    },
+    "stems": {
+      "pres": "kauf",
+      "prat": "kauf",
+      "konj1": "kauf",
+      "konj2": "kauft",
+      "impSg": "kauf"
+    },
+    "wortfamilieId": "fam_kaufen"
+  },
+  {
+    "lemma": "lernen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "aprender, estudiar",
+    "aux": "haben",
+    "verbType": "débil (regular)",
+    "transitive": true,
+    "valency": "etwas (Akk.) lernen",
+    "stammformen": {
+      "infinitiv": "lernen",
+      "praeteritum": "lernte",
+      "partizip2": "gelernt"
+    },
+    "stems": {
+      "pres": "lern",
+      "prat": "lern",
+      "konj1": "lern",
+      "konj2": "lernt",
+      "impSg": "lern"
+    }
+  },
+  {
+    "lemma": "machen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "hacer",
+    "aux": "haben",
+    "verbType": "débil (regular)",
+    "transitive": true,
+    "valency": "etwas (Akk.) machen",
+    "stammformen": {
+      "infinitiv": "machen",
+      "praeteritum": "machte",
+      "partizip2": "gemacht"
+    },
+    "stems": {
+      "pres": "mach",
+      "prat": "mach",
+      "konj1": "mach",
+      "konj2": "macht",
+      "impSg": "mach"
+    }
+  },
+  {
+    "lemma": "helfen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "ayudar",
+    "aux": "haben",
+    "verbType": "fuerte (e → i / a / o)",
+    "transitive": false,
+    "valency": "jemandem (Dat.) bei etwas (Dat.) helfen",
+    "stammformen": {
+      "infinitiv": "helfen",
+      "praeteritum": "half",
+      "partizip2": "geholfen"
+    },
+    "stems": {
+      "pres": "helf",
+      "pres2": "hilf",
+      "pres3": "hilf",
+      "prat": "half",
+      "konj1": "helf",
+      "konj2": "hülf",
+      "impSg": "hilf"
+    }
+  },
+  {
+    "lemma": "lesen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "leer",
+    "aux": "haben",
+    "verbType": "fuerte (e → ie / a / e)",
+    "transitive": true,
+    "valency": "etwas (Akk.) lesen",
+    "stammformen": {
+      "infinitiv": "lesen",
+      "praeteritum": "las",
+      "partizip2": "gelesen"
+    },
+    "stems": {
+      "pres": "les",
+      "pres2": "lies",
+      "pres3": "lies",
+      "prat": "las",
+      "konj1": "les",
+      "konj2": "läs",
+      "impSg": "lies"
+    }
+  },
+  {
+    "lemma": "kommen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "venir, llegar",
+    "aux": "sein",
+    "verbType": "fuerte (o → a / o)",
+    "transitive": false,
+    "valency": "aus + Dativ / nach + Ortsname kommen",
+    "stammformen": {
+      "infinitiv": "kommen",
+      "praeteritum": "kam",
+      "partizip2": "gekommen"
+    },
+    "stems": {
+      "pres": "komm",
+      "prat": "kam",
+      "konj1": "komm",
+      "konj2": "käm",
+      "impSg": "komm"
+    }
+  },
+  {
+    "lemma": "finden",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "encontrar, opinar",
+    "aux": "haben",
+    "verbType": "fuerte (i → a / u)",
+    "transitive": true,
+    "valency": "jemanden / etwas (Akk.) finden",
+    "stammformen": {
+      "infinitiv": "finden",
+      "praeteritum": "fand",
+      "partizip2": "gefunden"
+    },
+    "stems": {
+      "pres": "find",
+      "epenthesis": true,
+      "prat": "fand",
+      "konj1": "find",
+      "konj2": "fänd",
+      "impSg": "finde"
+    }
+  },
+  {
+    "lemma": "denken",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "pensar",
+    "aux": "haben",
+    "verbType": "mixto (dachte / gedacht)",
+    "transitive": false,
+    "valency": "an jemanden / etwas (Akk.) denken",
+    "stammformen": {
+      "infinitiv": "denken",
+      "praeteritum": "dachte",
+      "partizip2": "gedacht"
+    },
+    "stems": {
+      "pres": "denk",
+      "prat": "dacht",
+      "konj1": "denk",
+      "konj2": "dächt",
+      "impSg": "denk"
+    }
+  },
+  {
+    "lemma": "wissen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "saber (un hecho)",
+    "aux": "haben",
+    "verbType": "mixto / irregular",
+    "transitive": true,
+    "valency": "etwas (Akk.) / über etwas (Akk.) wissen",
+    "stammformen": {
+      "infinitiv": "wissen",
+      "praeteritum": "wusste",
+      "partizip2": "gewusst"
+    },
+    "customConj": {
+      "pres": [
+        "weiß",
+        "weißt",
+        "weiß",
+        "wissen",
+        "wisst",
+        "wissen"
+      ],
+      "prat": [
+        "wusste",
+        "wusstest",
+        "wusste",
+        "wussten",
+        "wusstet",
+        "wussten"
+      ],
+      "konj1": [
+        "wisse",
+        "wissest",
+        "wisse",
+        "wissen",
+        "wisset",
+        "wissen"
+      ],
+      "konj2": [
+        "wüsste",
+        "wüsstest",
+        "wüsste",
+        "wüssten",
+        "wüsstet",
+        "wüssten"
+      ],
+      "imp": {
+        "du": "wisse",
+        "ihr": "wisst",
+        "Sie": "wissen Sie",
+        "wir": "wissen wir"
+      }
+    }
+  },
+  {
+    "lemma": "bleiben",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "quedarse, permanecer",
+    "aux": "sein",
+    "verbType": "fuerte (ei → ie / ie)",
+    "transitive": false,
+    "valency": "wo (Dat.) / Nominativ bleiben",
+    "stammformen": {
+      "infinitiv": "bleiben",
+      "praeteritum": "blieb",
+      "partizip2": "geblieben"
+    },
+    "stems": {
+      "pres": "bleib",
+      "prat": "blieb",
+      "konj1": "bleib",
+      "konj2": "blieb",
+      "impSg": "bleib"
+    }
+  },
+  {
+    "lemma": "essen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "comer",
+    "aux": "haben",
+    "verbType": "fuerte (e → i)",
+    "transitive": true,
+    "valency": "etwas (Akk.) essen",
+    "stammformen": {
+      "infinitiv": "essen",
+      "praeteritum": "aß",
+      "partizip2": "gegessen"
+    },
+    "customConj": {
+      "indPres": [
+        "esse",
+        "isst",
+        "isst",
+        "essen",
+        "esst",
+        "essen"
+      ],
+      "indPrat": [
+        "aß",
+        "aßest",
+        "aß",
+        "aßen",
+        "aßt",
+        "aßen"
+      ],
+      "konj1Pres": [
+        "esse",
+        "essest",
+        "esse",
+        "essen",
+        "esset",
+        "essen"
+      ],
+      "konj2Prat": [
+        "äße",
+        "äßest",
+        "äße",
+        "äßen",
+        "äßet",
+        "äßen"
+      ],
+      "imperativ": [
+        "iss",
+        "esst",
+        "essen Sie"
+      ]
+    },
+    "wortfeldId": "wf_essen"
+  },
+  {
+    "lemma": "trinken",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "beber",
+    "aux": "haben",
+    "verbType": "fuerte (i – a – u)",
+    "transitive": true,
+    "valency": "etwas (Akk.) trinken",
+    "stammformen": {
+      "infinitiv": "trinken",
+      "praeteritum": "trank",
+      "partizip2": "getrunken"
+    },
+    "stems": {
+      "pres": "trink",
+      "prat": "trank",
+      "konj1": "trink",
+      "konj2": "tränk",
+      "impSg": "trink"
+    }
+  },
+  {
+    "lemma": "schlafen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "dormir",
+    "aux": "haben",
+    "verbType": "fuerte (a → ä)",
+    "transitive": false,
+    "valency": "schlafen (in + Dat.)",
+    "stammformen": {
+      "infinitiv": "schlafen",
+      "praeteritum": "schlief",
+      "partizip2": "geschlafen"
+    },
+    "customConj": {
+      "indPres": [
+        "schlafe",
+        "schläfst",
+        "schläft",
+        "schlafen",
+        "schlaft",
+        "schlafen"
+      ],
+      "indPrat": [
+        "schlief",
+        "schliefst",
+        "schlief",
+        "schliefen",
+        "schlieft",
+        "schliefen"
+      ],
+      "konj1Pres": [
+        "schlafe",
+        "schlafest",
+        "schlafe",
+        "schlafen",
+        "schlafet",
+        "schlafen"
+      ],
+      "konj2Prat": [
+        "schliefe",
+        "schliefest",
+        "schliefe",
+        "schliefen",
+        "schliefet",
+        "schliefen"
+      ],
+      "imperativ": [
+        "schlaf",
+        "schlaft",
+        "schlafen Sie"
+      ]
+    }
+  },
+  {
+    "lemma": "stehen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "estar de pie, encontrarse",
+    "aux": "haben",
+    "verbType": "fuerte (e – a – a)",
+    "transitive": false,
+    "valency": "irgendwo (Dat.) stehen",
+    "stammformen": {
+      "infinitiv": "stehen",
+      "praeteritum": "stand",
+      "partizip2": "gestanden"
+    },
+    "stems": {
+      "pres": "steh",
+      "prat": "stand",
+      "konj1": "steh",
+      "konj2": "stünd",
+      "impSg": "steh"
+    },
+    "wortfamilieId": "fam_stehen"
+  },
+  {
+    "lemma": "bringen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "traer, llevar",
+    "aux": "haben",
+    "verbType": "mixto (irreg.)",
+    "transitive": true,
+    "valency": "jemandem (Dat.) etwas (Akk.) bringen",
+    "stammformen": {
+      "infinitiv": "bringen",
+      "praeteritum": "brachte",
+      "partizip2": "gebracht"
+    },
+    "stems": {
+      "pres": "bring",
+      "prat": "bracht",
+      "konj1": "bring",
+      "konj2": "brächt",
+      "impSg": "bring"
+    }
+  },
+  {
+    "lemma": "verstehen",
+    "pos": "Verb",
+    "level": "A1",
+    "meaning": "comprender, entender",
+    "aux": "haben",
+    "verbType": "inseparable fuerte",
+    "transitive": true,
+    "valency": "jemanden / etwas (Akk.) verstehen",
+    "stammformen": {
+      "infinitiv": "verstehen",
+      "praeteritum": "verstand",
+      "partizip2": "verstanden"
+    },
+    "stems": {
+      "pres": "versteh",
+      "prat": "verstand",
+      "konj1": "versteh",
+      "konj2": "verstünd",
+      "impSg": "versteh"
+    },
+    "wortfeldId": "wf_verstehen"
+  },
+  {
+    "lemma": "beginnen",
+    "pos": "Verb",
+    "level": "A2",
+    "meaning": "comenzar, empezar",
+    "aux": "haben",
+    "verbType": "inseparable fuerte (i – a – o)",
+    "transitive": true,
+    "valency": "mit etwas (Dat.) beginnen",
+    "stammformen": {
+      "infinitiv": "beginnen",
+      "praeteritum": "begann",
+      "partizip2": "begonnen"
+    },
+    "stems": {
+      "pres": "beginn",
+      "prat": "begann",
+      "konj1": "beginn",
+      "konj2": "begönn",
+      "impSg": "beginn"
+    }
+  },
+  {
+    "lemma": "entscheiden",
+    "pos": "Verb",
+    "level": "B1",
+    "meaning": "decidir",
+    "aux": "haben",
+    "verbType": "inseparable fuerte (ei – ie – ie)",
+    "transitive": true,
+    "valency": "etwas (Akk.) / sich für etwas (Akk.) entscheiden",
+    "stammformen": {
+      "infinitiv": "entscheiden",
+      "praeteritum": "entschied",
+      "partizip2": "entschieden"
+    },
+    "stems": {
+      "pres": "entscheid",
+      "prat": "entschied",
+      "konj1": "entscheid",
+      "konj2": "entschied",
+      "impSg": "entscheid"
+    },
+    "wortfeldId": "wf_entscheiden",
+    "wortfamilieId": "fam_entscheiden"
+  },
+  {
+    "lemma": "entwickeln",
+    "pos": "Verb",
+    "level": "B1",
+    "meaning": "desarrollar",
+    "aux": "haben",
+    "verbType": "inseparable débil (-eln)",
+    "transitive": true,
+    "valency": "etwas (Akk.) entwickeln",
+    "stammformen": {
+      "infinitiv": "entwickeln",
+      "praeteritum": "entwickelte",
+      "partizip2": "entwickelt"
+    },
+    "customConj": {
+      "indPres": [
+        "entwickle",
+        "entwickelst",
+        "entwickelt",
+        "entwickeln",
+        "entwickelt",
+        "entwickeln"
+      ],
+      "indPrat": [
+        "entwickelte",
+        "entwickeltest",
+        "entwickelte",
+        "entwickelten",
+        "entwickeltet",
+        "entwickelten"
+      ],
+      "konj1Pres": [
+        "entwickle",
+        "entwickelst",
+        "entwickle",
+        "entwickeln",
+        "entwickelt",
+        "entwickeln"
+      ],
+      "konj2Prat": [
+        "entwickelte",
+        "entwickeltest",
+        "entwickelte",
+        "entwickelten",
+        "entwickeltet",
+        "entwickelten"
+      ],
+      "imperativ": [
+        "entwickle",
+        "entwickelt",
+        "entwickeln Sie"
+      ]
+    }
+  },
+  {
+    "lemma": "vergleichen",
+    "pos": "Verb",
+    "level": "B1",
+    "meaning": "comparar",
+    "aux": "haben",
+    "verbType": "inseparable fuerte (ei – i – i)",
+    "transitive": true,
+    "valency": "etwas (Akk.) mit etwas (Dat.) vergleichen",
+    "stammformen": {
+      "infinitiv": "vergleichen",
+      "praeteritum": "verglich",
+      "partizip2": "verglichen"
+    },
+    "stems": {
+      "pres": "vergleich",
+      "prat": "verglich",
+      "konj1": "vergleich",
+      "konj2": "verglich",
+      "impSg": "vergleich"
+    }
+  },
+  {
+    "lemma": "untersuchen",
+    "pos": "Verb",
+    "level": "B2",
+    "meaning": "investigar, examinar",
+    "aux": "haben",
+    "verbType": "inseparable débil",
+    "transitive": true,
+    "valency": "jemanden / etwas (Akk.) untersuchen",
+    "stammformen": {
+      "infinitiv": "untersuchen",
+      "praeteritum": "untersuchte",
+      "partizip2": "untersucht"
+    },
+    "stems": {
+      "pres": "untersuch",
+      "prat": "untersuch",
+      "konj1": "untersuch",
+      "konj2": "untersucht",
+      "impSg": "untersuch"
+    }
+  },
+  {
+    "lemma": "begründen",
+    "pos": "Verb",
+    "level": "B2",
+    "meaning": "fundamentar, justificar",
+    "aux": "haben",
+    "verbType": "inseparable débil",
+    "transitive": true,
+    "valency": "etwas (Akk.) mit etwas (Dat.) begründen",
+    "stammformen": {
+      "infinitiv": "begründen",
+      "praeteritum": "begründete",
+      "partizip2": "begründet"
+    },
+    "stems": {
+      "pres": "begründ",
+      "prat": "begründet",
+      "konj1": "begründ",
+      "konj2": "begründet",
+      "impSg": "begründ"
+    }
+  },
+  {
+    "lemma": "teilnehmen",
+    "pos": "Verb",
+    "level": "A2",
+    "meaning": "participar",
+    "aux": "haben",
+    "verbType": "separable fuerte (teil- + nehmen)",
+    "transitive": false,
+    "valency": "an etwas (Dat.) teilnehmen",
+    "stammformen": {
+      "infinitiv": "teilnehmen",
+      "praeteritum": "nahm teil",
+      "partizip2": "teilgenommen"
+    },
+    "customConj": {
+      "indPres": [
+        "nehme teil",
+        "nimmst teil",
+        "nimmt teil",
+        "nehmen teil",
+        "nehmt teil",
+        "nehmen teil"
+      ],
+      "indPrat": [
+        "nahm teil",
+        "nahmst teil",
+        "nahm teil",
+        "nahmen teil",
+        "nahmt teil",
+        "nahmen teil"
+      ],
+      "konj1Pres": [
+        "nehme teil",
+        "nehmest teil",
+        "nehme teil",
+        "nehmen teil",
+        "nehmet teil",
+        "nehmen teil"
+      ],
+      "konj2Prat": [
+        "nähme teil",
+        "nähmest teil",
+        "nähme teil",
+        "nähmen teil",
+        "nähmet teil",
+        "nähmen teil"
+      ],
+      "imperativ": [
+        "nimm teil",
+        "nehmt teil",
+        "nehmen Sie teil"
+      ]
+    }
+  },
+  {
+    "lemma": "vorbereiten",
+    "pos": "Verb",
+    "level": "A2",
+    "meaning": "preparar",
+    "aux": "haben",
+    "verbType": "separable débil (vor- + bereiten)",
+    "transitive": true,
+    "valency": "etwas (Akk.) / sich auf etwas (Akk.) vorbereiten",
+    "stammformen": {
+      "infinitiv": "vorbereiten",
+      "praeteritum": "bereitete vor",
+      "partizip2": "vorbereitet"
+    },
+    "customConj": {
+      "indPres": [
+        "bereite vor",
+        "bereitest vor",
+        "bereitet vor",
+        "bereiten vor",
+        "bereitet vor",
+        "bereiten vor"
+      ],
+      "indPrat": [
+        "bereitete vor",
+        "bereitetest vor",
+        "bereitete vor",
+        "bereiteten vor",
+        "bereitetet vor",
+        "bereiteten vor"
+      ],
+      "konj1Pres": [
+        "bereite vor",
+        "bereitest vor",
+        "bereite vor",
+        "bereiten vor",
+        "bereitet vor",
+        "bereiten vor"
+      ],
+      "konj2Prat": [
+        "bereitete vor",
+        "bereitetest vor",
+        "bereitete vor",
+        "bereiteten vor",
+        "bereitetet vor",
+        "bereiteten vor"
+      ],
+      "imperativ": [
+        "bereite vor",
+        "bereitet vor",
+        "bereiten Sie vor"
+      ]
+    }
+  }
+]
